@@ -69,3 +69,5 @@ Mano: ritratto standard approvato e riferimento ChatGPT salvato. 8/12 standard +
 Morticia: ritratto standard approvato e riferimento ChatGPT salvato. 9/12 standard + 2 varianti. Prossimo Gómez. Binari GitHub pendenti.
 
 Gómez: ritratto standard approvato e riferimento ChatGPT salvato. 10/12 standard + 2 varianti. Prossimo Larissa. Binari GitHub pendenti.
+
+Larissa: ritratto standard approvato e riferimento ChatGPT salvato. 11/12 standard + 2 varianti. Prossimo Pugsley. Binari GitHub pendenti.
