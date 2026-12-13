@@ -1,3 +1,6 @@
+# Checkpoint — semplificazione catalogo
+Direttiva universale salvata in Campaign_Camp_Rock_v3.md. Breve collaudo narrativo non ufficiale eseguito; nessuna conseguenza sulla campagna. Prossimo passo: convertire le schede originali di Camp Rock, avversari e arene secondo criterio minimalista, iniziando da Camp Rock e Wednesday; verificare fonti, non inventare. Nessun incontro ufficiale iniziato.
+
 # Checkpoint — v3 minimalista
 Priorità: Campaign_Camp_Rock_v3.md, ultima direttiva minimalista. PV stimati, PL e SV mantenuti; contabilità continua eliminata. Prossimo passo: breve collaudo narrativo. Nessun incontro ufficiale iniziato. Dettagli non definiti non vanno inventati.
 
