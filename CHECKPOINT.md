@@ -48,3 +48,6 @@ Metodo Narrativa essenziale approvato (REGOLAMENTO_v4.md). Blackthorn 12/12 prof
 
 ## Migrazione — 13 dicembre 2026
 Blackthorn: 12/12 biografie e operatività v4 approvate. Ritratti standard approvati e salvati come riferimenti ChatGPT: Wednesday, Enid, Agnes (3/12), non ancora caricati su GitHub. Bianca 4/12 ancora da generare; precedente tentativo bloccato. Proseguire con personaggi originali adulti, poi arena. Varianti cerimoniali soltanto quando necessarie. Nessun incontro ufficiale iniziato, SV 0/200. Compatibilità rituale creature non umane pendente.
+
+## Avanzamento ritratti
+Bianca: ritratto standard approvato in chat (4/12). File binario non ancora caricato su GitHub. Prossimo: Tyler, forma umana.
