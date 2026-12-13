@@ -86,3 +86,6 @@ Canon approvato da Manuel: Mitchie è altezzosa; le altre la considerano una pri
 
 ## Connie — autorità materna e funzione religiosa
 Canon approvato da Manuel: Connie è materna ma rigida nel far rispettare le regole del culto. Agisce spesso da tramite con Azmerys e svolge personalmente i sacrifici rituali. Linea interpretativa: tono premuroso e rassicurante in contrasto con il fanatismo e la crudeltà religiosa già stabiliti. Non implica esclusività delle funzioni rituali né modifica le regole esistenti. Rappresentazione narrativa non grafica. Nessuna nuova meccanica.
+
+## Tess — paura, amicizie e destino aperto
+Canon approvato da Manuel: Tess, studentessa adulta di archeologia non convertita, è terrorizzata dalla prigionia e teme di essere destinata a un sacrificio. Le compagne incappucciate, la perdita della libertà e la vista del pugnale alimentano la sua paura. Era particolarmente legata a Dana ed Ella e non comprende il loro comportamento nei suoi confronti. Il suo destino rimane aperto: il narratore interpreta Azmerys e gli altri personaggi secondo la lore, senza predeterminare conversione, morte o altre svolte. Conservare la prospettiva e l'individualità di Tess; rappresentazione non grafica. Nessuna nuova meccanica.
