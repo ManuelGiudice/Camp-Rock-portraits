@@ -71,3 +71,5 @@ PV ordinari 100, Mano 50, Enid trasformata 300, Tyler trasformato 350. Spade Wed
 
 ## Cattura — rete arcana (approvata)
 La rete speciale del Culto sopprime i poteri soprannaturali dei componenti di Blackthorn quando la cattura è effettivamente riuscita. Le forme trasformate ritornano alla forma umana; Agnes torna visibile. La soppressione vale durante la prigionia, senza garantire la cattura né alterare le capacità prima di essa. Nessun nuovo contatore o sorteggio. La compatibilità rituale delle creature prive di forma umana resta da definire.
+
+Eccezione approvata: Mano, creatura arcana priva di forma umana, è incompatibile con i rituali del Culto. Compatibilità Blackthorn risolta. Priorità alla semplicità v4, senza nuove meccaniche.
