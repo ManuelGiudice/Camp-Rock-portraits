@@ -38,3 +38,15 @@ Antica università nascosta tra montagne e foreste, fondata secoli fa per adulti
 
 ## Eugene — profilo approvato
 23 anni, entomante, PL1,5, esploratore e supporto. Gentile, curioso, intelligente, altruista, appassionato di insetti e natura, poco predisposto allo scontro fisico, talvolta ingenuo, coraggioso per gli amici. Studente di entomologia arcana, legame mentale con le api, ne percepisce emozioni e coordina comportamento, considera colonie creature da proteggere. Entomanzia, esplorazione tramite api, sciame difensivo, conoscenze naturalistiche. Dipende da disponibilità delle api e ambiente, non le evoca dal nulla. Ajax buon amico, ammira Wednesday, affezionato a Enid, teme natura mostruosa di Tyler. Estraneo ad ambizioni di dominio, sensibilità verso viventi in contrasto con filosofia di Azmerys, nessuna particolare resistenza alla magia demoniaca.
+
+## Mano — profilo approvato
+Età sconosciuta, creatura arcana senziente PL1. Esploratore, messaggero, compagno di Wednesday. Intelligente, sarcastico, curioso, espressivo nei gesti, fedele ma autonomo, intraprendente, coraggioso, permaloso. Organismo soprannaturale autonomo della famiglia da generazioni, origini ignote, coscienza memoria emozioni. Agilità, arrampicata, infiltrazione, manipolazione piccoli oggetti, comunicazione gestuale, ricognizione. Nessuna evocazione, resurrezione o rigenerazione; vulnerabile e mortale. Affezionato a Enid, collabora con Agnes. Compatibilità con magia del culto da definire.
+
+## Espansione approvata — roster definitivo di 12 componenti
+| Nome | Età | Ruolo | PL indicativo |
+|---|---:|---|---:|
+| Morticia | 49 | Sensitiva esperta, madre di Wednesday | 4,5 |
+| Gómez | 52 | Maestro di scherma, padre di Wednesday | 4 |
+| Larissa | 51 | Rettrice, mutaforma | 4,5 |
+| Pugsley | 22 | Studente di elettromanzia, fratello di Wednesday | 2,5 |
+Morticia elegante, enigmatica, autorevole, esperta di occulto; possibile conoscenza di testimonianze su Azmerys non confermata. Gómez eccentrico, passionale, schermidore, devoto alla famiglia. Larissa diplomatica, severa, protettiva, assume sembianze altrui. Pugsley personaggio originale adulto, curioso, maldestro, appassionato di esperimenti. Biografie estese ancora da approvare. Totale 6 donne, 5 uomini, 1 creatura arcana.
