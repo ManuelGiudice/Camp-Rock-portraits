@@ -59,3 +59,6 @@ Canon approvato da Manuel: l'influenza della possessione è uguale per tutte le 
 
 ## Gerarchia — Predilette e cronologia universitaria
 Canon approvato da Manuel: Caitlyn e Peggy sono leggermente superiori alle Ordinarie nella gerarchia, ma non sono ancora Sacerdotesse. Appartengono al culto da due anni. Tutte le ragazze del gruppo universitario frequentano il quinto anno di archeologia. Non attribuire automaticamente la stessa anzianità di appartenenza alle altre senza conferma. Nessuna nuova meccanica.
+
+## Profili individuali — Caitlyn e Peggy
+Canon approvato da Manuel: esiste rivalità tra le due Predilette. Caitlyn è più intraprendente e ambiziosa; Peggy è più devota e disciplinata. Linee interpretative non vincolanti: Caitlyn ricerca riconoscimento attraverso l'iniziativa, Peggy attraverso la dedizione e il rispetto della gerarchia. Possibili contrasti fra impazienza e remissività, senza presumere odio reciproco. Nessuna nuova meccanica.
