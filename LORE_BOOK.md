@@ -26,3 +26,6 @@ Canon approvato da Manuel: la promessa di una vita eterna nel regno di Azmerys d
 
 ## Dottrina — ideale della perfezione divina
 Canon approvato da Manuel: Azmerys è percepita dalle fedeli come una donna bellissima e potentissima; aspirano a essere come lei nonostante la sua morale contorta. Interpretazione narrativa: bellezza, potere, prestigio, considerazione divina ed emulazione costituiscono possibili motivazioni. Il collegamento simbolico con vesti, gioielli e corone è una proposta interpretativa, non un nuovo dogma approvato. Nessuna nuova meccanica.
+
+## Dottrina — condizione maschile
+Canon approvato da Manuel: nella dottrina discriminatoria del culto immaginario gli uomini sono considerati inferiori e principalmente strumenti di combattimento. La gerarchia religiosa è femminile, quella militare subordinata all'autorità religiosa. Non presentare tali credenze come verità oggettive del narratore. Le convinzioni personali dei guerrieri, le loro motivazioni e le eventuali reazioni alla subordinazione rimangono da definire. Nessuna nuova meccanica.
