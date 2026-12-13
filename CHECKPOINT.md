@@ -61,3 +61,5 @@ Tyler: forma umana e variante Hyde approvate e salvate come riferimenti ChatGPT.
 Enid: variante licantropa con muso lupino approvata e salvata come riferimento ChatGPT. Totale 5/12 standard + 2 varianti. Prossimo Ajax. Binari GitHub pendenti.
 
 Ajax: unico ritratto standard con serpenti scoperti approvato e salvato come riferimento ChatGPT; copricapo invariato nell'equipaggiamento. 6/12 standard + 2 varianti. Prossimo Eugene. Binari GitHub pendenti.
+
+Eugene: ritratto standard approvato e salvato come riferimento ChatGPT. Accessori grafici non modificano poteri o inventario. 7/12 standard + 2 varianti. Prossimo Mano. Binari GitHub pendenti.
