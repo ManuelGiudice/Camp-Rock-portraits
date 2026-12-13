@@ -20,3 +20,6 @@ Canon approvato da Manuel: Mitchie ha appreso dalla madre la dottrina del culto 
 
 ## Dottrina — il peccato come fonte di potere
 Canon approvato da Manuel: i peccati sono al centro della dottrina del culto e sono considerati fonte di potere, soprattutto Superbia, Lussuria e Ira, aspetti caratteristici di Azmerys, e anche l'inganno. Interpretazione narrativa: rovesciamento della morale tradizionale; ambizione, desiderio, ira e astuzia sono valorizzati dalla religione immaginaria. L'inganno non è stabilito come quarto aspetto divino. La distinzione tra dottrina professata e progetto segreto di Azmerys resta centrale. Nessuna nuova meccanica.
+
+## Dottrina — promessa dell'eternità
+Canon approvato da Manuel: la promessa di una vita eterna nel regno di Azmerys dopo la morte è un inganno, ma non esiste modo di provarlo. Distinguere la verità nota al narratore dalle credenze dei personaggi; non attribuire loro automaticamente la conoscenza dell'inganno. Il destino effettivo delle anime e le convinzioni individuali restano da definire. Nessuna nuova meccanica.
