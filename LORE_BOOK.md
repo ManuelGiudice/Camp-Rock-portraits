@@ -77,3 +77,6 @@ Canon approvato da Manuel: Connie è l'unica mortale a conoscere la verità sull
 
 ## Mitchie — l'inganno della reincarnazione
 Canon approvato da Manuel: Azmerys induce Mitchie a credere di essere una sua forma reincarnata. In realtà Mitchie non è una reincarnazione della divinità, ma la vittima designata dalla profezia dell'Avvento. La convinzione di Mitchie è sincera; distinguere la sua percezione dalla verità nota ad Azmerys e Connie. Non attribuire a Mitchie poteri divini ereditari non approvati. Nessuna nuova meccanica.
+
+## Mitchie — precisazione sulla mortalità
+Canon approvato da Manuel: Mitchie sa di essere mortale, pur credendo di rappresentare una forma reincarnata di Azmerys. Non si ritiene immortale. A causa della propria devozione condizionata dalla corruzione demoniaca, sarebbe disposta a morire per Azmerys, ma ignora di essere la vittima designata dell'Avvento. Questa precisazione prevale su eventuali interpretazioni precedenti della sua presunta natura divina. Nessuna nuova meccanica.
