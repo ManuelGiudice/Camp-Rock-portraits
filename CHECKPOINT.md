@@ -75,3 +75,5 @@ Larissa: ritratto standard approvato e riferimento ChatGPT salvato. 11/12 standa
 Pugsley: ritratto adulto approvato e riferimento ChatGPT salvato. Archivio visivo completo: 12/12 standard + 2 trasformazioni. Prossimo: arena Blackthorn. Binari GitHub pendenti.
 
 Wednesday: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 1 cerimoniale. Prossimo Enid. Binari GitHub pendenti.
+
+Enid: variante cerimoniale approvata e riferimento salvato. 12 standard + 2 trasformazioni + 2 cerimoniali. Prossima Agnes. Binari GitHub pendenti.
