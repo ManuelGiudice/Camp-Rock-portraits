@@ -1,4 +1,7 @@
 # Catalogo v3 — 01 Camp Rock
+
+> Fonte operativa prioritaria: REGOLAMENTO_v5.md. Le sezioni storiche e le indicazioni di pendenza superate non prevalgono sulle revisioni approvate. Iniziazione senza tabella fissa; vittoria e costi delle cerimonie definitivi nel v5. Ritratti e arena Blackthorn completati.
+
 Scheda sintetica narrativa derivata da REGOLAMENTO.md, Campaign_Camp_Rock_v2.md e Campaign_Camp_Rock_v3.md. Le regole originali non esplicitamente modificate restano riferimento. Nessuna nuova probabilità introdotta.
 ## Roster
 | Personaggio | Ruolo | PL | PV iniziali | SV |
