@@ -35,3 +35,6 @@ Canon approvato da Manuel: gli uomini del culto percepiscono Azmerys come una do
 
 ## Azmerys — origine del fascino sui guerrieri
 Canon approvato da Manuel: l'infatuazione e l'obbedienza cieca dei guerrieri derivano dai poteri demoniaci di Azmerys, non dal solo carisma naturale. Collegamento narrativo con l'aspetto della Lussuria. Tratto della formazione iniziale, senza nuovi contatori o algoritmi. Durata, reversibilità e grado residuo di libero arbitrio non ancora definiti.
+
+## Azmerys — natura informe e percezione collettiva
+Canon approvato da Manuel: Azmerys è un demone privo di forma propria; assume forma in funzione di come viene percepita dai membri del culto. Tutto il culto, sacerdotesse e guerrieri inclusi, subisce la sua influenza demoniaca. Il ritratto ufficiale rappresenta la manifestazione attuale, non un aspetto originario immutabile. Nell'antica Babilonia probabilmente possedeva una forma diversa: ipotesi narrativa, aspetto antico non definito. Le differenti manifestazioni psicologiche dell'influenza sono linee interpretative, non nuovi algoritmi; grado residuo di libero arbitrio ancora da definire. Nessuna nuova meccanica.
