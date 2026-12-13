@@ -90,3 +90,5 @@ Larissa: variante cerimoniale approvata. Riferimento visivo salvato. 20/20 immag
 20/20 PNG verificati nel repository (radice). Indice definitivo: [BLACKTHORN_PORTRAITS.md](BLACKTHORN_PORTRAITS.md). Il precedente stato di caricamento pendente è superato. Prossima fase: arena Blackthorn.
 
 Rete arcana approvata: cattura riuscita sopprime i poteri di Blackthorn e annulla le trasformazioni. Compatibilità delle creature senza forma umana ancora pendente. Nessun incontro iniziato.
+
+Compatibilità rituale Blackthorn risolta: rete arcana e Mano incompatibile approvati. Semplicità v4 prioritaria. Prossima fase: organizzazione visiva e arena.
