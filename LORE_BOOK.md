@@ -23,3 +23,6 @@ Canon approvato da Manuel: i peccati sono al centro della dottrina del culto e s
 
 ## Dottrina — promessa dell'eternità
 Canon approvato da Manuel: la promessa di una vita eterna nel regno di Azmerys dopo la morte è un inganno, ma non esiste modo di provarlo. Distinguere la verità nota al narratore dalle credenze dei personaggi; non attribuire loro automaticamente la conoscenza dell'inganno. Il destino effettivo delle anime e le convinzioni individuali restano da definire. Nessuna nuova meccanica.
+
+## Dottrina — ideale della perfezione divina
+Canon approvato da Manuel: Azmerys è percepita dalle fedeli come una donna bellissima e potentissima; aspirano a essere come lei nonostante la sua morale contorta. Interpretazione narrativa: bellezza, potere, prestigio, considerazione divina ed emulazione costituiscono possibili motivazioni. Il collegamento simbolico con vesti, gioielli e corone è una proposta interpretativa, non un nuovo dogma approvato. Nessuna nuova meccanica.
