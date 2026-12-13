@@ -79,3 +79,5 @@ Wednesday: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 1 ce
 Enid: variante cerimoniale approvata e riferimento salvato. 12 standard + 2 trasformazioni + 2 cerimoniali. Prossima Agnes. Binari GitHub pendenti.
 
 Agnes: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 3 cerimoniali. Prossima Bianca. Binari GitHub pendenti.
+
+Bianca: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 4 cerimoniali. Prossima Morticia. Binari GitHub pendenti.
