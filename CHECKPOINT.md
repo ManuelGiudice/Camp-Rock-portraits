@@ -77,3 +77,5 @@ Pugsley: ritratto adulto approvato e riferimento ChatGPT salvato. Archivio visiv
 Wednesday: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 1 cerimoniale. Prossimo Enid. Binari GitHub pendenti.
 
 Enid: variante cerimoniale approvata e riferimento salvato. 12 standard + 2 trasformazioni + 2 cerimoniali. Prossima Agnes. Binari GitHub pendenti.
+
+Agnes: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 3 cerimoniali. Prossima Bianca. Binari GitHub pendenti.
