@@ -47,3 +47,6 @@ Canon approvato da Manuel: l'influenza demoniaca di Azmerys sui membri del culto
 
 ## Origini del culto moderno — ambiente universitario
 Canon approvato da Manuel: le altre fedeli sono amiche adulte di Mitchie conosciute all'università di archeologia e convertite da lei. Anche i ragazzi provengono da questo ambiente e sono stati convertiti; Brown è professore di archeologia come Connie. Il gruppo condivide dunque un'origine universitaria. I rapporti individuali precedenti alla conversione, le circostanze specifiche di ciascuna conversione e la storia di Tess restano da definire. Nessuna nuova meccanica.
+
+## Origini delle fedeli — iniziazione e Tess
+Canon approvato da Manuel: Tess è una studentessa adulta di archeologia, prigioniera e non ancora convertita. Caitlyn, Peggy, Ella, Lola e Dana hanno attraversato lo stesso rito di conversione; la corruzione demoniaca le induce a considerare il servizio ad Azmerys lo scopo della loro vita, anche davanti alla prospettiva della morte. Mitchie condivide il fanatismo e la disponibilità a morire per il culto, ma ignora il destino personale stabilito da Connie e Azmerys. Conservare individualità e libero arbitrio parziale; non predeterminare le reazioni alle singole scene. Nessuna nuova meccanica.
