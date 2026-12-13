@@ -6,3 +6,6 @@ Direttiva approvata da Manuel: mantenere un tono dark fantasy adulto, cupo e psi
 
 ## Precisazione — intensità dark fantasy horror
 Manuel approva una narrazione spaventosa, cupa e drammatica, senza descrizioni minuziose delle morti, nemmeno in combattimento. Gli eventi violenti devono essere comprensibili e le conseguenze inequivocabili, senza ridurre ogni morte a una formula impersonale. Approfondire atmosfera, paura, dialoghi, silenzi, tensioni, simbologia e conseguenze psicologiche. Distinguere i dettagli liturgici immaginari (preghiere, vesti, simboli, ruoli e manifestazioni soprannaturali) dai dettagli tecnici dell'uccisione, da evitare insieme alla violenza grafica estrema. Mantenere il contrasto fra la premura apparente di Connie e il suo fanatismo, e il carattere inquietante di Azmerys. Nessuna nuova meccanica o modifica degli esiti.
+
+## Uniformità della rappresentazione della violenza
+Manuel approva lo stesso livello di esplicitazione narrativa per combattimenti e sacrifici immaginari: il gesto mortale e il suo esito possono essere dichiarati chiaramente, senza dettagli anatomici estremi, istruzioni tecniche o compiacimento nella sofferenza. La specificità delle cerimonie emerge dalla liturgia immaginaria, dall'atmosfera horror, dai dialoghi e dalle conseguenze emotive. Nessuna modifica delle meccaniche o degli esiti.
