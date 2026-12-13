@@ -65,3 +65,6 @@ Morticia elegante, enigmatica, autorevole, esperta di occulto; possibile conosce
 
 ## Stato attuale
 12/12 profili narrativi approvati. Restano capacità operative, equipaggiamento, ritratti originali e arena. Nessun incontro ufficiale iniziato.
+
+## Operatività v4 approvata
+PV ordinari 100, Mano 50, Enid trasformata 300, Tyler trasformato 350. Spade Wednesday Bianca Morticia Gómez; pugnale Agnes; copricapo Ajax; altri senza armi. Poteri e limiti secondo biografie, durata e recupero narrativi. Enid: luna piena 100%, notte 15%, giorno 5%, Wednesday in pericolo mortale 30%. Tyler: forte stress 15%, proprio pericolo mortale 30%, Wednesday in pericolo mortale 40%, morte Wednesday 75%. Un tiro per evento significativo, ferite persistenti proporzionalmente, niente guarigione automatica. Altri poteri sorteggi solo se decisivi. Nessun ballo collettivo, nessun PL collettivo numerico. Compatibilità rituale non umani da definire. Prossimo: ritratti e arena.
