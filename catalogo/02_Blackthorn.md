@@ -68,3 +68,6 @@ Morticia elegante, enigmatica, autorevole, esperta di occulto; possibile conosce
 
 ## Operatività v4 approvata
 PV ordinari 100, Mano 50, Enid trasformata 300, Tyler trasformato 350. Spade Wednesday Bianca Morticia Gómez; pugnale Agnes; copricapo Ajax; altri senza armi. Poteri e limiti secondo biografie, durata e recupero narrativi. Enid: luna piena 100%, notte 15%, giorno 5%, Wednesday in pericolo mortale 30%. Tyler: forte stress 15%, proprio pericolo mortale 30%, Wednesday in pericolo mortale 40%, morte Wednesday 75%. Un tiro per evento significativo, ferite persistenti proporzionalmente, niente guarigione automatica. Altri poteri sorteggi solo se decisivi. Nessun ballo collettivo, nessun PL collettivo numerico. Compatibilità rituale non umani da definire. Prossimo: ritratti e arena.
+
+## Cattura — rete arcana (approvata)
+La rete speciale del Culto sopprime i poteri soprannaturali dei componenti di Blackthorn quando la cattura è effettivamente riuscita. Le forme trasformate ritornano alla forma umana; Agnes torna visibile. La soppressione vale durante la prigionia, senza garantire la cattura né alterare le capacità prima di essa. Nessun nuovo contatore o sorteggio. La compatibilità rituale delle creature prive di forma umana resta da definire.
