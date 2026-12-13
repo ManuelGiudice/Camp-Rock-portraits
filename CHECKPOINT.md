@@ -57,3 +57,5 @@ Bianca salvata anche come riferimento visivo permanente ChatGPT. Binario GitHub 
 Tyler forma umana approvata (5/12 standard). Prossimo: forma Hyde. Caricamento binari GitHub pendente.
 
 Tyler: forma umana e variante Hyde approvate e salvate come riferimenti ChatGPT. Standard 5/12, varianti 1. Prossimo Ajax. Binari GitHub pendenti.
+
+Enid: variante licantropa con muso lupino approvata e salvata come riferimento ChatGPT. Totale 5/12 standard + 2 varianti. Prossimo Ajax. Binari GitHub pendenti.
