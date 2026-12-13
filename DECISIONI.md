@@ -20,3 +20,13 @@ Prossimo blocco: gerarchie e promozioni.
 - CR2-10 — I convertiti possono entrare nella gerarchia e progredire.
 
 Prossimo blocco: ranghi iniziali e condizioni di promozione.
+
+## Terzo blocco — approvato integralmente
+
+- CR2-11 — Ranghi iniziali: Azmerys divinità suprema; Connie Torres somma sacerdotessa; Mitchie Torres sacerdotessa; Caitlyn e Peggy accolite; Ella, Lola, Dana e Tess iniziate.
+- CR2-12 — Azmerys autorizza le promozioni attraverso una decisione narrativa coerente.
+- CR2-13 — Promozioni basate su fedeltà, risultati, contributi al culto e adempimento degli obblighi.
+- CR2-14 — Avanzamento normalmente di un rango alla volta; eccezioni autorizzate da Azmerys.
+- CR2-15 — Una sacerdotessa può diventare somma sacerdotessa quando il posto è vacante.
+
+Prossimo blocco: fedeltà, obbedienza e dissenso.
