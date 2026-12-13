@@ -8,3 +8,6 @@ Approvato da Manuel: Azmerys parla con tono di superiorità, consapevole della p
 
 ## Origini di Connie — la riscoperta
 Canon approvato da Manuel: il progetto di Azmerys è finalizzato al suo Avvento. Connie, archeologa, ritrovò resti dell'antico culto e sviluppò un'ossessione per Azmerys. Nascose tutte le prove della scoperta e portò i reperti nella propria abitazione. Il contatto del sangue di Connie, feritasi con il pugnale ritrovato, attivò il primo dialogo soprannaturale con Azmerys. Le circostanze precise della ferita e il contenuto del primo dialogo non sono ancora definiti. L'eventuale affetto della divinità verso singoli fedeli non è escluso né confermato; l'Avvento resta il suo obiettivo fondamentale. Nessuna nuova meccanica.
+
+## Azmerys e l'origine della Prescelta
+Canon indicato da Manuel: Azmerys è una divinità ingannevole. Alla prima apparizione Connie, già ossessionata dalle sue ricerche, rimase estasiata e iniziò a venerarla. Azmerys perseguiva il proprio Avvento e ordinò a Connie di avere una figlia destinata all'offerta finale per la sua incarnazione. Nella campagna tutti i personaggi sono adulti; questa profezia riguarda Mitchie adulta. La conoscenza della profezia da parte di Mitchie e i sentimenti materni di Connie restano da definire. Nessuna nuova meccanica.
