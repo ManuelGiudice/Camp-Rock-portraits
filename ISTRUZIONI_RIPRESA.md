@@ -16,3 +16,6 @@ Collaudo Blackthorn: visualizzazione confermata dall'utente. Preferenza approvat
 Standard grafico permanente: usare il modello HTML aggiornato (sfondo scuro, cornici dorate, font da romanzo, narrazione a larghezza intera, ritratti affiancati senza ritagli al 48%/50%). Non riprogettare per ogni capitolo. Conservare progressi approvati, aggiornare checkpoint a ogni fase significativa; proposte non approvate non diventano canoniche. Semplicità ed efficienza prioritarie.
 
 Regola approvata — arena dello sfidante: ogni incontro della campagna si svolge nell'ambientazione della fazione affrontata dal Culto di Azmerys. Nessun sorteggio dell'arena. Blackthorn è la sede del primo incontro; i dettagli ambientali proposti restano da approvare.
+
+## Regolamento v5 — fonte operativa vigente
+Leggere prioritariamente REGOLAMENTO_v5.md al posto di v4. Progetto autonomo, Multiverse Arena solo ispirazione facoltativa per future fazioni. Archivi precedenti conservati. Autonomia richieste e grazie consolidata. Restano da confermare conteggio convertiti per vittoria e provenienza tabella iniziazione, oltre ai dettagli rituali mancanti se necessari. Nessun incontro ufficiale iniziato; SV 0/200.
