@@ -32,3 +32,6 @@ Canon approvato da Manuel: nella dottrina discriminatoria del culto immaginario 
 
 ## Dottrina — devozione dei guerrieri
 Canon approvato da Manuel: gli uomini del culto percepiscono Azmerys come una donna perfetta, ne sono quasi innamorati e obbediscono ciecamente alla sua volontà. Contrasto narrativo con le sacerdotesse, che aspirano a emularla. La devozione maschile è una caratteristica dei personaggi immaginari del culto, non una generalizzazione sugli uomini. Azmerys persegue il proprio Avvento. Nessun algoritmo di fedeltà; profili individuali ancora da approfondire.
+
+## Azmerys — origine del fascino sui guerrieri
+Canon approvato da Manuel: l'infatuazione e l'obbedienza cieca dei guerrieri derivano dai poteri demoniaci di Azmerys, non dal solo carisma naturale. Collegamento narrativo con l'aspetto della Lussuria. Tratto della formazione iniziale, senza nuovi contatori o algoritmi. Durata, reversibilità e grado residuo di libero arbitrio non ancora definiti.
