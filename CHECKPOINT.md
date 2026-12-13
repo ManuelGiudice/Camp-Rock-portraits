@@ -106,3 +106,6 @@ Archivio Blackthorn organizzato in portraits/blackthorn/{standard,trasformazioni
 Collaudo Blackthorn: visualizzazione confermata dall'utente. Preferenza approvata: ritratti leggermente più grandi, 48% della griglia dialogo e 50% su schermi fino a 400px, come nei modelli HTML aggiornati. Prossimo: arena Blackthorn.
 
 Regola approvata — arena dello sfidante: ogni incontro della campagna si svolge nell'ambientazione della fazione affrontata dal Culto di Azmerys. Nessun sorteggio dell'arena. Blackthorn è la sede del primo incontro; i dettagli ambientali proposti restano da approvare.
+
+## Santuario Abbandonato — approvato
+Cappella abbandonata ai margini della foresta di Blackthorn, con antico altare in pietra, muratura parzialmente integra e locale annesso per la prigionia. Base iniziale del Culto per le cerimonie e comunicazioni con Azmerys; può essere protetta, scoperta, occupata o danneggiata narrativamente. Nessuna invulnerabilità, bonus automatico o contatore strutturale. Regola universale del santuario in ogni arena proposta, da confermare separatamente; restante configurazione ambientale da approvare.
