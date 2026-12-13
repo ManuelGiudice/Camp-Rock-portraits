@@ -65,3 +65,5 @@ Ajax: unico ritratto standard con serpenti scoperti approvato e salvato come rif
 Eugene: ritratto standard approvato e salvato come riferimento ChatGPT. Accessori grafici non modificano poteri o inventario. 7/12 standard + 2 varianti. Prossimo Mano. Binari GitHub pendenti.
 
 Mano: ritratto standard approvato e riferimento ChatGPT salvato. 8/12 standard + 2 varianti. Prossimo Morticia. Binari GitHub pendenti.
+
+Morticia: ritratto standard approvato e riferimento ChatGPT salvato. 9/12 standard + 2 varianti. Prossimo Gómez. Binari GitHub pendenti.
