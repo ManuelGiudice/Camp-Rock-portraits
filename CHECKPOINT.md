@@ -132,3 +132,6 @@ Sostituisce ogni tabella precedente: costo 25 PV, +0,5 SV solo al successo, inte
 
 ## Costi e officianti — approvati
 Preghiera: 5 PV dell'officiante. Iniziazione: 25 PV della persona iniziata, non dell'officiante. Investitura: 10 PV dell'officiante. Rito della Carne: qualsiasi sacerdotessa o adepta può officiare su ordine gerarchico narrativo; esclusivamente guerrieri beneficiari, mai officianti. Costo 50 PV dell'officiante; effetti e SV invariati. Queste precisazioni prevalgono sulle formulazioni precedenti.
+
+## Sacrificio — approvato
+Nessun costo PV aggiuntivo per l'officiante; SV pari al valore individuale approvato, nessun bonus automatico o sorteggio superfluo. Condizioni particolari secondo contratto. Rappresentazione non grafica. Revisione cerimonie conclusa; prossimo passo verifica ritratti guerrieri.
