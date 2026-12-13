@@ -33,3 +33,12 @@ Regola approvata il 13 dicembre 2026.
 | Tess — Cerimoniale | `file_00000000b42481f4b60c2454a347a015.png` |
 
 [Galleria](https://manuelgiudice.github.io/Camp-Rock-portraits/)
+
+## Guerrieri del Culto — ritratti standard approvati
+| Personaggio | File | Aspetto |
+|---|---|---|
+| Brown | `portraits/culto/guerrieri/brown.png` | Maturo robusto, capelli neri ondulati, barba folta, diadema dorato, armatura a scaglie nera e oro, mantello nero. |
+| Shane | `portraits/culto/guerrieri/shane.png` | Giovane adulto atletico, capelli castano scuro mossi, barba leggera, fascia rossa, anello rosso, posa seduta. |
+| Nate | `portraits/culto/guerrieri/nate.png` | Giovane adulto slanciato, capelli ondulati raccolti, barba accennata, tatuaggi cuneiformi, armatura nera e oro. |
+| Jason | `portraits/culto/guerrieri/jason.png` | Adulto muscoloso, capelli intrecciati, barba folta, cicatrici, tatuaggi cuneiformi, mantello bordeaux, braccia incrociate. |
+Estetica babilonese uniforme, sfondo simbolico delle origini del Culto, non luogo attuale. Le armi illustrate non modificano le dotazioni regolamentari. Riferimenti visivi permanenti salvati. File originali mantenuti per compatibilità.
