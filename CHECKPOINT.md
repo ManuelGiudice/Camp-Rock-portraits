@@ -1,3 +1,6 @@
+# Checkpoint — passaggio v3 narrativa
+Approccio semplificato approvato. Leggere prioritariamente Campaign_Camp_Rock_v3.md; v2 e CR originali sono storico e riferimento per meccaniche non modificate. Prossima decisione: PV. Nessun incontro ufficiale iniziato.
+
 # Checkpoint 13 dicembre 2026
 Nessun incontro ufficiale iniziato. Recupero della vecchia conversazione terminato. Consultare ISTRUZIONI_RIPRESA.md e i documenti collegati. Regolamento: indice CR-01–50 salvato, alcuni dettagli non trascritti integralmente; backup v2 storico parziale. Prossimo passo: verificare associazione 17 ritratti, modello HTML, capitolo dimostrativo, revisione Wednesday, collaudo motore minimale. Lore in lavorazione. Non dichiarare implementazioni o test non eseguiti.
 
