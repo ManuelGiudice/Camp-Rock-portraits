@@ -1,0 +1,23 @@
+# Campaign Camp Rock — checkpoint provvisorio 2026-12-13
+
+Progetto autonomo, non torneo Multiverse Arena. Stato: progettazione, nessun incontro ufficiale avviato o importato in questo checkpoint.
+
+## Fonti
+- Backup in Libreria: Campaign_Camp_Rock_v1.md (libfile_d40193207bac8191bb0689c499547927).
+- README.md e index.html di questo repository: archivio grafico e protocollo ritratti.
+- Multiverse Arena v47 e motore v43bb: fonti storiche da verificare, non regolamento definitivo della campagna.
+
+## Decisioni documentate
+Camp Rock unica protagonista, 15 avversari affrontati singolarmente nell'ordine scelto da Manuel: Wednesday, Game of Thrones, Narnia, The Witcher, Gli Anelli del Potere, Spartacus, 300, La Mummia, Kingdom, Apocalypto, Xena, 10.000 AC, The Northman, Pocahontas, Atlantis.
+Ogni avversario entra con risorse iniziali complete. Camp Rock conserva progressi e perdite permanenti. Una arena tematica per fazione, modello ambientale minimale.
+ChatGPT gestisce narrazione, strategie, dialoghi e decisioni narrative; Python gestisce calcoli, sorteggi, risorse, timer e registri. Prototipo incrementale, niente IA tattica programmata.
+Salvataggi tra incontri e durante gli incontri; non ripetere azioni o sorteggi già risolti.
+Ritratti: 17 immagini; cerimoniale esclusivamente durante la preparazione al sacrificio del personaggio selezionato; standard in ogni altra situazione.
+
+## Da verificare
+Registro CR-01–CR-49 non recuperato integralmente. Soglia Avvento 200 SV e recupero ogni 48 ore menzionati nella chat di migrazione, ma non verificati sulle decisioni originali: non applicarli come regole definitive prima del recupero.
+Formalizzare recuperi, contratti, condizioni di conclusione, arene e primo avversario. Verificare schede e codice. Nessuna importazione implicita di progressi sperimentali.
+Nessun nuovo motore dichiarato implementato o collaudato.
+
+## Ripresa
+Leggere questo checkpoint, README.md, index.html e backup v1. Recuperare le decisioni successive dalla vecchia chat o da backup verificabili. Consolidare il regolamento senza inventare decisioni mancanti. Aggiornare il checkpoint dopo ogni gruppo di decisioni approvate. Non avviare la simulazione prima della verifica.
