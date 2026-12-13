@@ -10,3 +10,13 @@ Approvate da Manuel il 13 dicembre 2026, senza modifiche.
 
 Le decisioni CR2 sono riconvalide esplicite; non implicano il recupero integrale del vecchio registro CR.
 Prossimo blocco: gerarchie e promozioni.
+
+## Secondo blocco — approvato integralmente
+
+- CR2-06 — Azmerys al vertice della gerarchia, con autonomia decisionale.
+- CR2-07 — Gerarchia mortale: somma sacerdotessa, sacerdotessa, accolita, iniziata.
+- CR2-08 — Promozioni permanenti, accesso alle capacità del nuovo rango.
+- CR2-09 — La perdita della somma sacerdotessa non comporta automaticamente sconfitta; successione possibile.
+- CR2-10 — I convertiti possono entrare nella gerarchia e progredire.
+
+Prossimo blocco: ranghi iniziali e condizioni di promozione.
