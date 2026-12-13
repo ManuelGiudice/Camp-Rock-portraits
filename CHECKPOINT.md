@@ -63,3 +63,5 @@ Enid: variante licantropa con muso lupino approvata e salvata come riferimento C
 Ajax: unico ritratto standard con serpenti scoperti approvato e salvato come riferimento ChatGPT; copricapo invariato nell'equipaggiamento. 6/12 standard + 2 varianti. Prossimo Eugene. Binari GitHub pendenti.
 
 Eugene: ritratto standard approvato e salvato come riferimento ChatGPT. Accessori grafici non modificano poteri o inventario. 7/12 standard + 2 varianti. Prossimo Mano. Binari GitHub pendenti.
+
+Mano: ritratto standard approvato e riferimento ChatGPT salvato. 8/12 standard + 2 varianti. Prossimo Morticia. Binari GitHub pendenti.
