@@ -1,5 +1,8 @@
 # Blackthorn — Università delle Arti Occulte
 
+> Fonte operativa prioritaria: REGOLAMENTO_v5.md. Le sezioni storiche e le indicazioni di pendenza superate non prevalgono sulle revisioni approvate. Iniziazione senza tabella fissa; vittoria e costi delle cerimonie definitivi nel v5. Ritratti e arena Blackthorn completati.
+
+
 Fazione 02. Identità e roster approvati; biografie e meccaniche definitive ancora da sviluppare. Universo originale indipendente, università gotica per adulti soprannaturali. Tutti i personaggi umani sono adulti originali, non versioni dei personaggi televisivi.
 
 | Nome | Età | Capacità | PL indicativo |
