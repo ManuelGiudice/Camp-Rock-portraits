@@ -11,3 +11,6 @@ Canon approvato da Manuel: il progetto di Azmerys è finalizzato al suo Avvento.
 
 ## Azmerys e l'origine della Prescelta
 Canon indicato da Manuel: Azmerys è una divinità ingannevole. Alla prima apparizione Connie, già ossessionata dalle sue ricerche, rimase estasiata e iniziò a venerarla. Azmerys perseguiva il proprio Avvento e ordinò a Connie di avere una figlia destinata all'offerta finale per la sua incarnazione. Nella campagna tutti i personaggi sono adulti; questa profezia riguarda Mitchie adulta. La conoscenza della profezia da parte di Mitchie e i sentimenti materni di Connie restano da definire. Nessuna nuova meccanica.
+
+## Connie — corruzione e fanatismo
+Canon approvato da Manuel: Connie è malvagia, totalmente corrotta da Azmerys. La sua devozione prevale sul legame materno; accetta consapevolmente il destino tragico profetizzato per Mitchie adulta, fissato al compimento dei 22 anni. L'Avvento è il suo obiettivo. La natura dei suoi sentimenti materni e ciò che Mitchie conosce della profezia restano da approfondire. Nessuna nuova meccanica.
