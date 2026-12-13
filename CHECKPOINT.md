@@ -135,3 +135,12 @@ Preghiera: 5 PV dell'officiante. Iniziazione: 25 PV della persona iniziata, non 
 
 ## Sacrificio — approvato
 Nessun costo PV aggiuntivo per l'officiante; SV pari al valore individuale approvato, nessun bonus automatico o sorteggio superfluo. Condizioni particolari secondo contratto. Rappresentazione non grafica. Revisione cerimonie conclusa; prossimo passo verifica ritratti guerrieri.
+
+## Guerrieri del Culto — ritratti standard approvati
+| Personaggio | File | Aspetto |
+|---|---|---|
+| Brown | `portraits/culto/guerrieri/brown.png` | Maturo robusto, capelli neri ondulati, barba folta, diadema dorato, armatura a scaglie nera e oro, mantello nero. |
+| Shane | `portraits/culto/guerrieri/shane.png` | Giovane adulto atletico, capelli castano scuro mossi, barba leggera, fascia rossa, anello rosso, posa seduta. |
+| Nate | `portraits/culto/guerrieri/nate.png` | Giovane adulto slanciato, capelli ondulati raccolti, barba accennata, tatuaggi cuneiformi, armatura nera e oro. |
+| Jason | `portraits/culto/guerrieri/jason.png` | Adulto muscoloso, capelli intrecciati, barba folta, cicatrici, tatuaggi cuneiformi, mantello bordeaux, braccia incrociate. |
+Estetica babilonese uniforme, sfondo simbolico delle origini del Culto, non luogo attuale. Le armi illustrate non modificano le dotazioni regolamentari. Riferimenti visivi permanenti salvati. File originali mantenuti per compatibilità.
