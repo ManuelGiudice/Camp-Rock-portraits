@@ -1,3 +1,7 @@
+# Checkpoint corrente — Il Culto di Azmerys
+13 dicembre 2026. Nuova identità narrativa del progetto, già Campaign Camp Rock; repository invariato. Lore consolidata in LORE_CONSOLIDATA.md, 13 profili di base completati. LORE_BOOK.md conserva cronologia. Sistema vigente Campaign_Camp_Rock_v3.md: PV stimati, PL indicativo, SV persistente, niente SM/ST o motore complesso. Nessuna nuova meccanica introdotta dalla lore. Protagonista convertita 1/16; arene 0/16. Ritratti 17/17 caricati secondo storico, associazioni da verificare. Nessun incontro ufficiale iniziato, SV 0/200. Prossimo passo proposto: prologo illustrato e verifica grafica, poi Wednesday e catalogo minimalista. ISTRUZIONI_RIPRESA.md è il punto di ingresso per nuove chat. Lacune regolamentari storiche dichiarate nella scheda della protagonista; non inventare valori. Destini dei personaggi non predeterminati.
+
+## Storico (non operativo se superato)
 # Checkpoint — catalogo v3
 Scheda sintetica Camp Rock salvata in catalogo/01_Camp_Rock.md. Conversione 1/16, con lacune originali dichiarate; nessun incontro ufficiale avviato. Prossimo: recuperare scheda originale Wednesday e convertirla senza inventare caratteristiche. Arene 0/16.
 
