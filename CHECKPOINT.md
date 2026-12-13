@@ -53,3 +53,5 @@ Blackthorn: 12/12 biografie e operatività v4 approvate. Ritratti standard appro
 Bianca: ritratto standard approvato in chat (4/12). File binario non ancora caricato su GitHub. Prossimo: Tyler, forma umana.
 
 Bianca salvata anche come riferimento visivo permanente ChatGPT. Binario GitHub ancora pendente.
+
+Tyler forma umana approvata (5/12 standard). Prossimo: forma Hyde. Caricamento binari GitHub pendente.
