@@ -5,3 +5,6 @@ Manuel precisa che i nomi sono identificativi indicativi e non rappresentano i p
 
 ## Azmerys — voce e linguaggio
 Approvato da Manuel: Azmerys parla con tono di superiorità, consapevole della propria posizione di potere. Linea interpretativa proposta: linguaggio solenne, elegante, autoritario, talvolta sprezzante; l'autorità non richiede necessariamente di alzare la voce. Esempio non vincolante: «Parla, mortale. Hai ottenuto la mia attenzione.» Nessuna nuova meccanica.
+
+## Origini di Connie — la riscoperta
+Canon approvato da Manuel: il progetto di Azmerys è finalizzato al suo Avvento. Connie, archeologa, ritrovò resti dell'antico culto e sviluppò un'ossessione per Azmerys. Nascose tutte le prove della scoperta e portò i reperti nella propria abitazione. Il contatto del sangue di Connie, feritasi con il pugnale ritrovato, attivò il primo dialogo soprannaturale con Azmerys. Le circostanze precise della ferita e il contenuto del primo dialogo non sono ancora definiti. L'eventuale affetto della divinità verso singoli fedeli non è escluso né confermato; l'Avvento resta il suo obiettivo fondamentale. Nessuna nuova meccanica.
