@@ -104,3 +104,5 @@ Archivio Blackthorn organizzato in portraits/blackthorn/{standard,trasformazioni
 - Stato: nessun incontro ufficiale, SV 0/200, collaudo HTML creato; resa browser da confermare. Prossimo: arena Blackthorn semplice, verifica finale e primo incontro ufficiale.
 
 Collaudo Blackthorn: visualizzazione confermata dall'utente. Preferenza approvata: ritratti leggermente più grandi, 48% della griglia dialogo e 50% su schermi fino a 400px, come nei modelli HTML aggiornati. Prossimo: arena Blackthorn.
+
+Regola approvata — arena dello sfidante: ogni incontro della campagna si svolge nell'ambientazione della fazione affrontata dal Culto di Azmerys. Nessun sorteggio dell'arena. Blackthorn è la sede del primo incontro; i dettagli ambientali proposti restano da approvare.
