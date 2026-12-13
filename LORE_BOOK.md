@@ -74,3 +74,6 @@ Canon approvato da Manuel: Brown è il padre biologico di Mitchie, Connie sua ma
 
 ## Segreto della Prescelta e ambizione imperiale
 Canon approvato da Manuel: Connie è l'unica mortale a conoscere la verità sulle origini e sul destino di Mitchie; Brown ne è all'oscuro. Azmerys governa già il proprio regno demoniaco e vuole diventare Imperatrice anche della realtà materiale immaginaria della campagna. L'Avvento è dunque una tappa del suo progetto di dominio. Separare rigorosamente le conoscenze dei personaggi da quelle del narratore. Nessuna nuova meccanica; modalità della conquista e conseguenze cosmologiche ulteriori non definite.
+
+## Mitchie — l'inganno della reincarnazione
+Canon approvato da Manuel: Azmerys induce Mitchie a credere di essere una sua forma reincarnata. In realtà Mitchie non è una reincarnazione della divinità, ma la vittima designata dalla profezia dell'Avvento. La convinzione di Mitchie è sincera; distinguere la sua percezione dalla verità nota ad Azmerys e Connie. Non attribuire a Mitchie poteri divini ereditari non approvati. Nessuna nuova meccanica.
