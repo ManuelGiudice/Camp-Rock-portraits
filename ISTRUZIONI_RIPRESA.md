@@ -12,3 +12,5 @@ Leggere REGOLAMENTO_v4.md come metodo vigente; v3 e precedenti storici per il me
 - Stato: nessun incontro ufficiale, SV 0/200, collaudo HTML creato; resa browser da confermare. Prossimo: arena Blackthorn semplice, verifica finale e primo incontro ufficiale.
 
 Collaudo Blackthorn: visualizzazione confermata dall'utente. Preferenza approvata: ritratti leggermente più grandi, 48% della griglia dialogo e 50% su schermi fino a 400px, come nei modelli HTML aggiornati. Prossimo: arena Blackthorn.
+
+Standard grafico permanente: usare il modello HTML aggiornato (sfondo scuro, cornici dorate, font da romanzo, narrazione a larghezza intera, ritratti affiancati senza ritagli al 48%/50%). Non riprogettare per ogni capitolo. Conservare progressi approvati, aggiornare checkpoint a ogni fase significativa; proposte non approvate non diventano canoniche. Semplicità ed efficienza prioritarie.
