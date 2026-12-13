@@ -1,3 +1,7 @@
+# Checkpoint 13 dicembre 2026
+Nessun incontro ufficiale iniziato. Recupero della vecchia conversazione terminato. Consultare ISTRUZIONI_RIPRESA.md e i documenti collegati. Regolamento: indice CR-01–50 salvato, alcuni dettagli non trascritti integralmente; backup v2 storico parziale. Prossimo passo: verificare associazione 17 ritratti, modello HTML, capitolo dimostrativo, revisione Wednesday, collaudo motore minimale. Lore in lavorazione. Non dichiarare implementazioni o test non eseguiti.
+
+## Checkpoint precedente (storico)
 # Campaign Camp Rock — checkpoint provvisorio 2026-12-13
 
 Progetto autonomo, non torneo Multiverse Arena. Stato: progettazione, nessun incontro ufficiale avviato o importato in questo checkpoint.
