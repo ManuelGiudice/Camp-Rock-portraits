@@ -42,3 +42,6 @@ Nessun nuovo motore dichiarato implementato o collaudato.
 
 ## Ripresa
 Leggere questo checkpoint, README.md, index.html e backup v1. Recuperare le decisioni successive dalla vecchia chat o da backup verificabili. Consolidare il regolamento senza inventare decisioni mancanti. Aggiornare il checkpoint dopo ogni gruppo di decisioni approvate. Non avviare la simulazione prima della verifica.
+
+## Checkpoint v4
+Metodo Narrativa essenziale approvato (REGOLAMENTO_v4.md). Blackthorn 12/12 profili e operatività minimalista approvati, ritratti e arena pendenti. Prologo dimostrativo pubblicato e approvato nella corrispondenza immagini/dialoghi; ingrandimento CSS salvato, visualizzazione aggiornata non confermata. Nessun incontro ufficiale, SV 0/200 invariati. Prossimo passo ritratti Blackthorn.
