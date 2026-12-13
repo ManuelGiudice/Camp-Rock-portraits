@@ -56,3 +56,6 @@ Canon approvato da Manuel: durante il rito di Iniziazione Azmerys possiede parzi
 
 ## Dottrina — prestigio e rivalità
 Canon approvato da Manuel: l'influenza della possessione è uguale per tutte le iniziate, indipendentemente dal rango; le differenze comportamentali dipendono dalle personalità. Lo status sociale è importantissimo nel culto, alimentando gelosia, ambizione e desiderio di dimostrare il proprio valore ad Azmerys. Competizione, invidia, superbia e rivalità sono possibili sviluppi narrativi, non reazioni obbligatorie. Nessun contatore o algoritmo aggiuntivo.
+
+## Gerarchia — Predilette e cronologia universitaria
+Canon approvato da Manuel: Caitlyn e Peggy sono leggermente superiori alle Ordinarie nella gerarchia, ma non sono ancora Sacerdotesse. Appartengono al culto da due anni. Tutte le ragazze del gruppo universitario frequentano il quinto anno di archeologia. Non attribuire automaticamente la stessa anzianità di appartenenza alle altre senza conferma. Nessuna nuova meccanica.
