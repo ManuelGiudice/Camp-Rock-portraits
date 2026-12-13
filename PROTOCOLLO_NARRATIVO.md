@@ -18,3 +18,12 @@ Manuel approva lo stesso livello di esplicitazione narrativa per combattimenti e
 - Progressione: utilizzare effettivamente iniziazioni, investiture, sacrifici, contratti, grazie, Rito della Carne e assoggettamento quando motivati e consentiti. Rispettare costi, requisiti, interruzioni, probabilità ed esiti; nessun SV gratuito o esito predeterminato. Mantenere rappresentazione non grafica e dignità delle vittime secondo le direttive precedenti.
 - Autonomia: tutti i personaggi di entrambe le fazioni perseguono interessi coerenti, prendono iniziative, commettono errori e affrontano conseguenze. Rendere operative le ambizioni di Caitlyn e Peggy, la posizione di Mitchie e le responsabilità di Connie, senza imporre esiti.
 - Applicazione dal capitolo XIV: meno diplomazia ripetitiva, più azione, soprannaturale, intrighi e presenza di Azmerys. Conservare integralmente i capitoli I–XIII e lo stato del checkpoint. Nessuna modifica al regolamento v5, alle statistiche o alle meccaniche approvate.
+
+
+## Direttive approvate dal capitolo XXV — centralità di Azmerys
+- Azmerys agisce autonomamente per l'incarnazione, l'espansione del Culto e l'accumulo di SV; evitare che sia ridotta a dispensatrice di incarichi marginali.
+- Le richieste di sacrifici umani immaginari tornano centrali quando coerenti con lore, opportunità e regolamento; rappresentazione non grafica, senza dettagli procedurali, mantenendo dignità e autonomia dei personaggi.
+- Grazie e potenziamenti devono essere proporzionati alla rilevanza delle imprese, anche persistenti quando consentiti dal regolamento; specificare condizioni, effetti e limiti. Nessun potere arbitrario o ricompensa garantita.
+- Azmerys manifesta preferenze, ambizione, soddisfazione e disappunto; propone tentazioni significative e prove di devozione, senza predeterminare le scelte o gli esiti.
+- Rendere più incisiva la progressione verso 200 SV mediante eventi effettivi conformi alle regole, senza aumentare artificialmente i valori o alterare le probabilità.
+- Applicazione dal capitolo XXV, senza modifiche retroattive ai capitoli I–XXIV, ai PV, SV, contratti o grazie già registrati. Nessuna modifica implicita al regolamento.
