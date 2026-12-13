@@ -1,3 +1,6 @@
+# Scheda storica — nome precedente
+La scheda operativa è [01 Il Culto di Azmerys](01_Culto_di_Azmerys.md). Questo percorso è conservato per compatibilità e archivio; non usarlo come fonte operativa.
+
 # Catalogo v3 — 01 Camp Rock
 
 > Fonte operativa prioritaria: REGOLAMENTO_v5.md. Le sezioni storiche e le indicazioni di pendenza superate non prevalgono sulle revisioni approvate. Iniziazione senza tabella fissa; vittoria e costi delle cerimonie definitivi nel v5. Ritratti e arena Blackthorn completati.
