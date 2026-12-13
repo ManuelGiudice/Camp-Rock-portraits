@@ -1,3 +1,7 @@
+# Checkpoint — v3 minimalista
+Priorità: Campaign_Camp_Rock_v3.md, ultima direttiva minimalista. PV stimati, PL e SV mantenuti; contabilità continua eliminata. Prossimo passo: breve collaudo narrativo. Nessun incontro ufficiale iniziato. Dettagli non definiti non vanno inventati.
+
+## Storico
 # Checkpoint — passaggio v3 narrativa
 Approccio semplificato approvato. Leggere prioritariamente Campaign_Camp_Rock_v3.md; v2 e CR originali sono storico e riferimento per meccaniche non modificate. PV mantenuti con danni e guarigioni stimati da ChatGPT. Prossima decisione: gestione armi e protezioni. Nessun incontro ufficiale iniziato.
 
