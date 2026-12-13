@@ -85,3 +85,6 @@ Bianca: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 4 cerim
 Morticia: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 5 cerimoniali. Prossima Larissa. Binari GitHub pendenti.
 
 Larissa: variante cerimoniale approvata. Riferimento visivo salvato. 20/20 immagini realizzate: 12 standard, 2 trasformazioni, 6 cerimoniali. Prossimo: arena Blackthorn. Binari GitHub pendenti.
+
+## Archivio Blackthorn completato
+20/20 PNG verificati nel repository (radice). Indice definitivo: [BLACKTHORN_PORTRAITS.md](BLACKTHORN_PORTRAITS.md). Il precedente stato di caricamento pendente è superato. Prossima fase: arena Blackthorn.
