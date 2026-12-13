@@ -29,3 +29,6 @@ Canon approvato da Manuel: Azmerys è percepita dalle fedeli come una donna bell
 
 ## Dottrina — condizione maschile
 Canon approvato da Manuel: nella dottrina discriminatoria del culto immaginario gli uomini sono considerati inferiori e principalmente strumenti di combattimento. La gerarchia religiosa è femminile, quella militare subordinata all'autorità religiosa. Non presentare tali credenze come verità oggettive del narratore. Le convinzioni personali dei guerrieri, le loro motivazioni e le eventuali reazioni alla subordinazione rimangono da definire. Nessuna nuova meccanica.
+
+## Dottrina — devozione dei guerrieri
+Canon approvato da Manuel: gli uomini del culto percepiscono Azmerys come una donna perfetta, ne sono quasi innamorati e obbediscono ciecamente alla sua volontà. Contrasto narrativo con le sacerdotesse, che aspirano a emularla. La devozione maschile è una caratteristica dei personaggi immaginari del culto, non una generalizzazione sugli uomini. Azmerys persegue il proprio Avvento. Nessun algoritmo di fedeltà; profili individuali ancora da approfondire.
