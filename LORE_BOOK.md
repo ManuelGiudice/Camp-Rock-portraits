@@ -53,3 +53,6 @@ Canon approvato da Manuel: Tess è una studentessa adulta di archeologia, prigio
 
 ## Iniziazione — possessione parziale inconsapevole
 Canon approvato da Manuel: durante il rito di Iniziazione Azmerys possiede parzialmente l'iniziata attraverso la propria presenza demoniaca. La persona percepisce la devozione conseguente come una scelta propria, senza riconoscere la manipolazione soprannaturale. Restano valide la permanenza della corruzione, la conservazione della personalità e il libero arbitrio parziale già stabiliti. Nessuna nuova statistica o meccanica.
+
+## Dottrina — prestigio e rivalità
+Canon approvato da Manuel: l'influenza della possessione è uguale per tutte le iniziate, indipendentemente dal rango; le differenze comportamentali dipendono dalle personalità. Lo status sociale è importantissimo nel culto, alimentando gelosia, ambizione e desiderio di dimostrare il proprio valore ad Azmerys. Competizione, invidia, superbia e rivalità sono possibili sviluppi narrativi, non reazioni obbligatorie. Nessun contatore o algoritmo aggiuntivo.
