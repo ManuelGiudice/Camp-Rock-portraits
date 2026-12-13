@@ -55,3 +55,5 @@ Bianca: ritratto standard approvato in chat (4/12). File binario non ancora cari
 Bianca salvata anche come riferimento visivo permanente ChatGPT. Binario GitHub ancora pendente.
 
 Tyler forma umana approvata (5/12 standard). Prossimo: forma Hyde. Caricamento binari GitHub pendente.
+
+Tyler: forma umana e variante Hyde approvate e salvate come riferimenti ChatGPT. Standard 5/12, varianti 1. Prossimo Ajax. Binari GitHub pendenti.
