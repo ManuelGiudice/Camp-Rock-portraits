@@ -41,3 +41,6 @@ Canon approvato da Manuel: Azmerys è un demone privo di forma propria; assume f
 
 ## Dottrina — libero arbitrio e corruzione demoniaca
 Canon approvato da Manuel: i fedeli conservano un libero arbitrio parziale, profondamente condizionato dall'influenza demoniaca di Azmerys dopo l'ingresso nel culto, anche tramite Iniziazione o Assoggettamento. Linea interpretativa: personalità, intelligenza, ricordi e ambizioni permangono, mentre giudizio morale, percezione della divinità e devozione risultano distorti. Si tratta di una corruzione soprannaturale immaginaria, non di una condizione psichiatrica reale. Non introdurre contatori di fedeltà o nuovi algoritmi. Reversibilità e limiti precisi ancora non definiti.
+
+## Dottrina — permanenza dell'influenza demoniaca
+Canon approvato da Manuel: l'influenza demoniaca di Azmerys sui membri del culto è permanente, anche in caso di distruzione della sua manifestazione fisica. Rimane il libero arbitrio parziale già stabilito. Questa permanenza riguarda la corruzione dei fedeli, inclusi gli iniziati e gli assoggettati permanentemente, e non modifica automaticamente la durata degli effetti temporanei dei poteri. Nessuna nuova meccanica.
