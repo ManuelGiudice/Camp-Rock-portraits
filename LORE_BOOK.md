@@ -62,3 +62,6 @@ Canon approvato da Manuel: Caitlyn e Peggy sono leggermente superiori alle Ordin
 
 ## Profili individuali — Caitlyn e Peggy
 Canon approvato da Manuel: esiste rivalità tra le due Predilette. Caitlyn è più intraprendente e ambiziosa; Peggy è più devota e disciplinata. Linee interpretative non vincolanti: Caitlyn ricerca riconoscimento attraverso l'iniziativa, Peggy attraverso la dedizione e il rispetto della gerarchia. Possibili contrasti fra impazienza e remissività, senza presumere odio reciproco. Nessuna nuova meccanica.
+
+## Profili individuali — conferma delle cinque fedeli
+Manuel approva le linee interpretative precedentemente proposte per Caitlyn e Peggy: Caitlyn intraprendente, ambiziosa e competitiva, cerca riconoscimento tramite iniziativa; Peggy devota e disciplinata, cerca riconoscimento tramite dedizione e rispetto gerarchico. Rivalità reciproca, possibili contrasti tra impazienza e remissività senza odio obbligatorio. Approva inoltre Ella vanitosa, invidiosa e interessata al prestigio; Lola estroversa, impulsiva ed entusiasta dell'appartenenza al culto; Dana riservata, riflessiva e astuta, osserva prima di agire. Sono linee guida flessibili per dialoghi, decisioni e reazioni, non copioni fissi. Nessuna nuova meccanica.
