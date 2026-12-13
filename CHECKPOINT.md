@@ -94,3 +94,11 @@ Rete arcana approvata: cattura riuscita sopprime i poteri di Blackthorn e annull
 Compatibilità rituale Blackthorn risolta: rete arcana e Mano incompatibile approvati. Semplicità v4 prioritaria. Prossima fase: organizzazione visiva e arena.
 
 Archivio Blackthorn organizzato in portraits/blackthorn/{standard,trasformazioni,cerimoniali}; indice aggiornato. Originali in radice conservati per compatibilità. Prossimo: arena Blackthorn.
+
+## Continuità tra chat — metodo operativo approvato
+- Progetto autonomo Il Culto di Azmerys, non Multiverse Arena. Priorità: semplicità meccanica, profondità narrativa, niente motori o contatori superflui.
+- Le simulazioni illustrate si pubblicano come pagine HTML su GitHub Pages, NON come semplici link ai singoli ritratti in chat. Riutilizzare stile e dimensioni del prologo.html, con immagini accanto ai dialoghi e percorsi dagli indici ufficiali. Base: https://manuelgiudice.github.io/Camp-Rock-portraits/ . Collaudo: collaudo-blackthorn.html (non canonico). Verificare esito del deployment prima di consegnare il link; se ancora in corso dichiararlo. Fornire link diretto copiabile.
+- Blackthorn: 20 ritratti verificati in portraits/blackthorn/ (standard, trasformazioni, cerimoniali), indice BLACKTHORN_PORTRAITS.md; originali mantenuti per compatibilità. Non rigenerare immagini esistenti.
+- Conservare capitoli ufficiali, ritratti approvati, lore, regolamento e checkpoint. Pulizia di test, duplicati e temporanei solo in futuro quando necessaria, dopo verifica dipendenze; nessuna cancellazione ora. Indice dei capitoli proposto, non ancora implementato.
+- Aggiornare checkpoint a ogni progresso significativo e prima di migrare chat. All'avvio di una nuova chat leggere ISTRUZIONI_RIPRESA.md, CHECKPOINT.md, REGOLAMENTO_v4.md e protocolli narrativo/visivo, poi le schede e gli indici pertinenti. Non affidarsi soltanto alla memoria della chat.
+- Stato: nessun incontro ufficiale, SV 0/200, collaudo HTML creato; resa browser da confermare. Prossimo: arena Blackthorn semplice, verifica finale e primo incontro ufficiale.
