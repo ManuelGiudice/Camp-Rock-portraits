@@ -150,3 +150,6 @@ Stato operativo prioritario: nessun incontro ufficiale iniziato, 11 fedeli + Tes
 
 ## Uniformazione del nome del progetto
 Titolo operativo e galleria: Il Culto di Azmerys. Scheda protagonista: catalogo/01_Culto_di_Azmerys.md. Il vecchio percorso e i documenti storici restano per compatibilità, non fonti operative. Repository e URL GitHub Pages invariati per preservare i collegamenti. Nessuna modifica alle meccaniche o allo stato della campagna.
+
+## Campagna ufficiale — Blackthorn, capitolo I
+Pagina blackthorn.html creata, capitolo Oltre la nebbia. Tramonto verso sera, fase lunare non ancora determinata. Culto nel santuario, Blackthorn nell'università. Connie ha pregato: 100→95 PV (5 PV); tutti gli altri invariati. Azmerys ha chiesto conoscenza del luogo senza promettere ricompensa: nessun contratto attivo. Agnes ha notato un bagliore presso la cappella, senza identificare il Culto; Larissa informata, vieta uscite solitarie. Tess ancora prigioniera. Nessuna trasformazione, nessun evento decisivo probabilistico, nessun tiro effettuato. SV 0/200, nessuna perdita, nessun cambio inventario o appartenenza. Incontro in corso, non concluso. Riprendere dopo la riunione di Larissa, senza ripetere la preghiera. Pubblicazione progressiva sulla stessa pagina, verifica deployment necessaria.
