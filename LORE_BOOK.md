@@ -83,3 +83,6 @@ Canon approvato da Manuel: Mitchie sa di essere mortale, pur credendo di rappres
 
 ## Mitchie — altezzosità e rivalità sociali
 Canon approvato da Manuel: Mitchie è altezzosa; le altre la considerano una principessa. Tra loro sparlano e si confrontano, ma difficilmente riescono ad avere un confronto sincero con Mitchie. Tutte aspirano a essere la favorita di Azmerys. La differenza gerarchica condiziona le amicizie universitarie. Interpretazioni flessibili: Caitlyn ambisce al prestigio di Mitchie; Peggy rispetta la gerarchia pur desiderando attenzione divina; Ella invidia i privilegi; Lola alterna ammirazione e pettegolezzi; Dana osserva con discrezione. Non fissare reazioni obbligatorie né modificare ranghi o statistiche. Nessuna nuova meccanica.
+
+## Connie — autorità materna e funzione religiosa
+Canon approvato da Manuel: Connie è materna ma rigida nel far rispettare le regole del culto. Agisce spesso da tramite con Azmerys e svolge personalmente i sacrifici rituali. Linea interpretativa: tono premuroso e rassicurante in contrasto con il fanatismo e la crudeltà religiosa già stabiliti. Non implica esclusività delle funzioni rituali né modifica le regole esistenti. Rappresentazione narrativa non grafica. Nessuna nuova meccanica.
