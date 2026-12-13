@@ -80,3 +80,6 @@ Canon approvato da Manuel: Azmerys induce Mitchie a credere di essere una sua fo
 
 ## Mitchie — precisazione sulla mortalità
 Canon approvato da Manuel: Mitchie sa di essere mortale, pur credendo di rappresentare una forma reincarnata di Azmerys. Non si ritiene immortale. A causa della propria devozione condizionata dalla corruzione demoniaca, sarebbe disposta a morire per Azmerys, ma ignora di essere la vittima designata dell'Avvento. Questa precisazione prevale su eventuali interpretazioni precedenti della sua presunta natura divina. Nessuna nuova meccanica.
+
+## Mitchie — altezzosità e rivalità sociali
+Canon approvato da Manuel: Mitchie è altezzosa; le altre la considerano una principessa. Tra loro sparlano e si confrontano, ma difficilmente riescono ad avere un confronto sincero con Mitchie. Tutte aspirano a essere la favorita di Azmerys. La differenza gerarchica condiziona le amicizie universitarie. Interpretazioni flessibili: Caitlyn ambisce al prestigio di Mitchie; Peggy rispetta la gerarchia pur desiderando attenzione divina; Ella invidia i privilegi; Lola alterna ammirazione e pettegolezzi; Dana osserva con discrezione. Non fissare reazioni obbligatorie né modificare ranghi o statistiche. Nessuna nuova meccanica.
