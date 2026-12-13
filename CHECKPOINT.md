@@ -73,3 +73,5 @@ Gómez: ritratto standard approvato e riferimento ChatGPT salvato. 10/12 standar
 Larissa: ritratto standard approvato e riferimento ChatGPT salvato. 11/12 standard + 2 varianti. Prossimo Pugsley. Binari GitHub pendenti.
 
 Pugsley: ritratto adulto approvato e riferimento ChatGPT salvato. Archivio visivo completo: 12/12 standard + 2 trasformazioni. Prossimo: arena Blackthorn. Binari GitHub pendenti.
+
+Wednesday: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 1 cerimoniale. Prossimo Enid. Binari GitHub pendenti.
