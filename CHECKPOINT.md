@@ -120,3 +120,6 @@ Eliminati dalla gestione operativa timer e cooldown aggiornati continuamente, co
 
 ## Condizioni definitive di conclusione — approvate
 Due soli esiti: vittoria del Culto quando tutti i componenti avversari sono morti (anche per sacrificio) oppure effettivamente imprigionati, anche in combinazione; sconfitta quando il Culto viene eliminato completamente, con fine della campagna. Nessuna ritirata come esito conclusivo, nessuna vittoria per semplice perdita della resistenza organizzata. Nessun limite temporale artificiale. La conversione da sola non è stata specificata come condizione conclusiva: eventuale caso da chiarire. Narrazione non grafica secondo protocollo vigente.
+
+## Regolamento v5 — fonte operativa vigente
+Leggere prioritariamente REGOLAMENTO_v5.md al posto di v4. Progetto autonomo, Multiverse Arena solo ispirazione facoltativa per future fazioni. Archivi precedenti conservati. Autonomia richieste e grazie consolidata. Restano da confermare conteggio convertiti per vittoria e provenienza tabella iniziazione, oltre ai dettagli rituali mancanti se necessari. Nessun incontro ufficiale iniziato; SV 0/200.
