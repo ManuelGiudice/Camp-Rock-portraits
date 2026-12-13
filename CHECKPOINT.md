@@ -1,3 +1,6 @@
+# Checkpoint — catalogo v3
+Scheda sintetica Camp Rock salvata in catalogo/01_Camp_Rock.md. Conversione 1/16, con lacune originali dichiarate; nessun incontro ufficiale avviato. Prossimo: recuperare scheda originale Wednesday e convertirla senza inventare caratteristiche. Arene 0/16.
+
 # Checkpoint — semplificazione catalogo
 Direttiva universale salvata in Campaign_Camp_Rock_v3.md. Breve collaudo narrativo non ufficiale eseguito; nessuna conseguenza sulla campagna. Prossimo passo: convertire le schede originali di Camp Rock, avversari e arene secondo criterio minimalista, iniziando da Camp Rock e Wednesday; verificare fonti, non inventare. Nessun incontro ufficiale iniziato.
 
