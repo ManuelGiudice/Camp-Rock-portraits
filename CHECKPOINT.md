@@ -102,3 +102,5 @@ Archivio Blackthorn organizzato in portraits/blackthorn/{standard,trasformazioni
 - Conservare capitoli ufficiali, ritratti approvati, lore, regolamento e checkpoint. Pulizia di test, duplicati e temporanei solo in futuro quando necessaria, dopo verifica dipendenze; nessuna cancellazione ora. Indice dei capitoli proposto, non ancora implementato.
 - Aggiornare checkpoint a ogni progresso significativo e prima di migrare chat. All'avvio di una nuova chat leggere ISTRUZIONI_RIPRESA.md, CHECKPOINT.md, REGOLAMENTO_v4.md e protocolli narrativo/visivo, poi le schede e gli indici pertinenti. Non affidarsi soltanto alla memoria della chat.
 - Stato: nessun incontro ufficiale, SV 0/200, collaudo HTML creato; resa browser da confermare. Prossimo: arena Blackthorn semplice, verifica finale e primo incontro ufficiale.
+
+Collaudo Blackthorn: visualizzazione confermata dall'utente. Preferenza approvata: ritratti leggermente più grandi, 48% della griglia dialogo e 50% su schermi fino a 400px, come nei modelli HTML aggiornati. Prossimo: arena Blackthorn.
