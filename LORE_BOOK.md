@@ -50,3 +50,6 @@ Canon approvato da Manuel: le altre fedeli sono amiche adulte di Mitchie conosci
 
 ## Origini delle fedeli — iniziazione e Tess
 Canon approvato da Manuel: Tess è una studentessa adulta di archeologia, prigioniera e non ancora convertita. Caitlyn, Peggy, Ella, Lola e Dana hanno attraversato lo stesso rito di conversione; la corruzione demoniaca le induce a considerare il servizio ad Azmerys lo scopo della loro vita, anche davanti alla prospettiva della morte. Mitchie condivide il fanatismo e la disponibilità a morire per il culto, ma ignora il destino personale stabilito da Connie e Azmerys. Conservare individualità e libero arbitrio parziale; non predeterminare le reazioni alle singole scene. Nessuna nuova meccanica.
+
+## Iniziazione — possessione parziale inconsapevole
+Canon approvato da Manuel: durante il rito di Iniziazione Azmerys possiede parzialmente l'iniziata attraverso la propria presenza demoniaca. La persona percepisce la devozione conseguente come una scelta propria, senza riconoscere la manipolazione soprannaturale. Restano valide la permanenza della corruzione, la conservazione della personalità e il libero arbitrio parziale già stabiliti. Nessuna nuova statistica o meccanica.
