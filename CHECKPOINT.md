@@ -81,3 +81,5 @@ Enid: variante cerimoniale approvata e riferimento salvato. 12 standard + 2 tras
 Agnes: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 3 cerimoniali. Prossima Bianca. Binari GitHub pendenti.
 
 Bianca: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 4 cerimoniali. Prossima Morticia. Binari GitHub pendenti.
+
+Morticia: variante cerimoniale approvata. 12 standard + 2 trasformazioni + 5 cerimoniali. Prossima Larissa. Binari GitHub pendenti.
