@@ -15,3 +15,6 @@ Schede catalogo, LORE_CONSOLIDATA.md, PROTOCOLLO_NARRATIVO.md, PROTOCOLLO_VISIVO
 
 ## Neutralizzazione e appartenenza — approvazione definitiva
 Avversari morti, effettivamente imprigionati o permanentemente passati al Culto non contano più nella fazione nemica ai fini della vittoria. Donne: cattura, prigionia, iniziazione o assoggettamento, oltre agli esiti mortali previsti. Uomini: niente prigionia o sacrificio; passaggio al Culto esclusivamente mediante grazia di Assoggettamento concessa da Azmerys, con ingresso nella componente militare e conservazione delle capacità. Mano resta incompatibile con rituali. Due soli esiti conclusivi invariati. Regola della fazione immaginaria, non principio del narratore.
+
+## Iniziazione — revisione approvata
+Sostituisce ogni tabella precedente: costo 25 PV, +0,5 SV solo al successo, interrompibile. Un solo D100; probabilità dichiarata prima del tiro sulla base di resistenza, circostanze ed esperienza dell'officiante. Corruzione permanente secondo lore al successo. Nessuna tabella fissa. Punto iniziazione chiuso.
