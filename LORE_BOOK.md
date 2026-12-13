@@ -44,3 +44,6 @@ Canon approvato da Manuel: i fedeli conservano un libero arbitrio parziale, prof
 
 ## Dottrina — permanenza dell'influenza demoniaca
 Canon approvato da Manuel: l'influenza demoniaca di Azmerys sui membri del culto è permanente, anche in caso di distruzione della sua manifestazione fisica. Rimane il libero arbitrio parziale già stabilito. Questa permanenza riguarda la corruzione dei fedeli, inclusi gli iniziati e gli assoggettati permanentemente, e non modifica automaticamente la durata degli effetti temporanei dei poteri. Nessuna nuova meccanica.
+
+## Origini del culto moderno — ambiente universitario
+Canon approvato da Manuel: le altre fedeli sono amiche adulte di Mitchie conosciute all'università di archeologia e convertite da lei. Anche i ragazzi provengono da questo ambiente e sono stati convertiti; Brown è professore di archeologia come Connie. Il gruppo condivide dunque un'origine universitaria. I rapporti individuali precedenti alla conversione, le circostanze specifiche di ciascuna conversione e la storia di Tess restano da definire. Nessuna nuova meccanica.
