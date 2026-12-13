@@ -14,3 +14,6 @@ Canon indicato da Manuel: Azmerys è una divinità ingannevole. Alla prima appar
 
 ## Connie — corruzione e fanatismo
 Canon approvato da Manuel: Connie è malvagia, totalmente corrotta da Azmerys. La sua devozione prevale sul legame materno; accetta consapevolmente il destino tragico profetizzato per Mitchie adulta, fissato al compimento dei 22 anni. L'Avvento è il suo obiettivo. La natura dei suoi sentimenti materni e ciò che Mitchie conosce della profezia restano da approfondire. Nessuna nuova meccanica.
+
+## Mitchie — la Prescelta inconsapevole
+Canon approvato da Manuel: Mitchie ha appreso dalla madre la dottrina del culto ed è una fanatica religiosa. Ignora il destino finale stabilito per lei da Connie e Azmerys. La dottrina del culto resta da approfondire separatamente. Non predeterminare le sue reazioni future alla scoperta della verità. Nessuna nuova meccanica.
