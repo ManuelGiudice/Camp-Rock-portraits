@@ -1,4 +1,4 @@
-# Campaign Camp Rock — decisioni riconvalidate
+# Il Culto di Azmerys — decisioni riconvalidate
 
 Approvate da Manuel il 13 dicembre 2026, senza modifiche.
 
