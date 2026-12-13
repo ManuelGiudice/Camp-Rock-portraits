@@ -45,3 +45,6 @@ Leggere questo checkpoint, README.md, index.html e backup v1. Recuperare le deci
 
 ## Checkpoint v4
 Metodo Narrativa essenziale approvato (REGOLAMENTO_v4.md). Blackthorn 12/12 profili e operatività minimalista approvati, ritratti e arena pendenti. Prologo dimostrativo pubblicato e approvato nella corrispondenza immagini/dialoghi; ingrandimento CSS salvato, visualizzazione aggiornata non confermata. Nessun incontro ufficiale, SV 0/200 invariati. Prossimo passo ritratti Blackthorn.
+
+## Migrazione — 13 dicembre 2026
+Blackthorn: 12/12 biografie e operatività v4 approvate. Ritratti standard approvati e salvati come riferimenti ChatGPT: Wednesday, Enid, Agnes (3/12), non ancora caricati su GitHub. Bianca 4/12 ancora da generare; precedente tentativo bloccato. Proseguire con personaggi originali adulti, poi arena. Varianti cerimoniali soltanto quando necessarie. Nessun incontro ufficiale iniziato, SV 0/200. Compatibilità rituale creature non umane pendente.
