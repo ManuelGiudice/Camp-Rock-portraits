@@ -930,3 +930,7 @@ I civili possono comparire senza ritratto ordinario. Per eventuali scene cerimon
 - daenerys: [file_000000008ae082108ee72be14f431923.png](file_000000008ae082108ee72be14f431923.png)
 
 Originali mantenuti per compatibilità; file scartati e non identificati esclusi dall'indice. Nessuna cancellazione degli archivi storici.
+
+
+## Identità grafica approvata — Stagione III
+Estetica imperiale esclusiva della III: sfondo nero ossidiana #141015, titoli e nomi oro antico #d5b16b (accento #c6a15b), decorazioni bordeaux #722f37, testo narrativo avorio #ddd4c6, dialoghi #eee0ca. Titoli serif medievali eleganti (Georgia o equivalente), testo leggibile su cellulare, emblema solare e separatori sobri. Conservare dimensioni ritratti approvate (48% desktop, 50% fino a 400px). Non modificare le stagioni precedenti. L'anteprima non è canonica. Applicare al nuovo HTML alla prima pubblicazione.
