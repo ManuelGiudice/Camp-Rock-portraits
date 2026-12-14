@@ -104,3 +104,7 @@ L'Offerta Riparatrice è un sacrificio nella finzione: il nome e il significato 
 
 ## Intimità consensuale — precisazione permanente approvata
 I personaggi adulti possono avere rapporti sessuali consensuali canonici, dichiarati inequivocabilmente nella prosa (ad esempio «fecero l'amore»), senza descrizione esplicita dell'atto. Sono ammessi corteggiamento, baci, affetto, desiderio, doppi sensi, risvegli insieme, conversazioni e conseguenze sentimentali e politiche, comprese eventuali infedeltà. Preservare autonomia e consenso autentico, distinto da coercizione e dominio soprannaturale; nessuna sessualizzazione della violenza. Registrare gli sviluppi effettivi nel checkpoint. Nessuna coppia o rapporto predeterminato; gli esempi discussi non sono eventi canonici. Nessuna nuova meccanica.
+
+
+## Celebrazioni accompagnate da offerte civili
+Le offerte civili immaginarie mantengono la cornice liturgica e le regole editoriali non grafiche ordinarie, con minore solennità e funzione narrativa secondaria rispetto a investiture, iniziazioni o celebrazioni importanti. Nessun requisito obbligatorio, 0 SV, nessuna ricompensa automatica. Nessuna descrizione procedurale di violenza.
