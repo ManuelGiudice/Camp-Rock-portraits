@@ -108,3 +108,7 @@ I personaggi adulti possono avere rapporti sessuali consensuali canonici, dichia
 
 ## Celebrazioni accompagnate da offerte civili
 Le offerte civili immaginarie mantengono la cornice liturgica e le regole editoriali non grafiche ordinarie, con minore solennità e funzione narrativa secondaria rispetto a investiture, iniziazioni o celebrazioni importanti. Nessun requisito obbligatorio, 0 SV, nessuna ricompensa automatica. Nessuna descrizione procedurale di violenza.
+
+
+## Quotidianità e ritmo — Stagione III
+Direttiva approvata: dare spazio alla vita quotidiana senza renderla il fulcro della storia. Pasti, riposo, addestramento, banchetti e conversazioni private servono a caratterizzazione, relazioni e trama. Priorità a politica, conflitti, religione, soprannaturale e sviluppi significativi. Gestione narrativa del tempo con fasce indicative mattina, pomeriggio, sera e notte e salti temporali coerenti; nessun turno obbligatorio o nuovo motore.
