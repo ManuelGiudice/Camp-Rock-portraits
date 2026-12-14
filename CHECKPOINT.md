@@ -428,3 +428,7 @@ Jaime–Brienne: possibile corteggiamento clandestino; Cersei–Brienne: possibi
 
 ## Conclusione flessibile della Stagione III
 Da valutare in corso d'opera. Obiettivo del Culto: posizione dominante ad Approdo del Re, mediante sacrifici immaginari di una parte consistente degli avversari, conversioni e nuovi membri, influenza politica e militare. Nessuna quota rigida, vittoria garantita o destino individuale predeterminato. Conservare autonomia delle fazioni e condizioni globali del regolamento v5. Possibili superstiti e accordi; chiusura coerente delle sottotrame principali.
+
+
+## Archivio civile facoltativo — Stagione III
+I civili possono comparire senza ritratto ordinario. Per eventuali scene cerimoniali non grafiche utilizzare solo le varianti pertinenti approvate: locandiera `file_00000000a460821094006f7fe239abec.png` e mercante di fiori `file_00000000a08481f4990569c097799adc.png`. Pool ampliabile successivamente con approvazione dell'utente; nessuna generazione autonoma. Archivio civile non bloccante per l'inizio della stagione. Offerte civili 0 SV.
