@@ -295,3 +295,6 @@ Applicare la nuova sezione «Tradizioni liturgiche e identità religiosa» in PR
 
 ## Revisione editoriale del capitolo LIV
 Su approvazione Manuel, applicate retroattivamente al solo capitolo LIV le tradizioni liturgiche appena consolidate: atmosfera di rinascita, flauto, coro, fiori, incenso, lettura dottrinale, partecipazione delle adepte e autorità della Principessa e della Regina. Esito canonico, costi, SV, grazie, ranghi e stato di gioco invariati. Nessun nuovo sorteggio; le estrazioni registrate nei blocchi precedenti non sono state rieseguite né indipendentemente verificate in questa revisione. Resto dei capitoli LII–LVI invariato; ripresa LVII.
+
+## Incarico militare di Brienne — approvato dalla ripresa LVII
+Brienne di Tarth, già convertita permanentemente e adepta ordinaria, viene assegnata stabilmente alla componente combattente al comando di Brown, insieme a Nate e Sandor. Conserva PV100, PL5, Giuramento, armatura, capacità e rango religioso; nessuna investitura sacerdotale, nuova grazia, promozione militare o costo. L'incarico sarà rappresentato dal LVII; capitoli precedenti invariati.
