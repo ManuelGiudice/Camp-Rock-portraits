@@ -4,3 +4,7 @@ Massimo 15 illustrazioni generiche previste: preghiera altare/apparizione; inizi
 
 ## Controllo obbligatorio delle varianti cerimoniali — dal capitolo XXIX
 Nella preparazione di ogni sacrificio narrativo, se esiste un ritratto cerimoniale ufficiale non grafico del personaggio adulto designato, mostrarlo almeno una volta nel momento pertinente, prima dell'esito. Usare il percorso esatto dell'indice ufficiale; mantenere i ritratti standard degli officianti e dei personaggi fuori dalla preparazione. Nessuna immagine grafica, nessuna anticipazione della scelta o dell'esito. Prima di pubblicare ogni blocco, controllare che ogni scena pertinente abbia la variante corretta e che il riferimento al file esista; correggere eventuali omissioni prima del commit. Se la variante manca, non inventare un percorso e registrare la lacuna. Regola obbligatoria permanente, senza modifiche alla narrazione o alle meccaniche.
+
+
+## Dimensioni responsive delle illustrazioni autonome
+Le immagini fuori dai riquadri di dialogo (ritratti autonomi, eliminazioni, illustrazioni cerimoniali) devono avere un contenitore figure centrato, larghezza massima 440 px e larghezza non superiore allo spazio disponibile, con immagine al 100% del contenitore e altezza automatica, senza deformazioni o ritagli. Inserire la regola nel CSS comune di ogni nuova pagina narrativa; non affidarsi alle dimensioni originali dei file. Verificare anche la resa su smartphone. Correzione del formato, nessuna modifica alle immagini canoniche o agli eventi.
