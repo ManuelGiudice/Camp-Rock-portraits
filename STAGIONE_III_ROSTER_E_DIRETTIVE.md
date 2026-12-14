@@ -106,3 +106,7 @@ Brown prova interesse sentimentale e attrazione per Morticia all'inizio della St
 
 ## Tess — nuova vita presso i Tyrell
 Tess inizia a lavorare volontariamente come cameriera al Palazzo delle Rose, libera e autonoma. Margaery le offre un'opportunità di ricostruire la propria vita; vitto, alloggio e compenso come orientamento narrativo, senza sistema economico. Possibile avvicinamento sentimentale con Loras attraverso la quotidianità, conversazioni e confidenze; attrazione reciproca e relazione non garantite, nessun esito imposto.
+
+
+## Intimità consensuale — precisazione permanente approvata
+I personaggi adulti possono avere rapporti sessuali consensuali canonici, dichiarati inequivocabilmente nella prosa (ad esempio «fecero l'amore»), senza descrizione esplicita dell'atto. Sono ammessi corteggiamento, baci, affetto, desiderio, doppi sensi, risvegli insieme, conversazioni e conseguenze sentimentali e politiche, comprese eventuali infedeltà. Preservare autonomia e consenso autentico, distinto da coercizione e dominio soprannaturale; nessuna sessualizzazione della violenza. Registrare gli sviluppi effettivi nel checkpoint. Nessuna coppia o rapporto predeterminato; gli esempi discussi non sono eventi canonici. Nessuna nuova meccanica.
