@@ -388,3 +388,7 @@ Culto: Azmerys autorità divina, Connie Regina, Mitchie Principessa e Prescelta,
 
 ## Direttiva sentimentale interfazione approvata
 Non escludere triangoli amorosi fra personaggi adulti di fazioni differenti, attrazioni reciproche, gelosie, relazioni clandestine e conflitti fra sentimenti e lealtà politica. Sviluppo organico secondo caratteri, autonomia e consenso; nessuna coppia nuova, infedeltà o esito imposto anticipatamente. Le coppie canoniche restano tali finché gli eventi narrativi non ne modificano i rapporti. Nessun evento canonico prodotto da questa direttiva.
+
+
+## Interesse sentimentale Brown–Morticia
+Brown prova interesse sentimentale e attrazione per Morticia all'inizio della Stagione III. Può apprezzarne eleganza, intelligenza e sicurezza. I sentimenti di Morticia, eventuale corteggiamento, reciprocità e sviluppi restano aperti, nel rispetto dell'autonomia dei personaggi. Nessuna relazione di coppia già stabilita.
