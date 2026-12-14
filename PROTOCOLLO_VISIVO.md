@@ -16,3 +16,7 @@ Usare esclusivamente le nuove immagini della Stagione III per tutti i personaggi
 
 ## Archivio civile facoltativo — Stagione III
 I civili possono comparire senza ritratto ordinario. Per eventuali scene cerimoniali non grafiche utilizzare solo le varianti pertinenti approvate: locandiera `file_00000000a460821094006f7fe239abec.png` e mercante di fiori `file_00000000a08481f4990569c097799adc.png`. Pool ampliabile successivamente con approvazione dell'utente; nessuna generazione autonoma. Archivio civile non bloccante per l'inizio della stagione. Offerte civili 0 SV.
+
+
+## Identità grafica approvata — Stagione III
+Estetica imperiale esclusiva della III: sfondo nero ossidiana #141015, titoli e nomi oro antico #d5b16b (accento #c6a15b), decorazioni bordeaux #722f37, testo narrativo avorio #ddd4c6, dialoghi #eee0ca. Titoli serif medievali eleganti (Georgia o equivalente), testo leggibile su cellulare, emblema solare e separatori sobri. Conservare dimensioni ritratti approvate (48% desktop, 50% fino a 400px). Non modificare le stagioni precedenti. L'anteprima non è canonica. Applicare al nuovo HTML alla prima pubblicazione.
