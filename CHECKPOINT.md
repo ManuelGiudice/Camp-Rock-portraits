@@ -338,3 +338,5 @@ Conseguenze della revisione LXXIV: Ella chiede clemenza per Caitlyn tramite Conn
 
 ## Revisione narrativa LXXIX — Offerta Riparatrice
 Su richiesta Manuel ampliata la scena liturgica di Caitlyn: preparazione simbolica, veste e ritratto ufficiale responsive, atmosfera musicale, letture, ruoli e reazioni delle adepte, invocazione conclusiva nominativa ed esito esplicito non grafico. Nessuna variazione di esiti, SV53,5/200, PV, ranghi, patti, appartenenze o sorteggi. Il resto dei capitoli rimane invariato. Protocollo aggiornato. Riprendere LXXXII.
+
+Precisazione LXXIX: esplicitato l'atto mortale di Ella con il pugnale sacro, senza dettagli grafici; invocazione conclusiva, esito e statistiche invariati.
