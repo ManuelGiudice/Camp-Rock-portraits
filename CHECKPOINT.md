@@ -322,3 +322,7 @@ Dana/Nate legame sentimentale confermato, Lola ne è al corrente e promette rise
 
 ## Direttiva sulla responsabilità del rango — LXXVII
 Applicare la nuova direttiva sulla collera divina e successione. Caitlyn ha due insuccessi di iniziazione canonici (primo tentativo Morticia a Blackthorn, poi Arya nella stagione II), ma anche successi e meriti precedenti. Morticia ed Ella sono Predilette ambiziose; la competizione e i legami individuali restano aperti. Caitlyn è ancora sacerdotessa, nessuna destituzione, condanna, promozione o altra variazione di stato è stata decisa. Contratto corrente e statistiche invariati. Riprendere LXXVII. Precisazione audit: il D100=95 del blocco precedente resta esito canonico, ma non è disponibile una registrazione indipendente della chiamata Python; nessun reroll retroattivo.
+
+
+## Precisazione dottrinale — Offerta Riparatrice
+Terminologia approvata da Manuel, applicabile dalla ripresa LXXVII. Seguire le nuove sezioni di lore e protocollo. Nessuna condanna, successione, modifica di statistiche, contratto o evento narrativo prodotto da questa precisazione. Caitlyn, Morticia ed Ella conservano i ranghi attuali.
