@@ -392,3 +392,7 @@ Non escludere triangoli amorosi fra personaggi adulti di fazioni differenti, att
 
 ## Interesse sentimentale Brown–Morticia
 Brown prova interesse sentimentale e attrazione per Morticia all'inizio della Stagione III. Può apprezzarne eleganza, intelligenza e sicurezza. I sentimenti di Morticia, eventuale corteggiamento, reciprocità e sviluppi restano aperti, nel rispetto dell'autonomia dei personaggi. Nessuna relazione di coppia già stabilita.
+
+
+## Tess — nuova vita presso i Tyrell
+Tess inizia a lavorare volontariamente come cameriera al Palazzo delle Rose, libera e autonoma. Margaery le offre un'opportunità di ricostruire la propria vita; vitto, alloggio e compenso come orientamento narrativo, senza sistema economico. Possibile avvicinamento sentimentale con Loras attraverso la quotidianità, conversazioni e confidenze; attrazione reciproca e relazione non garantite, nessun esito imposto.
