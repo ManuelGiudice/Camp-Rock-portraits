@@ -227,3 +227,7 @@ Manuel approva Game of Thrones come avversaria della stagione II. Revisione dell
 
 ## Stagione II — roster approvato
 Manuel approva il roster di 18 componenti recuperato da Game of Thrones v4: 14 umani (7 donne e 7 uomini), 3 draghi e 1 metalupo. Tutti gli umani sono personaggi adulti nella versione narrativa autonoma della campagna; età precise da definire nelle schede. Le sette donne adulte sono Daenerys, Missandei, Arya, Sansa, Brienne, Cersei e Melisandre; valgono le regole v5 di compatibilità rituale per personaggi umani adulti, senza esiti prestabiliti. I valori SV storici sono solo riferimenti e devono essere approvati nella revisione delle schede. PV/PL, capacità, equipaggiamento, arena, compatibilità dei non umani e ritratti ancora da definire o confermare. Nessun incontro iniziato; stato persistente del Culto invariato.
+
+
+## Stagione II — età e SV approvati
+Manuel approva le età e i valori SV proposti per i sette personaggi femminili adulti della versione narrativa autonoma: Daenerys 27 anni, SV8; Missandei 26, SV4; Arya 24, SV3; Sansa 25, SV6; Brienne 35, SV3; Cersei 43, SV6; Melisandre adulta, età misteriosa, SV7. Totale teorico SV37, nessun incremento effettivo al contatore. Nessun destino prestabilito. Roster 18 confermato; prossimo passo revisione dei profili, PV/PL, capacità ed equipaggiamenti secondo v5, senza importare SM/ST, timer o automatismi del torneo storico. Arena e ritratti ancora da definire. Stato del Culto invariato, stagione II non iniziata.
