@@ -37,3 +37,7 @@ La religione immaginaria del Culto possiede un proprio patrimonio musicale e sim
 
 ## VIII. Il peso del rango
 Nella corte immaginaria di Azmerys, l'ascesa sociale e religiosa aumenta l'esposizione al giudizio dell'Imperatrice. Il favore passato non garantisce quello futuro; perfino una sacerdotessa può perdere potere, dignità o vita. Una successione può assumere il carattere di una terribile condanna pubblica. La possibilità alimenta ambizione, timore e tensioni fra le fedeli, senza imporre una scala fissa di punizioni. Per la rappresentazione narrativa applicare la nuova sezione del PROTOCOLLO_NARRATIVO.md.
+
+
+### L'Offerta Riparatrice
+La dottrina della corte chiama Offerta Riparatrice il sacrificio imposto da Azmerys a una fedele caduta in disgrazia, rappresentandolo come espiazione e ultimo tributo alla gloria dell'Imperatrice. Questa interpretazione appartiene alla teologia del Culto e può essere accolta o contestata dai personaggi; non cancella la natura coercitiva della condanna. Non costituisce una nuova categoria meccanica.
