@@ -355,3 +355,6 @@ Commit narrativo 6ee22a9da95737247c3b9ec6a21df616dc35077d; 91 capitoli stagione 
 
 ## XCII — 14 dicembre 2026
 Commit b311e7cc715cfcd9beeca972b7eafd212011394b; 92 capitoli stagione II, 156 totali. Resa formale Grande Inverno, Stark rinunciano a offensive; Sansa amministrazione civile sotto autorità Culto, popolazione libera, nessuna consegna di persone come tributo né occupazione abitazioni in virtù della resa. Tess libera con Stark. Patto adempiuto, Brown ottiene resistenza permanente 50% danni da freddo soprannaturale; nessun patto attivo. Nessuna variazione PV/SV, tiro, morte, conversione. Guerra locale terminata, destino individuale Stark/Tess ancora aperto; non registrare vittoria conclusiva di stagione prima dell'epilogo. Riprendere XCIII. Deployment non verificato.
+
+## XCIII–XCV
+Commit 3d33ce264c6dae2a3fe2c3536abad1a0bd0f0685; 95 capitoli stagione II, 159 totali. Azmerys reclama Sansa e Tess e sconfitta personale Jon; nessun contratto accettato, resa non violata. Jon rifiuta confronto volontario. Tess intende partire, destinazione non scelta. Preparativi trasferimento Sud autorizzati. Nessuna variazione PV/SV (54/200), morte, conversione, tiro o grazia. Riprendere XCVI; risolvere destini personali senza ulteriori stalli. Deployment non verificato.
