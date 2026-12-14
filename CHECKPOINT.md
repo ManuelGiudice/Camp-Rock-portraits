@@ -408,3 +408,7 @@ Culto: espansione religiosa e politica, nuovi fedeli e guerrieri, Avvento a 200 
 
 ## Offerte spontanee di civili — Stagione III
 Direttiva definitiva approvata: eventuali offerte sacrificali immaginarie di civili adulte hanno valore 0 SV e nessuna ricompensa automatica. Possono accompagnare investiture e celebrazioni importanti come espressione spontanea della devozione del Culto ad Azmerys, senza essere requisiti obbligatori. Rappresentazione non grafica, conseguenze narrative e sociali, nessuna procedura lesiva o sessualizzazione della violenza. La precedente proposta di 1 SV è annullata.
+
+
+## Celebrazioni accompagnate da offerte civili
+Le offerte civili immaginarie mantengono la cornice liturgica e le regole editoriali non grafiche ordinarie, con minore solennità e funzione narrativa secondaria rispetto a investiture, iniziazioni o celebrazioni importanti. Nessun requisito obbligatorio, 0 SV, nessuna ricompensa automatica. Nessuna descrizione procedurale di violenza.
