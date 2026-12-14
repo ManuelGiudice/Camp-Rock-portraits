@@ -1,0 +1,30 @@
+# Protocollo di conformità narrativa — Stagione III
+14 dicembre 2026 — obbligatorio per ogni blocco di capitoli, anche dopo migrazione di chat.
+Questo è un controllo editoriale, non un motore o una nuova meccanica. Applicare insieme a REGOLAMENTO_v5.md, PROTOCOLLO_NARRATIVO.md, PROTOCOLLO_VISIVO.md, LORE_CONSOLIDATA.md e STAGIONE_III_ROSTER_E_DIRETTIVE.md. Le decisioni approvate più recenti prevalgono sulle indicazioni storiche compatibili; nessuna retroattività.
+
+## 1. Prima di scrivere
+- Leggere integralmente le direttive della stagione III e la parte corrente del checkpoint; consultare le schede e l'arena approvata. Non iniziare la stagione senza arena definita.
+- Identificare i personaggi presenti e le loro direttive individuali, rapporti, motivazioni, conoscenze e limiti. Conservare autonomia di tutti e cinque gli schieramenti.
+- Verificare stato PV, PL, SV, grazie, contratti, inventario e perdite; non ripetere recuperi o eventi già avvenuti. Non anticipare la profezia segreta.
+- Pianificare un blocco denso di eventi con sviluppi concreti delle direttive pertinenti; non stipulare una quota di scene per ogni personaggio.
+
+## 2. Controllo di Azmerys e delle offerte
+- Rendere riconoscibile la maggiore frequenza e centralità delle pretese di offerte umane immaginarie rispetto alle stagioni precedenti. Evitare lunghi periodi di passività e incarichi marginali. Valutare la progressione ad ogni blocco e rispetto ai blocchi precedenti; se una richiesta non è pertinente ora, non forzarla e controllare che la direttiva non venga dimenticata nel seguito.
+- Azmerys prende iniziative, giudica e manifesta preferenze; può chiedere offerte singole o multiple, interne o esterne. Connie e Mitchie possono proporre offerte spontanee nei limiti vigenti. Mostrare conflitti, conseguenze politiche e morali, iniziative e resistenze individuali.
+- Distinguere prove divine da normali sconfitte: applicare la direttiva sulle offerte riparatrici secondo il rango, senza esiti garantiti. La prova di Dana relativa a Tess deve avere sviluppo effettivo nella stagione.
+- Rispettare un unico contratto attivo; registrare prezzo, beneficio, condizioni e stato; nessuna grazia parziale arbitraria o SV inventato. Valutare la coerenza e l'utilità delle grazie.
+- Nessuna quota obbligatoria di morti, vittime predestinate, nuove meccaniche o esiti imposti. Le richieste non equivalgono a esecuzioni riuscite.
+
+## 3. Controllo delle scene rituali e visive
+- Applicare i protocolli narrativo e visivo vigenti, con officianti autorizzati, liturgia immaginaria, personaggi adulti, prospettive individuali e chiara indicazione dell'esito. Evitare descrizioni tecniche o grafiche delle uccisioni, compiacimento nella sofferenza e violenza sessualizzata.
+- Verificare invocazione e identificazione dei personaggi secondo il protocollo narrativo, coerenza di offerte multiple, condizioni di interruzione ed effetti effettivi. Non sostituire eventi centrali con formule evasive.
+- Controllare i riferimenti alle immagini ufficiali secondo il protocollo visivo: immagini non grafiche, variante appropriata solo nel contesto autorizzato, nessuno spoiler e nessun percorso inventato. Annotare risorse mancanti. Rispettare formato responsive.
+
+## 4. Controllo prima della pubblicazione
+- Rileggere ogni scena confrontandola con le direttive individuali pertinenti; verificare dialoghi distinti, autonomia, conseguenze, ritmo e assenza di ripetizioni inutili.
+- Verificare progressione complessiva: religione, politica, azione, soprannaturale, gerarchia e rapporti personali. Non lasciare archi importanti sospesi per dimenticanza, senza obbligare ogni arco a chiudersi nello stesso blocco.
+- Verificare continuità, calcoli SV e stato di gioco, riferimenti visivi, titoli anti-spoiler, ancore e HTML. Correggere non conformità prima del commit. Se una regola è ambigua, non inventarla: segnalare l'incertezza.
+- A fine blocco aggiornare checkpoint per gli eventi significativi e annotare sinteticamente le direttive sviluppate, quelle ancora aperte e i controlli effettuati. Verificare il commit e fornire link diretto. Non dichiarare verifiche non eseguite.
+
+## 5. Chiusura della stagione
+Prima del finale riesaminare tutti gli archi principali, le prove divine e i contratti aperti, gli obiettivi degli schieramenti, le conseguenze accumulate e il senso dell'esito locale rispetto alla campagna. Dare alla stagione un finale narrativamente compiuto, non una transizione artificiale; distinguere sviluppi volutamente aperti e omissioni. Non forzare morti o vittorie per chiudere una sottotrama. Il checkpoint finale deve distinguere eventi effettivi e possibilità future.
