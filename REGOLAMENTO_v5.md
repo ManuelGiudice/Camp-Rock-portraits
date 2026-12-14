@@ -24,3 +24,7 @@ Preghiera: 5 PV dell'officiante. Iniziazione: 25 PV della persona iniziata, non 
 
 ## Sacrificio — approvato
 Nessun costo PV aggiuntivo per l'officiante; SV pari al valore individuale approvato, nessun bonus automatico o sorteggio superfluo. Condizioni particolari secondo contratto. Rappresentazione non grafica. Revisione cerimonie conclusa; ritratti guerrieri verificati.
+
+
+## Offerte multiple e invocazione narrativa — precisazione approvata
+Le offerte multiple previste da un unico contratto devono essere compiute nella stessa cerimonia, non separatamente. La liturgia narrativa deve includere l'invocazione esplicita ad Azmerys e l'identificazione individuale delle offerte, con ruolo o titolo pertinente, secondo la direttiva obbligatoria in PROTOCOLLO_NARRATIVO.md. Costi, valori SV individuali e condizioni di interruzione invariati; nessuna grazia parziale automatica.
