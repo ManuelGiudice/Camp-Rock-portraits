@@ -100,3 +100,7 @@ Nel linguaggio interno del Culto, Azmerys può presentare la condanna sacrifical
 
 ### Offerta Riparatrice: continuità del protocollo liturgico
 L'Offerta Riparatrice è un sacrificio nella finzione: il nome e il significato teologico non sostituiscono le direttive narrative e visive già approvate. Verificare prima della pubblicazione la presenza della preparazione simbolica evocata con discrezione, della veste e del ritratto ufficiale non grafico ove disponibile, dell'atmosfera liturgica (musica, coro, fiori, letture), dei ruoli e delle reazioni individuali, del silenzio conclusivo, dell'invocazione nominativa e dell'esito inequivocabile non grafico. Evitare resoconti operativi di coercizione o uccisione e non confondere la dottrina della corte con il giudizio narrativo. Applicazione retroattiva al LXXIX e permanente; nessuna variazione meccanica.
+
+
+## Intimità consensuale — precisazione permanente approvata
+I personaggi adulti possono avere rapporti sessuali consensuali canonici, dichiarati inequivocabilmente nella prosa (ad esempio «fecero l'amore»), senza descrizione esplicita dell'atto. Sono ammessi corteggiamento, baci, affetto, desiderio, doppi sensi, risvegli insieme, conversazioni e conseguenze sentimentali e politiche, comprese eventuali infedeltà. Preservare autonomia e consenso autentico, distinto da coercizione e dominio soprannaturale; nessuna sessualizzazione della violenza. Registrare gli sviluppi effettivi nel checkpoint. Nessuna coppia o rapporto predeterminato; gli esempi discussi non sono eventi canonici. Nessuna nuova meccanica.
