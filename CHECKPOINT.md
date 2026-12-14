@@ -291,3 +291,7 @@ Connie riafferma massima autorità terrena, Mitchie autorità principesca; Brown
 
 ## Direttive liturgiche dalla ripresa LVII
 Applicare la nuova sezione «Tradizioni liturgiche e identità religiosa» in PROTOCOLLO_NARRATIVO.md e la sezione VII in LORE_CONSOLIDATA.md. Musica, coro, fiori, purificazione simbolica evocata con discrezione, vesti e processioni sono elementi narrativi senza effetti statistici. Direttive visive e regolamento v5 invariati. Nessun evento della campagna prodotto da questo aggiornamento. Riprendere dal LVII.
+
+
+## Revisione editoriale del capitolo LIV
+Su approvazione Manuel, applicate retroattivamente al solo capitolo LIV le tradizioni liturgiche appena consolidate: atmosfera di rinascita, flauto, coro, fiori, incenso, lettura dottrinale, partecipazione delle adepte e autorità della Principessa e della Regina. Esito canonico, costi, SV, grazie, ranghi e stato di gioco invariati. Nessun nuovo sorteggio; le estrazioni registrate nei blocchi precedenti non sono state rieseguite né indipendentemente verificate in questa revisione. Resto dei capitoli LII–LVI invariato; ripresa LVII.
