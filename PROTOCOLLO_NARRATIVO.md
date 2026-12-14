@@ -96,3 +96,7 @@ La posizione elevata nella gerarchia di Azmerys comporta aspettative e responsab
 
 ### Offerta Riparatrice — precisazione dottrinale
 Nel linguaggio interno del Culto, Azmerys può presentare la condanna sacrificale di una fedele caduta in disgrazia come «Offerta Riparatrice», ossia espiazione delle mancanze e tributo alla propria gloria. È la giustificazione ideologica della divinità immaginaria, non un giudizio del narratore né prova di consenso della persona designata. Mostrare reazioni differenti secondo carattere, fede, ambizione, paura, affetti e conflitti morali. Eventuale successione secondo la direttiva precedente; esiti non grafici, nessuna procedura lesiva, nessuna nuova meccanica o ricompensa automatica. Nessun destino predeterminato.
+
+
+### Offerta Riparatrice: continuità del protocollo liturgico
+L'Offerta Riparatrice è un sacrificio nella finzione: il nome e il significato teologico non sostituiscono le direttive narrative e visive già approvate. Verificare prima della pubblicazione la presenza della preparazione simbolica evocata con discrezione, della veste e del ritratto ufficiale non grafico ove disponibile, dell'atmosfera liturgica (musica, coro, fiori, letture), dei ruoli e delle reazioni individuali, del silenzio conclusivo, dell'invocazione nominativa e dell'esito inequivocabile non grafico. Evitare resoconti operativi di coercizione o uccisione e non confondere la dottrina della corte con il giudizio narrativo. Applicazione retroattiva al LXXIX e permanente; nessuna variazione meccanica.
