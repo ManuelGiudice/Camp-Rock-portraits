@@ -28,3 +28,7 @@ Nessun costo PV aggiuntivo per l'officiante; SV pari al valore individuale appro
 
 ## Offerte multiple e invocazione narrativa — precisazione approvata
 Le offerte multiple previste da un unico contratto devono essere compiute nella stessa cerimonia, non separatamente. La liturgia narrativa deve includere l'invocazione esplicita ad Azmerys e l'identificazione individuale delle offerte, con ruolo o titolo pertinente, secondo la direttiva obbligatoria in PROTOCOLLO_NARRATIVO.md. Costi, valori SV individuali e condizioni di interruzione invariati; nessuna grazia parziale automatica.
+
+
+## Offerte spontanee di civili — Stagione III
+Approvato: eventuale sacrificio immaginario di una civile adulta vale 1 SV, senza grazie automatiche. Può comparire occasionalmente come evento narrativo precedente a un'investitura o iniziazione, ma non costituisce requisito né modifica i costi o gli esiti di tali riti. Le civili possono avere occupazioni quotidiane diverse; preservare individualità e conseguenze sociali. Rappresentazione non grafica, nessuna procedura di cattura o uccisione, nessuna sessualizzazione della violenza. Nessun accumulo ripetitivo di risorse. Questa eccezione al valore SV dei civili sostituisce la precedente proposta di valore nullo.
