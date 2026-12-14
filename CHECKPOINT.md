@@ -231,3 +231,7 @@ Manuel approva il roster di 18 componenti recuperato da Game of Thrones v4: 14 u
 
 ## Stagione II — età e SV approvati
 Manuel approva le età e i valori SV proposti per i sette personaggi femminili adulti della versione narrativa autonoma: Daenerys 27 anni, SV8; Missandei 26, SV4; Arya 24, SV3; Sansa 25, SV6; Brienne 35, SV3; Cersei 43, SV6; Melisandre adulta, età misteriosa, SV7. Totale teorico SV37, nessun incremento effettivo al contatore. Nessun destino prestabilito. Roster 18 confermato; prossimo passo revisione dei profili, PV/PL, capacità ed equipaggiamenti secondo v5, senza importare SM/ST, timer o automatismi del torneo storico. Arena e ritratti ancora da definire. Stato del Culto invariato, stagione II non iniziata.
+
+
+## Stagione II — Targaryen approvati
+Manuel approva il gruppo Targaryen proposto: Daenerys 100 PV PL2, immunità al fuoco e comando dei draghi; Drogon 50 PV PL3, Rhaegal e Viserion 50 PV PL2,5 ciascuno, draghi piccoli con volo, soffio infuocato e personalità individuali; Jorah 100 PV PL4,5, scherma e protezione; Verme Grigio 100 PV PL4,5, lancia e scudo; Missandei 100 PV PL1, diplomazia e conoscenze linguistiche. Età e SV femminili già approvati. Nessuna importazione automatica dei timer o costi SM/ST storici. L'utente sottolinea l'esigenza di velocizzare la revisione per il numero di ritratti da preparare. Prossimo: revisione sintetica dei gruppi rimanenti, poi ambientazione e ritratti. Nessun incontro avviato.
