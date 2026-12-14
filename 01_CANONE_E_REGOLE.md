@@ -1,0 +1,119 @@
+# Il Culto di Azmerys — Regolamento v5
+Fonte operativa autonoma. Sostituisce v4 e precedenti come metodo; conserva decisioni sostanziali approvate compatibili. Multiverse Arena è esclusivamente fonte facoltativa di ispirazione per roster, poteri, equipaggiamento e ambientazioni future, mai fonte normativa automatica. Archivi storici conservati, nessuna cancellazione.
+
+
+## Metodo
+Romanzo dark fantasy originale con personaggi adulti, violenza non grafica, protocolli narrativo e visivo vigenti. Strategie, dialoghi, personalità, fedeltà e decisioni autonome; nessuna immunità narrativa o alterazione dei sorteggi. PV stimati dopo eventi significativi, PL indicativo, SV esatti persistenti. Sorteggi effettivi solo per eventi decisivi previsti. Niente SM/ST, timer o cooldown continui, sorteggi per singole fasi rituali, algoritmi emotivi o di fedeltà. Nessun motore obbligatorio. Inventario significativo, tempo narrativo, interruzioni possibili. Caricare schede una volta per incontro.
+
+
+## Campagna
+Culto itinerante, ogni incontro nel territorio avversario con santuario iniziale coerente, altare e possibilità di difesa senza bonus automatici. Due esiti: tutti gli avversari morti, sacrificati o effettivamente imprigionati (anche combinati); oppure eliminazione completa del Culto e fine campagna. Nessun limite temporale o ritirata conclusiva. Conversione e assoggettamento permanenti trasferiscono l'appartenenza e neutralizzano il personaggio ai fini della vittoria, secondo la sezione definitiva sottostante. Persistenza di perdite, prigionieri, contratti, equipaggiamento significativo e modifiche permanenti. Intervallo 48h, recupero PV fedeli e prigionieri +50% del massimo fino al massimo; Azmerys incarnata nessun recupero naturale. Temporanei scadono, nessun SV gratuito.
+
+
+## Azmerys e contratti
+Personalità e obiettivi secondo LORE_CONSOLIDATA.md. Autonomia narrativa nelle richieste e nelle grazie, nessun catalogo vincolante o sorteggio decisionale. Può chiedere offerte singole o multiple interne o esterne al Culto, conversioni, prove, manufatti, conoscenze, cambi gerarchici o condizioni combinate. Può rifiutare, controproporre, impartire ordini; mantiene i patti. Un contratto attivo; registrare prezzo, beneficio, durata se pertinente e stato. Grazie personalizzabili individuali o collettive, temporanee o permanenti, anche combinate: fisiche, rigenerative, offensive, difensive, mentali, conoscitive, materiali, metamorfiche, evocative, ambientali, gerarchiche, dimensionali. Nessuna onnipotenza, invulnerabilità assoluta o resurrezione automatica; rispettare limiti stabiliti e soglia Avvento.
+
+
+## Cerimonie e grazie
+Preghiera 5PV; iniziazione 25PV e riferimento 0,5SV; investitura 10PV e riferimento 0,5SV; Rito della Carne 50PV e riferimento 0,5SV, temporaneo PL+2, PV/danni +75%, protezione ×1,75. Consacrazione permanente non cumulativa. Assoggettamento: cambio fazione permanente, conserva scheda, ricordi e capacità, corruzione secondo lore, gerarchia narrativa. Grazia di Babilonia: guarigione completa fedeli vivi idonei, esclusi prigionieri ostili e Azmerys incarnata; niente resurrezione o consumabili. Avvento richiedibile a 200 SV cumulativi, non automatico, unica incarnazione; PL10, 500PV, resistenza fisica50%, magica25%, immunità mentale. Capacità secondo scheda Culto. Sacrificio rappresentato non graficamente, SV individuali approvati. Dettagli rituali non approvati non inventati; la revisione dell'iniziazione sottostante sostituisce ogni tabella storica. Durate indicative, nessun cronometro continuo.
+
+
+## Blackthorn
+Scheda catalogo/02_Blackthorn.md operativa nelle sezioni approvate più recenti. Arena approvata: tramonto, fresco, nebbia leggera, università, biblioteca proibita, cortile, foresta, Santuario Abbandonato. Rete arcana sopprime poteri dopo cattura riuscita; Mano incompatibile con rituali. SV Wednesday8 Enid7 Agnes4 Bianca5 Morticia9 Larissa8. Altri SV non definiti.
+
+
+## Fonti e pubblicazione
+Schede catalogo, LORE_CONSOLIDATA.md, PROTOCOLLO_NARRATIVO.md, PROTOCOLLO_VISIVO.md, indici ritratti, CHECKPOINT.md. Capitoli HTML su GitHub Pages secondo modello approvato; checkpoint a fine capitolo e progressi significativi. Nessuna dipendenza da Multiverse Arena. Stato iniziale SV 0/200, nessun incontro ufficiale iniziato.
+
+
+
+## Neutralizzazione e appartenenza — approvazione definitiva
+Avversari morti, effettivamente imprigionati o permanentemente passati al Culto non contano più nella fazione nemica ai fini della vittoria. Donne: cattura, prigionia, iniziazione o assoggettamento, oltre agli esiti mortali previsti. Uomini: niente prigionia o sacrificio; passaggio al Culto esclusivamente mediante grazia di Assoggettamento concessa da Azmerys, con ingresso nella componente militare e conservazione delle capacità. Mano resta incompatibile con rituali. Due soli esiti conclusivi invariati. Regola della fazione immaginaria, non principio del narratore.
+
+
+
+## Iniziazione — revisione approvata
+Sostituisce ogni tabella precedente: costo 25 PV, +0,5 SV solo al successo, interrompibile. Un solo D100; probabilità dichiarata prima del tiro sulla base di resistenza, circostanze ed esperienza dell'officiante. Corruzione permanente secondo lore al successo. Nessuna tabella fissa. Punto iniziazione chiuso.
+
+
+
+## Costi e officianti — approvati
+Preghiera: 5 PV dell'officiante. Iniziazione: 25 PV della persona iniziata, non dell'officiante. Investitura: 10 PV dell'officiante. Rito della Carne: qualsiasi sacerdotessa o adepta può officiare su ordine gerarchico narrativo; esclusivamente guerrieri beneficiari, mai officianti. Costo 50 PV dell'officiante; effetti e SV invariati. Queste precisazioni prevalgono sulle formulazioni precedenti.
+
+
+
+## Sacrificio — approvato
+Nessun costo PV aggiuntivo per l'officiante; SV pari al valore individuale approvato, nessun bonus automatico o sorteggio superfluo. Condizioni particolari secondo contratto. Rappresentazione non grafica. Revisione cerimonie conclusa; ritratti guerrieri verificati.
+
+
+
+
+## Offerte multiple e invocazione narrativa — precisazione approvata
+Le offerte multiple previste da un unico contratto devono essere compiute nella stessa cerimonia, non separatamente. La liturgia narrativa deve includere l'invocazione esplicita ad Azmerys e l'identificazione individuale delle offerte, con ruolo o titolo pertinente, secondo la direttiva obbligatoria in PROTOCOLLO_NARRATIVO.md. Costi, valori SV individuali e condizioni di interruzione invariati; nessuna grazia parziale automatica.
+
+
+
+
+## Offerte spontanee di civili — Stagione III
+Direttiva definitiva approvata: eventuali offerte sacrificali immaginarie di civili adulte hanno valore 0 SV e nessuna ricompensa automatica. Possono accompagnare investiture e celebrazioni importanti come espressione spontanea della devozione del Culto ad Azmerys, senza essere requisiti obbligatori. Rappresentazione non grafica, conseguenze narrative e sociali, nessuna procedura lesiva o sessualizzazione della violenza. La precedente proposta di 1 SV è annullata.
+
+
+# Il Culto di Azmerys — Lore consolidata
+13 dicembre 2026. Titolo corrente del progetto autonomo precedentemente chiamato Campaign Camp Rock. Sottotitolo «L'Avvento dell'Imperatrice» proposto, non obbligatorio. Tutti i personaggi sono adulti originali; nomi convenzionali, nessuna identità o biografia mutuata da film o attori. Ritratti ufficiali già archiviati. Fonte: LORE_BOOK.md, revisioni approvate fino al profilo di Tess. Il presente documento organizza il canon; il registro originale resta intatto.
+
+
+## I. Il demone e il suo progetto
+Azmerys, Imperatrice del Peccato, governa un regno demoniaco extradimensionale. È informe e assume sembianze secondo la percezione dei fedeli. Oggi appare come una donna bellissima e potentissima, in nero e oro; la forma babilonese potrebbe essere stata diversa, ma non è definita. Un culto clandestino antico fu distrutto prima dell'Avvento; sopravvissero tavolette, manoscritti e il pugnale indistruttibile contenente la sua essenza. Vuole incarnarsi e diventare Imperatrice anche della realtà materiale immaginaria, risvegliando il caos infernale. È ingannevole, intelligente, carismatica, manipolatrice, orgogliosa, autoritaria, capricciosa, paziente ed esigente; apprezza ambizione, astuzia, devozione e coraggio, anche negli avversari. Mantiene i patti, non concede favori gratuitamente. Parla con superiorità consapevole; solennità ed eleganza sono linee interpretative.
+
+
+## II. Origini moderne e profezia (segreti del narratore)
+Connie, professoressa di archeologia, scoprì i resti del culto, ne divenne ossessionata, nascose le prove e portò i reperti a casa. Una ferita con il pugnale attivò il contatto soprannaturale. Estasiata alla prima apparizione, iniziò a venerare Azmerys. Brown, collega già all'epoca della scoperta, fu avvicinato al culto da Connie e assoggettato alla sua influenza mediante rituali. Azmerys ordinò a Connie di avere una figlia destinata all'Avvento. Mitchie è figlia biologica di Connie e Brown; la sua origine è legata alla possessione del padre. È una figura profetica analoga all'Anticristo della mitologia immaginaria, non una reincarnazione effettiva. La profezia indica il compimento dei 22 anni; non equivale a un esito inevitabile della partita. Solo Connie, tra i mortali, conosce la verità sulle origini e sul destino della figlia. Brown e Mitchie ne sono ignari. Azmerys fa credere a Mitchie di essere una propria forma reincarnata; Mitchie sa comunque di essere mortale. Non attribuire poteri ereditari.
+Mitchie ha convertito amiche e ragazzi dell'ambiente universitario. Le ragazze frequentano il quinto anno di archeologia; Caitlyn e Peggy appartengono al culto da due anni. Non estendere automaticamente questa anzianità alle altre. Tess è ancora prigioniera non convertita.
+
+
+## III. Dottrina immaginaria
+Peccato come fonte di potere: Superbia (ascesa e dominio), Lussuria (desiderio e influenza), Ira (potenza e autorità); anche l'inganno è centrale, senza essere necessariamente quarto aspetto. La promessa di eternità nel regno demoniaco è falsa e indimostrabile dai mortali; destino effettivo delle anime non definito. Le fedeli aspirano a emulare la bellezza e la potenza della divinità. Lo status sociale è centrale e alimenta gelosia, competizione e ambizione. La dottrina discriminatoria considera gli uomini inferiori e strumenti militari; non è una verità del narratore. I guerrieri sono soprannaturalmente infatuati di Azmerys e obbediscono ciecamente.
+L'intero culto subisce corruzione demoniaca permanente, anche se l'incarnazione è distrutta. L'iniziazione produce possessione parziale inconsapevole; i convertiti percepiscono la devozione come propria scelta. Identica intensità fra le iniziate, indipendentemente dal rango. Personalità, ricordi, intelligenza e ambizioni permangono; giudizio morale e libertà sono compromessi. Nessun algoritmo di fedeltà. Distinguere effetti temporanei dei poteri dalla corruzione permanente.
+
+
+## IV. Gerarchie e profili (13/13)
+- Azmerys: superiore a tutti; obiettivo imperiale; profilo in I.
+- Connie, Sacerdotessa Regina: malvagia, corrotta, fanatica, materna ma rigida; guida spirituale, spesso tramite divino, officiante dei sacrifici. Conosce la profezia; devozione prevale sul legame materno.
+- Mitchie, Sacerdotessa Principessa e Prescelta: fanatica, altezzosa, convinta del privilegio della reincarnazione ma consapevole di essere mortale. Le altre la trattano come principessa, sparlano in privato e difficilmente si confrontano sinceramente con lei. Ignora il suo destino. Non fissare la sua futura reazione alla verità.
+- Caitlyn, Prediletta: intraprendente, ambiziosa, competitiva; cerca riconoscimento mediante iniziativa.
+- Peggy, Prediletta: devota, disciplinata, rispettosa della gerarchia; cerca riconoscimento mediante dedizione. Rivale di Caitlyn; non presumere odio reciproco.
+- Ella, Ordinaria: vanitosa, invidiosa, interessata al prestigio; precedentemente molto legata a Tess.
+- Lola, Ordinaria: estroversa, impulsiva, entusiasta.
+- Dana, Ordinaria: riservata, riflessiva, astuta, osserva prima di agire; precedentemente molto legata a Tess.
+- Brown, Comandante: autoritario, pragmatico, strategico, protettivo verso il culto; subordinato a Connie e Azmerys. Ignora la verità sulla figlia.
+- Shane, Vicecomandante: orgoglioso, aggressivo, competitivo.
+- Nate, Guerriero: razionale, prudente, disciplinato, tatticamente intelligente.
+- Jason, Guerriero: impulsivo, ingenuo, fedele, poco incline a contestare ordini.
+- Tess, Prigioniera: terrorizzata, confusa e tradita; teme di essere destinata a un sacrificio, non comprende il comportamento delle amiche Dana ed Ella. Non corrotta. Destino aperto, nessuna conversione o morte predeterminata.
+Caitlyn e Peggy sono leggermente superiori alle Ordinarie, non ancora Sacerdotesse. Tutte desiderano la considerazione di Azmerys. Colori ufficiali: Azmerys nero/oro, Connie porpora/oro, Mitchie bianco/oro, Predilette ocra scuro, Ordinarie grigio cenere, Tess lino beige. Interpretazioni psicologiche flessibili, non copioni.
+
+
+## V. Direttive narrative
+Dark fantasy originale, distinguere conoscenze del narratore e dei personaggi, non anticipare eventi o esiti; mantenere autonomia dei personaggi e conseguenze emotive. Violenza non grafica. Nessuna nuova statistica, meccanica o potere introdotto dalla lore. Restano aperti aspetto antico di Azmerys, destino effettivo delle anime, dettagli non necessari della cronologia e sviluppi futuri. Non bloccare la campagna per completarli.
+
+
+
+
+## VI. Autorità della corte — precisazione narrativa approvata
+Azmerys è sovrana assoluta. Connie, Sacerdotessa Regina e fondatrice, è la massima autorità terrena; Mitchie, Sacerdotessa Principessa e Prescelta, le è subordinata ma sovrasta le sacerdotesse, le predilette e le ordinarie. I guerrieri sono subordinati alla gerarchia sacerdotale e al proprio comando militare. Il potere personale e il favore divino non cambiano automaticamente il rango. Le descrizioni nella sezione IV rappresentano i profili iniziali: i ranghi, la sopravvivenza e le appartenenze attuali si ricavano dal CHECKPOINT.md, non dalla formazione iniziale. Il segreto della profezia e le conoscenze individuali restano invariati. Per le dinamiche della corte e le iniziative autonome applicare PROTOCOLLO_NARRATIVO.md, sezione «Corte dell'Imperatrice».
+
+
+
+
+## VII. Tradizioni liturgiche del Culto
+La religione immaginaria del Culto possiede un proprio patrimonio musicale e simbolico: flauto cerimoniale, tamburi, inni corali originali dedicati ad Azmerys, incenso, fiori e petali, tavolette sacre, letture dottrinali e vesti ufficiali distinte per rango. L'estetica è di ispirazione babilonese fantastica, non una ricostruzione storica. La purificazione simbolica con acqua profumata e la tunica cerimoniale già stabilita appartengono all'immaginario delle offerte solenni; la preparazione è evocata con discrezione, senza nudità o umiliazione. Le processioni, il coro e l'accompagnamento musicale rendono visibile la dimensione collettiva della fede. Le cerimonie hanno atmosfere differenti: raccoglimento nella preghiera, rinascita nell'iniziazione, proclamazione nell'investitura, solennità marziale nel Rito della Carne, gravità nelle offerte sacrificali, eccezionalità nell'Avvento. Non attribuire a tali simboli poteri o bonus non stabiliti.
+
+
+
+
+## VIII. Il peso del rango
+Nella corte immaginaria di Azmerys, l'ascesa sociale e religiosa aumenta l'esposizione al giudizio dell'Imperatrice. Il favore passato non garantisce quello futuro; perfino una sacerdotessa può perdere potere, dignità o vita. Una successione può assumere il carattere di una terribile condanna pubblica. La possibilità alimenta ambizione, timore e tensioni fra le fedeli, senza imporre una scala fissa di punizioni. Per la rappresentazione narrativa applicare la nuova sezione del PROTOCOLLO_NARRATIVO.md.
+
+
+### L'Offerta Riparatrice
+La dottrina della corte chiama Offerta Riparatrice il sacrificio imposto da Azmerys a una fedele caduta in disgrazia, rappresentandolo come espiazione e ultimo tributo alla gloria dell'Imperatrice. Questa interpretazione appartiene alla teologia del Culto e può essere accolta o contestata dai personaggi; non cancella la natura coercitiva della condanna. Non costituisce una nuova categoria meccanica.
