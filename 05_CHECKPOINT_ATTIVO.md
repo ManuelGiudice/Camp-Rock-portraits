@@ -1,6 +1,12 @@
 # Checkpoint attivo — pre CCIV
 
 ## Aggiornamento direttive — pre CCIV
+## Direttiva approvata — recupero naturale dal CCIV
+Sostituisce ogni precedente recupero interstagionale: per tutte le fazioni, ogni 24 ore narrative effettivamente trascorse dal CCIV, recuperare in base ai PV massimi: riposo completo con assistenza medica 15%, riposo completo senza assistenza 10%, attività leggera 5%, combattimento o attività intensa 0%. Vale anche per PV consumati da magie e rituali. Nessun recupero retroattivo, doppio recupero, resurrezione o superamento dei massimi. Contabilizzare giornalmente nel checkpoint senza calcoli continui. Grazia di Babilonia invariata: guarigione completa immediata dei fedeli vivi idonei. Patto attivo invariato.
+Decorrenza dalla sera del giorno13, ripresa CCIV; nessun PV già recuperato.
+
+
+## Aggiornamento direttive — pre CCIV
 Approvato punto 2: iniziative clandestine e varietà narrativa per tutte le fazioni, secondo 01, 03 e 06. Tregua e patto invariati; nessun evento o variazione statistica.
 
 

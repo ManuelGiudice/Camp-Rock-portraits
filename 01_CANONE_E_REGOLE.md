@@ -133,3 +133,7 @@ Prima di ogni blocco consultare le capacità innate e le grazie acquisite dei pe
 
 ## Direttiva approvata — iniziative clandestine, dal CCIV
 Tutte le fazioni possono sviluppare intrighi, indagini, diplomazia riservata, reclutamento, controspionaggio, manifestazioni arcane e vicende di cattura individuali o circoscritte, senza obbligo di mobilitazione militare collettiva. Rappresentare eventuali rapimenti come eventi narrativi non grafici, senza procedure operative. Autonomia dei personaggi nel rispetto delle gerarchie, capacità canoniche, accordi e tregue vigenti; esiti non garantiti, possibili fallimenti e conseguenze politiche. D100 soltanto per esiti decisivi incerti secondo le regole vigenti. Nessuna nuova statistica di furtività o sospetto, nessun automatismo per contratti o rituali. Applicazione permanente anche nelle stagioni future.
+
+
+## Direttiva approvata — recupero naturale dal CCIV
+Sostituisce ogni precedente recupero interstagionale: per tutte le fazioni, ogni 24 ore narrative effettivamente trascorse dal CCIV, recuperare in base ai PV massimi: riposo completo con assistenza medica 15%, riposo completo senza assistenza 10%, attività leggera 5%, combattimento o attività intensa 0%. Vale anche per PV consumati da magie e rituali. Nessun recupero retroattivo, doppio recupero, resurrezione o superamento dei massimi. Contabilizzare giornalmente nel checkpoint senza calcoli continui. Grazia di Babilonia invariata: guarigione completa immediata dei fedeli vivi idonei. Patto attivo invariato.
