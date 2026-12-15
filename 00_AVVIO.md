@@ -1,9 +1,23 @@
-# Ottimizzazione operativa v5.1 — Stagione III
+# Avvio operativo v5.1 — Stagione III (compattazione documentale)
+Nessuna nuova regola narrativa o meccanica. Il regolamento, le direttive, i capitoli e gli asset originali restano validi. Lo stato corrente e il prossimo capitolo sono esclusivamente in 05_CHECKPOINT_ATTIVO.md, ora una fotografia compatta, non una cronologia. Le direttive approvate più recenti prevalgono su quelle storiche incompatibili.
 
-Riorganizzazione documentale, non nuovo regolamento. Lo stato corrente, incluso il prossimo capitolo, è nel 05_CHECKPOINT_ATTIVO.md; non usare un riepilogo storico come stato attivo.
+## Lettura obbligatoria all'avvio
+1. 05_CHECKPOINT_ATTIVO.md (intero, stato corrente).
+2. 01_CANONE_E_REGOLE.md.
+3. 02_PERSONAGGI_E_FAZIONI.md.
+4. 03_PROTOCOLLO_NARRATIVO.md.
+5. 04_PROTOCOLLO_VISIVO.md.
+6. 06_CONTROLLO_PUBBLICAZIONE.md.
 
-Leggere in sezioni: 05 checkpoint attivo, 01 canone, 02 personaggi, 03 narrazione, 04 immagini, 06 controlli. Tutti i file sono nella radice. Le sezioni identiche sono conservate una sola volta nel primo file che le contiene: leggere l'intero insieme. Le sezioni non identiche sono conservate anche se simili, per evitare perdita di dettagli. Le direttive recenti approvate prevalgono; arena e immagini completate, Tess cameriera volontaria, offerte civili 0 SV, recupero interstagionale secondo il checkpoint attivo. Le indicazioni storiche incompatibili non sono operative. Consultare gli originali e le schede quando un dato non è consolidato. Non leggere il backup integrale a ogni ripresa. Dopo ogni blocco aggiornare 05 e mantenere lo storico CHECKPOINT.md. Non dichiarare verifiche non svolte.
+Leggere tutti i sei documenti: i riferimenti tra essi sostituiscono esclusivamente paragrafi testualmente identici. Le sezioni non identiche restano disponibili. Consultare schede originali, cataloghi e storico soltanto per lacune, continuità specifica o verifica pertinente. Non rileggere i backup integrali per ogni blocco. Le istruzioni storiche di 06 sulla lettura ridondante degli originali sono sostituite da questo ordine di avvio v5.1, non dai relativi contenuti normativi.
 
-Originali immutati: [CHECKPOINT.md](CHECKPOINT.md), [STAGIONE_III_ROSTER_E_DIRETTIVE.md](STAGIONE_III_ROSTER_E_DIRETTIVE.md), [PROTOCOLLO_NARRATIVO.md](PROTOCOLLO_NARRATIVO.md), [PROTOCOLLO_CONFORMITA_STAGIONE_III.md](PROTOCOLLO_CONFORMITA_STAGIONE_III.md), [PROTOCOLLO_VISIVO.md](PROTOCOLLO_VISIVO.md), [ISTRUZIONI_RIPRESA.md](ISTRUZIONI_RIPRESA.md), [REGOLAMENTO_v5.md](REGOLAMENTO_v5.md), [LORE_CONSOLIDATA.md](LORE_CONSOLIDATA.md), [INDICE_RITRATTI_STAGIONE_III.md](INDICE_RITRATTI_STAGIONE_III.md); [backup](BACKUP_MIGRAZIONE_STAGIONE_III.md).
+## Metodo di aggiornamento e pubblicazione
+- Leggere il finale pubblicato e il modello HTML esistente senza ripercorrere l'intero romanzo in chat. Conservare il contenuto precedente salvo modifiche esplicitamente autorizzate.
+- Fissare prima del tiro le soglie degli eventi decisivi e svolgere realmente i sorteggi necessari; non inventare risultati o dichiarare controlli non fatti.
+- Al termine di ogni blocco aggiornare le informazioni effettive in 05 sostituendo lo stato precedente, senza appendere vecchi checkpoint, verificando che statistiche, poteri, gerarchie, accordi, tempi, conoscenze, relazioni, inventario e conseguenze ancora pertinenti restino presenti. Accodare il resoconto del blocco esclusivamente a CHECKPOINT.md; aggiornare i cataloghi solo se cambiati.
+- Verificare il branch e il commit, i riferimenti delle immagini e le ancore. Ove possibile pubblicare HTML, checkpoint e cataloghi modificati in un unico commit senza sovrascrivere cambiamenti concorrenti. Fornire link diretto anti-cache; dichiarare eventuali controlli non eseguiti.
+- Non cancellare immagini, capitoli, regole uniche o archivi storici per alleggerire il contesto. Il peso di un file archiviato non impone la sua lettura. Recuperare un fatto storico soltanto quando serve.
 
-Deduplicazione esatta: 29 sezioni ripetute eliminate dalle copie operative; nessuna eliminazione dagli originali. Non è un audit semantico completo.
+## Fonti storiche e sicurezza del salvataggio
+[CHECKPOINT.md](CHECKPOINT.md) contiene lo storico restaurato; [copia integrale pre CCIX](archivio/CHECKPOINT_ATTIVO_PRE_CCIX_v5_1.md); [backup integrale della III](BACKUP_MIGRAZIONE_STAGIONE_III.md). Originali: [roster](STAGIONE_III_ROSTER_E_DIRETTIVE.md), [protocollo narrativo](PROTOCOLLO_NARRATIVO.md), [conformità](PROTOCOLLO_CONFORMITA_STAGIONE_III.md), [visivo](PROTOCOLLO_VISIVO.md), [istruzioni](ISTRUZIONI_RIPRESA.md), [regolamento](REGOLAMENTO_v5.md), [lore](LORE_CONSOLIDATA.md), [indice ritratti](INDICE_RITRATTI_STAGIONE_III.md).
+Non riscrivere gli eventi. Il precedente commit narrativo resta d7a77e45f415929056e65fba173a460723a3ef88. La compattazione recupera lo storico danneggiato e rimuove duplicazioni esatte; non è un audit semantico completo.
