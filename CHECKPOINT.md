@@ -12,3 +12,8 @@ Controlli: consultati 00, sezione attiva 05 comprensiva rettifica Lola, 01, 02, 
 
 ## Aggiornamento archivio civile — pre CXCV
 Catalogo civile ampliato: ARCHIVIO_CIVILI_STAGIONE_III.md contiene 12 personaggi adulti (Mara e Lysa decedute; 10 vivi, liberi, non ancora introdotti). Nuovi nomi e brevi profili per richiesta dell'utente. Immagini 03–12 ricevute in chat ma non ancora caricate sul repository; percorsi da verificare prima di qualsiasi utilizzo. Nessun evento canonico aggiunto, SV/PV/contratto e prossimo capitolo CXCV invariati.
+
+
+## Verifica parziale archivio civile — pre CXCV
+Immagini 01–09 presenti su GitHub e indicizzate nel catalogo; associazioni 03–09 confermate dall'utente tramite screenshot e verificate per percorso nel tree. Restano da associare/verificare 10–12 (Samira, Talia, Elara).
+Nessun evento canonico nuovo. Nessuna modifica ai capitoli, SV/PV, contratti o roster. Originali conservati.

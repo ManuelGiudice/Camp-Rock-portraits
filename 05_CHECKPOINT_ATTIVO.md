@@ -1,6 +1,6 @@
 # Checkpoint attivo — pre CXCV
 
-Catalogo civile ampliato: ARCHIVIO_CIVILI_STAGIONE_III.md contiene 12 personaggi adulti (Mara e Lysa decedute; 10 vivi, liberi, non ancora introdotti). Nuovi nomi e brevi profili per richiesta dell'utente. Immagini 03–12 ricevute in chat ma non ancora caricate sul repository; percorsi da verificare prima di qualsiasi utilizzo. Nessun evento canonico aggiunto, SV/PV/contratto e prossimo capitolo CXCV invariati.
+Catalogo civile ampliato: ARCHIVIO_CIVILI_STAGIONE_III.md contiene 12 personaggi adulti (Mara e Lysa decedute; 10 vivi, liberi, non ancora introdotti). Nuovi nomi e brevi profili per richiesta dell'utente. Immagini 01–09 presenti su GitHub e indicizzate nel catalogo; associazioni 03–09 confermate dall'utente tramite screenshot e verificate per percorso nel tree. Restano da associare/verificare 10–12 (Samira, Talia, Elara). Nessun evento canonico aggiunto, SV/PV/contratto e prossimo capitolo CXCV invariati.
 
 ## Stagione III — dopo CXCII–CXCIV, pre CXCV
 194 capitoli complessivi, 25 della III; ancore capitolo-192/193/194. SV61,5/200 invariato; vittorie1/15. Margaery libera100 PV, rete arcana rimossa; Ellaria libera100 PV; nessuna prigioniera civile residua, nessuna morte nominativa, iniziazione, investitura o sacrificio nuovo. Rettifica Lola/Mara del CLXXXVIII conservata; due civili morte nei blocchi precedenti, 0 SV. Nessun recupero interstagionale ripetuto.
