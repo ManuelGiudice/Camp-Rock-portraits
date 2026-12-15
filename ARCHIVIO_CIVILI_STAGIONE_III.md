@@ -13,9 +13,9 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 | 07 | Nella | Cameriera della locanda | Lavora in una locanda cittadina; socievole e laboriosa, risparmia per aprire un'attività con la famiglia. | Viva, libera; non introdotta | file_000000001a74821083cc54c9615b1d36.png |
 | 08 | Lady Alysanne | Nobildonna | Appartiene a una casata minore della capitale, frequenta ricevimenti e difende la reputazione familiare. | Viva, libera; non introdotta | file_00000000f9a881f498a2eb4b4abd2323.png |
 | 09 | Brina | Contadina | Coltiva ortaggi nei dintorni della capitale e li vende al mercato. Energica e affezionata alla propria terra. | Viva, libera; non introdotta | file_0000000032ec8210983774ff1779068d.png |
-| 10 | Samira | Accompagnatrice di carovana orientale | Viaggia con una carovana proveniente da Essos; conosce diverse consuetudini commerciali ed è curiosa della vita cittadina. | Viva, libera; non introdotta | civile-10-samira.png |
-| 11 | Talia | Panettiera | Lavora nel forno del quartiere e conosce molti abitanti attraverso le consegne quotidiane. Allegra e tenace. | Viva, libera; non introdotta | civile-11-talia.png |
-| 12 | Elara | Pastora | Alleva pecore nelle campagne circostanti e vende lana al mercato; ama la vita all'aperto e l'indipendenza. | Viva, libera; non introdotta | civile-12-elara.png |
+| 10 | Samira | Accompagnatrice di carovana orientale | Viaggia con una carovana proveniente da Essos; conosce diverse consuetudini commerciali ed è curiosa della vita cittadina. | Viva, libera; non introdotta | file_000000001f5481f4869835d67c2b12dc.png |
+| 11 | Talia | Panettiera | Lavora nel forno del quartiere e conosce molti abitanti attraverso le consegne quotidiane. Allegra e tenace. | Viva, libera; non introdotta | file_0000000058b081f4b8c2200c23efce5d.png |
+| 12 | Elara | Pastora | Alleva pecore nelle campagne circostanti e vende lana al mercato; ama la vita all'aperto e l'indipendenza. | Viva, libera; non introdotta | file_0000000000e081f4aa8bc1b943aab934.png |
 
 ## Stato delle immagini
-File 01–09 verificati nel tree GitHub; per 03–09 associazioni confermate dall'ordine indicato dall'utente nello screenshot. Originali conservati con i loro nomi effettivi. File 10–12 ancora da associare e verificare; i nomi previsti non sono percorsi utilizzabili. Nessun controllo pixel per pixel. Nessuna modifica agli eventi narrativi.
+Tutti i 12 file verificati nel tree GitHub. Associazioni 03–12 confermate dall'utente tramite i due screenshot; originali conservati con i loro nomi effettivi. Screenshot e varianti non selezionate esclusi dal catalogo. Nessun controllo pixel per pixel. Nessuna modifica agli eventi narrativi.

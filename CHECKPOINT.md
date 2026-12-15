@@ -17,3 +17,8 @@ Catalogo civile ampliato: ARCHIVIO_CIVILI_STAGIONE_III.md contiene 12 personaggi
 ## Verifica parziale archivio civile — pre CXCV
 Immagini 01–09 presenti su GitHub e indicizzate nel catalogo; associazioni 03–09 confermate dall'utente tramite screenshot e verificate per percorso nel tree. Restano da associare/verificare 10–12 (Samira, Talia, Elara).
 Nessun evento canonico nuovo. Nessuna modifica ai capitoli, SV/PV, contratti o roster. Originali conservati.
+
+
+## Completamento archivio civile — pre CXCV
+Tutti i 12 ritratti civili presenti su GitHub e indicizzati in ARCHIVIO_CIVILI_STAGIONE_III.md. Associazioni 03–12 confermate dall'utente tramite screenshot; percorsi verificati nel tree, senza confronto pixel per pixel. Screenshot e varianti non selezionate esclusi dal catalogo. Originali conservati.
+Nessun evento canonico nuovo. Mara e Lysa decedute, altri dieci civili vivi e liberi, non ancora introdotti. Nessuna modifica a capitoli, SV/PV, contratti o roster.
