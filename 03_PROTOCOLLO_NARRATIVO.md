@@ -125,7 +125,7 @@ La posizione elevata nella gerarchia di Azmerys comporta aspettative e responsab
 
 
 ### Offerta Riparatrice — precisazione dottrinale
-Nel linguaggio interno del Culto, Azmerys può presentare la condanna sacrificale di una fedele caduta in disgrazia come «Offerta Riparatrice», ossia espiazione delle mancanze e tributo alla propria gloria. È la giustificazione ideologica della divinità immaginaria, non un giudizio del narratore né prova di consenso della persona designata. Mostrare reazioni differenti secondo carattere, fede, ambizione, paura, affetti e conflitti morali. Eventuale successione secondo la direttiva precedente; esiti non grafici, nessuna procedura lesiva, nessuna nuova meccanica o ricompensa automatica. Nessun destino predeterminato.
+Nel linguaggio interno del Culto, Azmerys può presentare la condanna sacrificale di una fedele caduta in disgrazia come «Offerta Riparatrice», ossia espiazione delle mancanze e tributo alla propria gloria. È la giustificazione ideologica della divinità immaginaria, non un giudizio del narratore né prova di consenso della persona designata. Mostrare reazioni differenti secondo carattere, fede, ambizione, paura, affetti e conflitti morali. Successione obbligatoriamente designata nelle Offerte Riparatrici secondo 01 (pre CCXVIII), non obbligatoria per altre richieste; esiti non grafici, nessuna procedura lesiva, nessuna nuova meccanica o ricompensa automatica. Nessun destino predeterminato.
 
 
 ### Offerta Riparatrice: continuità del protocollo liturgico
@@ -186,3 +186,6 @@ Applicare [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md), «contratti paralleli 
 
 ## Ricambio gerarchico — pre CCXVIII
 Applicare la precisazione in [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md). Più titolari dello stesso rango possono collaborare o competere; crescita e formazione delle adepte, responsabilità crescenti, perdita di prestigio, eventuali vacanze e successioni devono produrre conseguenze concrete, senza far coincidere necessariamente promozione e morte della precedente titolare. Connie guida il ricambio e la ricerca di nuove fedeli. Le prove divine esplicite e le Offerte Riparatrici seguono le regole già approvate; non trasformare ogni errore in condanna né pianificare una quota di perdite. Nessun destino prestabilito. Violenza non grafica.
+
+## Successione riparatrice e altre richieste — pre CCXVIII
+Applicare la precisazione di 01: distinguere Offerta Riparatrice e richiesta ordinaria, registrare sostituta designata e stato della successione nel primo caso, senza attribuzione automatica del rango prima della vacanza e delle condizioni canoniche. Se manca una candidata idonea, mantenere la successione aperta. Nel secondo caso non imporre successioni; Bianca CCXI è l'esempio canonico. Conservare la gerarchia di vertice e la rappresentazione non grafica.

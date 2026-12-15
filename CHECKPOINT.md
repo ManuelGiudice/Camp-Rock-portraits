@@ -698,3 +698,8 @@ Manuel approva un contratto principale e fino a tre secondari contemporanei, ind
 
 ## Precisazione ricambio gerarchico — pre CCXVIII
 Manuel conferma pluralità di Sacerdotesse e ricambio della gerarchia, responsabilità più alte con l'ascesa e conseguenze secondo lore, incluse Offerte Riparatrici già disciplinate. Connie sostiene formazione e crescita, nuove adepte fra personaggi adulti idonei del roster, nessun posto fisso o promozione automatica; nessuna quota di morti. Aggiornati 01,03,05,06 e storico; corretta anche una frase residua in 01 incompatibile con contratti paralleli approvati. Nessun capitolo, patto, rango, PV/PL/SV o esito modificato. Ripresa CCXVIII.
+
+---
+
+## Precisazione successione riparatrice — pre CCXVIII
+Manuel distingue Offerta Riparatrice, con designazione obbligatoria di sostituta idonea, e richiesta ordinaria di Azmerys, anche contrattuale, senza successione obbligatoria (Bianca CCXI). Designazione distinta dall'assunzione effettiva del rango o funzione; se manca candidata idonea, successione aperta. Conservate condizioni canoniche e eccezioni Connie/Mitchie. Aggiornati 01,02,03,05,06 e storico; nessun evento, nomina, rango, patto, valore o capitolo modificato. Ripresa CCXVIII.
