@@ -14,7 +14,7 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 | 08 | Lady Alysanne | Nobildonna | Appartiene a una casata minore della capitale, frequenta ricevimenti e difende la reputazione familiare. | Viva, libera; introdotta CCI | file_00000000f9a881f498a2eb4b4abd2323.png |
 | 09 | Brina | Contadina | Coltiva ortaggi nei dintorni della capitale e li vende al mercato. Energica e affezionata alla propria terra. | Viva, libera; introdotta CCVII | file_0000000032ec8210983774ff1779068d.png |
 | 10 | Samira | Accompagnatrice di carovana orientale | Viaggia con una carovana proveniente da Essos; conosce diverse consuetudini commerciali ed è curiosa della vita cittadina. | Viva, libera; introdotta CXCVIII | file_000000001f5481f4869835d67c2b12dc.png |
-| 11 | Talia | Panettiera | Lavora nel forno del quartiere e conosce molti abitanti attraverso le consegne quotidiane. Allegra e tenace. | Viva, libera; introdotta CXCV | file_0000000058b081f4b8c2200c23efce5d.png |
+| 11 | Talia | Panettiera | Lavora nel forno del quartiere e conosce molti abitanti attraverso le consegne quotidiane. Allegra e tenace. | Viva, libera; introdotta CXCV; episodio fallito CCXXX, non ferita | file_0000000058b081f4b8c2200c23efce5d.png |
 | 12 | Elara | Pastora | Alleva pecore nelle campagne circostanti e vende lana al mercato; ama la vita all'aperto e l'indipendenza. | Viva, libera; non introdotta | file_0000000000e081f4aa8bc1b943aab934.png |
 
 ## Stato delle immagini
@@ -42,3 +42,6 @@ Brina introdotta al mercato; tentativo di cattura fallito, resta libera, denunci
 
 ## Eventi CCXXVII–CCXXIX
 Nella subisce tentativo di sequestro fallito CCXXVII (sorteggio 94/65), resta libera e non ferita; presenta denuncia senza identificazione certa dei responsabili. Nessun nuovo civile introdotto, imprigionato o deceduto, nessun nuovo ritratto o riutilizzo; 8 vivi introdotti, 2 non introdotti, 2 deceduti.
+
+## Eventi CCXXX–CCXXXII
+Talia coinvolta in episodio violento fallito CCXXX (D10097/60), libera illesa, nessun altro ferito. Denuncia accompagnata da Nella; descrive volto cicatrizzato, non conosce il nome, Varys sospetta Sandor senza prova certa. Nessun nuovo civile introdotto, imprigionato, deceduto o ritratto riutilizzato; 8 vivi introdotti, 2 non introdotti, 2 deceduti.
