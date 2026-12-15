@@ -7,7 +7,7 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 | 01 | Mara | Locandiera | Gestiva una locanda insieme alla sorella; conosceva mercanti e avventori del quartiere. | Deceduta, CLXXXVIII | file_00000000a460821094006f7fe239abec.png |
 | 02 | Lysa | Mercante di fiori | Vendeva fiori e ghirlande al mercato; aveva già incontrato Tess. La famiglia attendeva il suo ritorno. | Deceduta, CXCI | file_00000000a08481f4990569c097799adc.png |
 | 03 | Mei Lin | Cortigiana | Arrivata dall'Oriente, lavora in autonomia e conosce le consuetudini dei viaggiatori facoltosi. Riservata e indipendente. | Viva, libera; non introdotta | file_00000000f5908243ae07273c717a1ca1.png |
-| 04 | Selene | Mercante di stoffe | Gestisce un banco di tessuti importati; abile nelle trattative, tiene molto alla reputazione della sua bottega. | Viva, libera; introdotta CCIII | file_00000000f5c481f4ac80dc7bf064e2db.png |
+| 04 | Selene | Mercante di stoffe | Gestisce un banco di tessuti importati; abile nelle trattative, tiene molto alla reputazione della sua bottega. | Deceduta CCXXXIV; introdotta CCIII | file_00000000f5c481f4ac80dc7bf064e2db.png |
 | 05 | Roslyn | Cortigiana del bordello di Ditocorto | Lavora presso una proprietà di Petyr Baelish. Arguta, conosce molti clienti abituali e sogna una propria casa. | Viva, libera; introdotta CXCVIII | file_00000000d5a881f4bbec5e287cb9b8e3.png |
 | 06 | Myrla | Erborista | Prepara tisane e rimedi tradizionali per gli abitanti; schietta, pratica e rispettata nel quartiere. | Viva, libera; introdotta CXCVI | file_0000000080d8821094207511387fc55a.png |
 | 07 | Nella | Cameriera della locanda | Lavora in una locanda cittadina; socievole e laboriosa, risparmia per aprire un'attività con la famiglia. | Viva, libera; introdotta CXCV; tentativo fallito CCXXVII, non ferita | file_000000001a74821083cc54c9615b1d36.png |
@@ -45,3 +45,6 @@ Nella subisce tentativo di sequestro fallito CCXXVII (sorteggio 94/65), resta li
 
 ## Eventi CCXXX–CCXXXII
 Talia coinvolta in episodio violento fallito CCXXX (D10097/60), libera illesa, nessun altro ferito. Denuncia accompagnata da Nella; descrive volto cicatrizzato, non conosce il nome, Varys sospetta Sandor senza prova certa. Nessun nuovo civile introdotto, imprigionato, deceduto o ritratto riutilizzato; 8 vivi introdotti, 2 non introdotti, 2 deceduti.
+
+## Eventi CCXXXIII–CCXXXIV
+Selene prigioniera adulta viva illesa CCXXXIII (D10040/75); deceduta CCXXXIV nell'offerta civile legata all'investitura di Morticia, 0 SV, ritratto ufficiale utilizzato, nessun nuovo ritratto o riuso. Ricerca della donna avviata dai civili, sorte ignota fuori dal Culto. 7 vivi introdotti, 2 non introdotti, 3 deceduti, nessuna prigioniera residua.
