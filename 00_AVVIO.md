@@ -1,5 +1,5 @@
 # Avvio operativo v5.1 — Stagione III (compattazione documentale)
-Nessuna nuova regola narrativa o meccanica. Il regolamento, le direttive, i capitoli e gli asset originali restano validi. Lo stato corrente e il prossimo capitolo sono esclusivamente in 05_CHECKPOINT_ATTIVO.md, ora una fotografia compatta, non una cronologia. Le direttive approvate più recenti prevalgono su quelle storiche incompatibili.
+Nessuna nuova regola narrativa o meccanica. Il regolamento, le direttive, i capitoli e gli asset originali restano validi. Lo stato corrente e il prossimo capitolo sono esclusivamente in 05_CHECKPOINT_ATTIVO.md, ora una fotografia compatta, non una cronologia. Le direttive approvate più recenti prevalgono su quelle storiche incompatibili. Dal CCXL, applicare prioritariamente la sezione iniziale di 03 «accelerazione dark fantasy e collera divina», insieme al canone e al controllo 06.
 
 ## Lettura obbligatoria all'avvio
 1. 05_CHECKPOINT_ATTIVO.md (intero, stato corrente).

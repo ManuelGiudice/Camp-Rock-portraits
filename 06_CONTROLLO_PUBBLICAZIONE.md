@@ -22,7 +22,7 @@ Rileggere la bozza effettiva, non il piano. Per ogni scena confrontare i passagg
 | Controllo | Evidenza minima da verificare |
 |---|---|
 | Canone | Appartenenze, gerarchie, capacità, devozione, conoscenze e personalità coerenti nel testo. |
-| Ritmo e qualità | Sviluppi effettivi, dialoghi distinti; archi aperti per scelta narrativa, non dimenticanza; apprendimento e continuità strategica verificati rispetto a fallimenti e punizioni già conosciuti, regressioni motivate. |
+| Ritmo e qualità | Sviluppi effettivi, dialoghi distinti; archi aperti per scelta narrativa, non dimenticanza; apprendimento e continuità strategica verificati rispetto a fallimenti e punizioni già conosciuti, regressioni motivate. Dal CCXL verificare la direttiva prioritaria in 03: diplomazia ordinaria sintetica, azione e crescita religiosa concreta, autonomia avversaria, collera divina con conseguenze effettive quando pertinente, nessuna svolta predeterminata. |
 | Azmerys e patti | Limite 1 principale + 3 secondari, condizioni, beneficio, stato, esiti indipendenti; verificare iniziativa di Connie quando pertinente, requisiti delle promozioni/iniziazioni, nessuna grazia inventata o doppio premio. |
 | Scene rituali | Verificare ogni elemento pertinente di 01/03/04 nel testo e nei riferimenti visivi; invocazione finale ed esito non grafico. |
 | Sorteggi | Output dello strumento realmente ottenuto, associato alla soglia fissata prima; nessuna riestrazione. |
