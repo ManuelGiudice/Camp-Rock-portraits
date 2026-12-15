@@ -22,6 +22,7 @@ Questo è un controllo editoriale, non un motore o una nuova meccanica. Applicar
 
 
 ## 3. Controllo delle scene rituali e visive
+- Per eventuali offerte civili verificare che la prigionia sia stata stabilita nella narrazione prima dell'inizio della celebrazione e che il checkpoint distingua persone effettivamente presenti, liberate ed eventuali esiti. Nessuna cattura retroattiva, procedura lesiva, SV o grazia automatica.
 - Applicare i protocolli narrativo e visivo vigenti, con officianti autorizzati, liturgia immaginaria, personaggi adulti, prospettive individuali e chiara indicazione dell'esito. Evitare descrizioni tecniche o grafiche delle uccisioni, compiacimento nella sofferenza e violenza sessualizzata.
 - Verificare invocazione e identificazione dei personaggi secondo il protocollo narrativo, coerenza di offerte multiple, condizioni di interruzione ed effetti effettivi. Non sostituire eventi centrali con formule evasive.
 - Controllare i riferimenti alle immagini ufficiali secondo il protocollo visivo: immagini non grafiche, variante appropriata solo nel contesto autorizzato, nessuno spoiler e nessun percorso inventato. Annotare risorse mancanti. Rispettare formato responsive.

@@ -57,6 +57,8 @@ Le offerte multiple previste da un unico contratto devono essere compiute nella 
 ## Offerte spontanee di civili — Stagione III
 Direttiva definitiva approvata: eventuali offerte sacrificali immaginarie di civili adulte hanno valore 0 SV e nessuna ricompensa automatica. Possono accompagnare investiture e celebrazioni importanti come espressione spontanea della devozione del Culto ad Azmerys, senza essere requisiti obbligatori. Rappresentazione non grafica, conseguenze narrative e sociali, nessuna procedura lesiva o sessualizzazione della violenza. La precedente proposta di 1 SV è annullata.
 
+Precisazione approvata dall'utente — continuità delle offerte civili, dal CLXXXIX: quando una celebrazione prevede un'offerta civile immaginaria, la presenza della persona adulta prigioniera deve essere stabilita narrativamente prima dell'inizio della cerimonia. Non far comparire prigioniere dal nulla né dare per riuscite catture non raccontate. Rappresentare gli eventi in modo non grafico, senza dettagli operativi della cattura o della violenza, e conservare possibilità di resistenza, liberazione e interruzione. Le offerte civili restano facoltative, 0 SV, senza ricompense automatiche; nessuna modifica ai contratti, al roster o ai capitoli precedenti.
+
 
 # Il Culto di Azmerys — Lore consolidata
 13 dicembre 2026. Titolo corrente del progetto autonomo precedentemente chiamato Campaign Camp Rock. Sottotitolo «L'Avvento dell'Imperatrice» proposto, non obbligatorio. Tutti i personaggi sono adulti originali; nomi convenzionali, nessuna identità o biografia mutuata da film o attori. Ritratti ufficiali già archiviati. Fonte: LORE_BOOK.md, revisioni approvate fino al profilo di Tess. Il presente documento organizza il canon; il registro originale resta intatto.

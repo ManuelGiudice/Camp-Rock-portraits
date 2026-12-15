@@ -137,6 +137,8 @@ L'Offerta Riparatrice è un sacrificio nella finzione: il nome e il significato 
 ## Celebrazioni accompagnate da offerte civili
 Le offerte civili immaginarie mantengono la cornice liturgica e le regole editoriali non grafiche ordinarie, con minore solennità e funzione narrativa secondaria rispetto a investiture, iniziazioni o celebrazioni importanti. Nessun requisito obbligatorio, 0 SV, nessuna ricompensa automatica. Nessuna descrizione procedurale di violenza.
 
+Quando è prevista un'offerta civile, la narrazione deve aver già stabilito la prigionia della persona adulta prima della celebrazione, anche con una breve scena precedente non grafica o un riferimento a un evento già narrato. Non descrivere metodi operativi di cattura. Mantenere continuità, conseguenze sociali e possibilità di interruzione; nessuna quota obbligatoria di offerte.
+
 
 
 
