@@ -36,6 +36,7 @@ Registrare un riepilogo breve (una riga per area pertinente, oppure gruppi di ar
 ## D. Commit e ripresa
 - Aggiornare 05 sostituendo la fotografia corrente, non accodando vecchi stati; accodare eventi e sorteggi effettivi nello storico CHECKPOINT.md. Registrare direttive sviluppate e ancora aperte in modo sintetico. Cataloghi soltanto se modificati. Nessun nuovo motore, file di checklist o lettura obbligatoria.
 - Verificare il branch base; pubblicare in un commit coerente senza forzare cambi concorrenti. Dopo il commit verificare HEAD, ancore nuove e checkpoint effettivamente pubblicati; distinguere verifica Git da deployment Pages. Fornire link diretto anti-cache al primo capitolo, dichiarare limiti, niente anticipazioni. Conservare tutte le stagioni, immagini, originali e archivi.
+- Dopo ogni blocco valutare la direttiva 03 «capitoli decisivi e briefing narrativo»: se pertinente, indicare il numero del capitolo decisivo senza spoiler e proporre un briefing sulla direzione della storia; non interrompere sistematicamente la produzione né chiedere conferme su decisioni approvate.
 - Seguire 00 per l'ordine di lettura e 04 per CSS e dimensioni; nessun obbligo di rileggere i vecchi prototipi o backup quando non pertinenti.
 
 ## E. Finale di stagione
