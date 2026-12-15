@@ -108,3 +108,7 @@ Originali mantenuti per compatibilità; file scartati e non identificati esclusi
 
 ## Catalogo civile ampliato
 Catalogo civile ampliato: ARCHIVIO_CIVILI_STAGIONE_III.md contiene 12 personaggi adulti (Mara e Lysa decedute; 10 vivi, liberi, non ancora introdotti). Nuovi nomi e brevi profili per richiesta dell'utente. Tutti i 12 ritratti civili presenti su GitHub e indicizzati in ARCHIVIO_CIVILI_STAGIONE_III.md. Associazioni 03–12 confermate dall'utente tramite screenshot; percorsi verificati nel tree, senza confronto pixel per pixel. Screenshot e varianti non selezionate esclusi dal catalogo. Originali conservati. Nessun evento canonico aggiunto, SV/PV/contratto e prossimo capitolo CXCV invariati.
+
+
+## Riutilizzo del pool civile — approvato pre CXCV
+I civili hanno una propria identità, professione, relazioni e possibilità di comparire nella vita quotidiana e politica di Approdo del Re, indipendentemente da eventuali cerimonie. Quando il pool di ritratti civili disponibili si esaurisce, è autorizzato il riutilizzo di un ritratto già approvato per un nuovo personaggio adulto immaginario, con nome e breve biografia distinti e ruolo coerente con l'immagine. Non riutilizzare l'identità di un personaggio deceduto, non alterare gli eventi precedenti e non sovrascrivere i file originali. Registrare il nuovo abbinamento nel catalogo e lo stato narrativo nel checkpoint; privilegiare le immagini non ancora utilizzate. Il riuso non si estende ai ritratti nominativi del roster principale.

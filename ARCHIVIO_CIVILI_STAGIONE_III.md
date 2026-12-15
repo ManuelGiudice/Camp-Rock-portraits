@@ -19,3 +19,7 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 
 ## Stato delle immagini
 Tutti i 12 file verificati nel tree GitHub. Associazioni 03–12 confermate dall'utente tramite i due screenshot; originali conservati con i loro nomi effettivi. Screenshot e varianti non selezionate esclusi dal catalogo. Nessun controllo pixel per pixel. Nessuna modifica agli eventi narrativi.
+
+
+## Regola di continuità del catalogo — approvata pre CXCV
+I civili hanno una propria identità, professione, relazioni e possibilità di comparire nella vita quotidiana e politica di Approdo del Re, indipendentemente da eventuali cerimonie. Quando il pool di ritratti civili disponibili si esaurisce, è autorizzato il riutilizzo di un ritratto già approvato per un nuovo personaggio adulto immaginario, con nome e breve biografia distinti e ruolo coerente con l'immagine. Non riutilizzare l'identità di un personaggio deceduto, non alterare gli eventi precedenti e non sovrascrivere i file originali. Registrare il nuovo abbinamento nel catalogo e lo stato narrativo nel checkpoint; privilegiare le immagini non ancora utilizzate. Il riuso non si estende ai ritratti nominativi del roster principale.

@@ -66,3 +66,9 @@ Questa sezione sostituisce lo stato storico precedente. Stagione II conclusa (10
 **Lettura e controllo obbligatori per ogni blocco della III:** oltre alle fonti della procedura v5, leggere integralmente STAGIONE_III_ROSTER_E_DIRETTIVE.md e PROTOCOLLO_CONFORMITA_STAGIONE_III.md prima di scrivere. Applicare quest'ultimo nuovamente prima della pubblicazione, correggere omissioni e registrare nel checkpoint gli sviluppi e le direttive aperte. Le nuove direttive sulla centralità di Azmerys sono vincolanti; nessuna nuova meccanica o quota di esiti. La procedura non richiede un motore e non garantisce da sola l'esecuzione automatica: ogni sessione deve consultare i file e svolgere i controlli.
 
 
+
+
+## Controlli integrativi — pre CXCV
+- Verificare che offerte spontanee singole, multiple o miste siano motivate dagli eventi e distinte dalle condizioni del contratto attivo; nessuna grazia automatica o esito imposto.
+- Per ogni sacrificio verificare liturgia, invocazione nominativa conclusiva e chiarezza dell'esito non grafico secondo il protocollo narrativo, anche in caso di offerte civili, spontanee o riparatrici.
+- Se il pool civile è esaurito, verificare che il riuso riguardi soltanto il ritratto, con identità nuova, catalogo aggiornato e storico dei precedenti personaggi intatto.

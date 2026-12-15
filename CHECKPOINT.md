@@ -22,3 +22,7 @@ Nessun evento canonico nuovo. Nessuna modifica ai capitoli, SV/PV, contratti o r
 ## Completamento archivio civile — pre CXCV
 Tutti i 12 ritratti civili presenti su GitHub e indicizzati in ARCHIVIO_CIVILI_STAGIONE_III.md. Associazioni 03–12 confermate dall'utente tramite screenshot; percorsi verificati nel tree, senza confronto pixel per pixel. Screenshot e varianti non selezionate esclusi dal catalogo. Originali conservati.
 Nessun evento canonico nuovo. Mara e Lysa decedute, altri dieci civili vivi e liberi, non ancora introdotti. Nessuna modifica a capitoli, SV/PV, contratti o roster.
+
+
+## Consolidamento direttive creative — pre CXCV
+Precisazioni approvate prima di CXCV: offerte spontanee immaginarie singole, multiple o miste (interni, avversari, civili), anche in momenti di crisi e richieste di favore; autonomia di Azmerys, nessun premio automatico e patto attivo invariato. Richiamate le direttive liturgiche non grafiche per tutte le offerte. Autorizzato il riutilizzo del solo ritratto civile quando il pool è esaurito, con identità distinta e storico preservato; civili anche nella vita quotidiana e negli intrighi. Consultare 01, 03, 04, 06 e ARCHIVIO_CIVILI_STAGIONE_III.md. Nessun nuovo evento canonico, nessuna nuova regola numerica, SV/PV, roster e contratto invariati; 12 civili catalogati, 10 vivi e liberi, 2 deceduti, nessun civile prigioniero. Prossimo CXCV.

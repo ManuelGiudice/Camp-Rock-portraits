@@ -121,3 +121,7 @@ Nella corte immaginaria di Azmerys, l'ascesa sociale e religiosa aumenta l'espos
 
 ### L'Offerta Riparatrice
 La dottrina della corte chiama Offerta Riparatrice il sacrificio imposto da Azmerys a una fedele caduta in disgrazia, rappresentandolo come espiazione e ultimo tributo alla gloria dell'Imperatrice. Questa interpretazione appartiene alla teologia del Culto e può essere accolta o contestata dai personaggi; non cancella la natura coercitiva della condanna. Non costituisce una nuova categoria meccanica.
+
+
+## Offerte spontanee singole, multiple e miste — precisazione approvata pre CXCV
+Nella finzione le offerte spontanee possono essere singole, multiple o miste, con personaggi adulti idonei appartenenti al Culto, alle fazioni avversarie o alla popolazione civile. Nessuna combinazione o quantità prestabilita. Possono emergere in momenti di crisi, sconfitte, richieste di guarigione, protezione o favore, come pure in altre circostanze motivate dalla storia. Azmerys decide autonomamente se accettare, rifiutare, concedere un favore o avanzare una controproposta. Nessuna ricompensa automatica, nessuna sostituzione implicita del prezzo del patto attivo e nessun secondo contratto simultaneo. Valori SV individuali invariati; civili 0 SV. Rispettare idoneità, gerarchia, autonomia dei personaggi e possibilità di interruzione, senza predeterminare esiti né trasformare le offerte in un meccanismo ripetitivo di accumulo di ricompense.
