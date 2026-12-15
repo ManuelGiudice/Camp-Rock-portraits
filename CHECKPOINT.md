@@ -67,3 +67,7 @@ Controlli: consultati 00, parte attiva 05; coda storica identica alla versione p
 
 ## Aggiornamento direttive — pre CCIV
 Approvata valorizzazione delle capacità innate e grazie per tutte le fazioni e stagioni, secondo 01, 03 e 06. Nessun evento, variazione statistica o modifica al patto.
+
+
+## Aggiornamento direttive — pre CCIV
+Approvato punto 2: iniziative clandestine e varietà narrativa per tutte le fazioni, secondo 01, 03 e 06. Tregua e patto invariati; nessun evento o variazione statistica.
