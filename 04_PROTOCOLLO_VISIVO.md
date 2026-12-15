@@ -104,3 +104,7 @@ Estetica imperiale esclusiva della III: sfondo nero ossidiana #141015, titoli e 
 - daenerys: [file_000000008ae082108ee72be14f431923.png](file_000000008ae082108ee72be14f431923.png)
 
 Originali mantenuti per compatibilità; file scartati e non identificati esclusi dall'indice. Nessuna cancellazione degli archivi storici.
+
+
+## Catalogo civile ampliato
+Catalogo civile ampliato: ARCHIVIO_CIVILI_STAGIONE_III.md contiene 12 personaggi adulti (Mara e Lysa decedute; 10 vivi, liberi, non ancora introdotti). Nuovi nomi e brevi profili per richiesta dell'utente. Immagini 03–12 ricevute in chat ma non ancora caricate sul repository; percorsi da verificare prima di qualsiasi utilizzo. Nessun evento canonico aggiunto, SV/PV/contratto e prossimo capitolo CXCV invariati.
