@@ -26,6 +26,7 @@ Rileggere la bozza effettiva, non il piano. Per ogni scena confrontare i passagg
 | Scene rituali | Verificare ogni elemento pertinente di 01/03/04 nel testo e nei riferimenti visivi; invocazione finale ed esito non grafico. |
 | Sorteggi | Output dello strumento realmente ottenuto, associato alla soglia fissata prima; nessuna riestrazione. |
 | Stato | Ricalcolare PV/PL/SV, costi, tempi, recuperi giornalieri secondo 01, grazie, perdite e inventario; confronto tra bozza, 05 e storico. |
+| Ausiliari e accessi | Limite cumulativo per fazione (01), disponibilità effettiva, feriti/perdite senza rimpiazzi; nessuna guarnigione implicita né blocco automatico di accessi non conosciuti. |
 | HTML | Verifica automatizzabile: ancore univoche e consecutive, riferimenti immagini presenti nel tree e autorizzati dall'indice, CSS imperiale/responsive e capitoli precedenti preservati salvo rettifica autorizzata; titoli anti-spoiler. |
 
 Usare controlli di codice per calcoli, ancore, percorsi e integrità del testo quando possibile. La verifica del percorso non equivale a verifica visiva dei pixel o del rendering. Non chiamare verificato ciò che è soltanto atteso.

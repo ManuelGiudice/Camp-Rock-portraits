@@ -168,3 +168,6 @@ Da valutare in corso d'opera. Obiettivo del Culto: posizione dominante ad Approd
 
 ## Direttiva approvata — realismo sociale, morale e politico dal CCIV
 Testo identico già conservato in [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md), sezione «Direttiva approvata — realismo sociale, morale e politico dal CCIV». Applicare integralmente tale direttiva anche qui.
+
+## Limite ausiliari e accessi — pre CCXVI
+Applicare integralmente [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md), «limite delle forze ausiliarie e libertà di movimento». Il roster chiuso non cambia; sei ausiliari al massimo per fazione nell'intera III, perdite persistenti, nessun rinforzo gratuito. Gli accessi riservati già approvati non sono automaticamente bloccati.
