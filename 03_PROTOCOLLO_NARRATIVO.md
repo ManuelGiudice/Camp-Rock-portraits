@@ -135,9 +135,11 @@ L'Offerta Riparatrice è un sacrificio nella finzione: il nome e il significato 
 
 
 ## Celebrazioni accompagnate da offerte civili
-Le offerte civili immaginarie mantengono la cornice liturgica e le regole editoriali non grafiche ordinarie, con minore solennità e funzione narrativa secondaria rispetto a investiture, iniziazioni o celebrazioni importanti. Nessun requisito obbligatorio, 0 SV, nessuna ricompensa automatica. Nessuna descrizione procedurale di violenza.
+Le offerte civili immaginarie mantengono la cornice liturgica e le regole editoriali non grafiche ordinarie, con minore solennità e funzione narrativa secondaria rispetto a investiture, iniziazioni o celebrazioni importanti. Accompagnamento obbligatorio di ogni Iniziazione e Investitura; spontaneo nelle altre occasioni, 0 SV, nessuna ricompensa automatica. Nessuna descrizione procedurale di violenza.
 
-Quando è prevista un'offerta civile, la narrazione deve aver già stabilito la prigionia della persona adulta prima della celebrazione, anche con una breve scena precedente non grafica o un riferimento a un evento già narrato. Non descrivere metodi operativi di cattura. Mantenere continuità, conseguenze sociali e possibilità di interruzione; nessuna quota obbligatoria di offerte.
+Quando è prevista un'offerta civile, la narrazione deve aver già stabilito la prigionia della persona adulta prima della celebrazione, anche con una breve scena precedente non grafica o un riferimento a un evento già narrato. Non descrivere metodi operativi di cattura. Mantenere continuità, conseguenze sociali e possibilità di interruzione; nessuna quota obbligatoria di offerte spontanee.
+
+Direttiva aggiornata dell'utente — dal CLXXXIX: nella finzione ogni Iniziazione e ogni Investitura deve prevedere un'offerta civile adulta come parte obbligatoria della celebrazione; sono ammesse anche offerte spontanee in altre occasioni. Per l'Iniziazione l'officiante dell'offerta civile è Connie; ciò non cambia chi può officiare l'Iniziazione stessa. Per l'Investitura l'offerta civile spetta alla stessa fedele appena investita (nuova Prediletta se promossa da Ordinaria, nuova Sacerdotessa se elevata al sacerdozio), nella medesima celebrazione, sotto l'autorità di Connie. Distinguere l'officiante dell'investitura da quello dell'offerta civile. Valore civile 0 SV, nessuna grazia automatica; costi, sorteggi e SV propri di Iniziazione e Investitura invariati. Conservare possibilità di interruzione e registrare soltanto gli esiti effettivi. La presenza di eventuali prigioniere deve essere già stabilita narrativamente; rappresentazione non grafica, senza procedure di cattura o violenza. Nessuna quota per le offerte spontanee, nessuna applicazione retroattiva.
 
 
 
