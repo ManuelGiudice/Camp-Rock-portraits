@@ -10,7 +10,7 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 | 04 | Selene | Mercante di stoffe | Gestisce un banco di tessuti importati; abile nelle trattative, tiene molto alla reputazione della sua bottega. | Viva, libera; introdotta CCIII | file_00000000f5c481f4ac80dc7bf064e2db.png |
 | 05 | Roslyn | Cortigiana del bordello di Ditocorto | Lavora presso una proprietà di Petyr Baelish. Arguta, conosce molti clienti abituali e sogna una propria casa. | Viva, libera; introdotta CXCVIII | file_00000000d5a881f4bbec5e287cb9b8e3.png |
 | 06 | Myrla | Erborista | Prepara tisane e rimedi tradizionali per gli abitanti; schietta, pratica e rispettata nel quartiere. | Viva, libera; introdotta CXCVI | file_0000000080d8821094207511387fc55a.png |
-| 07 | Nella | Cameriera della locanda | Lavora in una locanda cittadina; socievole e laboriosa, risparmia per aprire un'attività con la famiglia. | Viva, libera; introdotta CXCV | file_000000001a74821083cc54c9615b1d36.png |
+| 07 | Nella | Cameriera della locanda | Lavora in una locanda cittadina; socievole e laboriosa, risparmia per aprire un'attività con la famiglia. | Viva, libera; introdotta CXCV; tentativo fallito CCXXVII, non ferita | file_000000001a74821083cc54c9615b1d36.png |
 | 08 | Lady Alysanne | Nobildonna | Appartiene a una casata minore della capitale, frequenta ricevimenti e difende la reputazione familiare. | Viva, libera; introdotta CCI | file_00000000f9a881f498a2eb4b4abd2323.png |
 | 09 | Brina | Contadina | Coltiva ortaggi nei dintorni della capitale e li vende al mercato. Energica e affezionata alla propria terra. | Viva, libera; introdotta CCVII | file_0000000032ec8210983774ff1779068d.png |
 | 10 | Samira | Accompagnatrice di carovana orientale | Viaggia con una carovana proveniente da Essos; conosce diverse consuetudini commerciali ed è curiosa della vita cittadina. | Viva, libera; introdotta CXCVIII | file_000000001f5481f4869835d67c2b12dc.png |
@@ -39,3 +39,6 @@ Alysanne accetta scambi commerciali ordinari riservati a pagamento con il Culto,
 
 ## Eventi CCVII–CCVIII
 Brina introdotta al mercato; tentativo di cattura fallito, resta libera, denuncia senza identificazione certa; Talia le offre assistenza e la accompagna al Palazzo delle Rose, Margaery dispone pasto e accompagnamento alla porta; Brina riparte libera nel pomeriggio. Nessun morto, prigioniero civile, nuovo ritratto o riuso. Otto civili vivi introdotti, due non introdotti (Mei Lin, Elara), due deceduti.
+
+## Eventi CCXXVII–CCXXIX
+Nella subisce tentativo di sequestro fallito CCXXVII (sorteggio 94/65), resta libera e non ferita; presenta denuncia senza identificazione certa dei responsabili. Nessun nuovo civile introdotto, imprigionato o deceduto, nessun nuovo ritratto o riutilizzo; 8 vivi introdotti, 2 non introdotti, 2 deceduti.
