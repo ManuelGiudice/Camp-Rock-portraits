@@ -13,7 +13,7 @@ Leggere tutti i sei documenti: i riferimenti tra essi sostituiscono esclusivamen
 
 ## Metodo di aggiornamento e pubblicazione
 - Leggere il finale pubblicato e il modello HTML esistente senza ripercorrere l'intero romanzo in chat. Conservare il contenuto precedente salvo modifiche esplicitamente autorizzate.
-- Fissare prima del tiro le soglie degli eventi decisivi e svolgere realmente i sorteggi necessari; non inventare risultati o dichiarare controlli non fatti.
+- Dal CCLVII le catture sono risolte narrativamente, senza percentuali o D100 dedicati; applicare la precisazione approvata in 01 e 03. Per i soli sorteggi ancora previsti dal canone (incluse le iniziazioni), fissare prima del tiro le soglie e svolgere realmente l'estrazione; non inventare risultati o dichiarare controlli non fatti.
 - Al termine di ogni blocco aggiornare le informazioni effettive in 05 sostituendo lo stato precedente, senza appendere vecchi checkpoint, verificando che statistiche, poteri, gerarchie, accordi, tempi, conoscenze, relazioni, inventario e conseguenze ancora pertinenti restino presenti. Accodare il resoconto del blocco esclusivamente a CHECKPOINT.md; aggiornare i cataloghi solo se cambiati.
 - Applicare il controllo bloccante di 06 alla bozza effettiva prima del commit: correggere le non conformità, documentare i controlli essenziali realmente eseguiti e ridurre il blocco se necessario. Poi verificare branch, commit e link anti-cache; dichiarare i limiti.
 - Non cancellare immagini, capitoli, regole uniche o archivi storici per alleggerire il contesto. Il peso di un file archiviato non impone la sua lettura. Recuperare un fatto storico soltanto quando serve.
