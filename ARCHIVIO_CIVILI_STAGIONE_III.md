@@ -6,7 +6,7 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 |---|---|---|---|---|---|
 | 01 | Mara | Locandiera | Gestiva una locanda insieme alla sorella; conosceva mercanti e avventori del quartiere. | Deceduta, CLXXXVIII | file_00000000a460821094006f7fe239abec.png |
 | 02 | Lysa | Mercante di fiori | Vendeva fiori e ghirlande al mercato; aveva già incontrato Tess. La famiglia attendeva il suo ritorno. | Deceduta, CXCI | file_00000000a08481f4990569c097799adc.png |
-| 03 | Mei Lin | Cortigiana | Arrivata dall'Oriente, lavora in autonomia e conosce le consuetudini dei viaggiatori facoltosi. Riservata e indipendente. | Viva, libera; non introdotta | file_00000000f5908243ae07273c717a1ca1.png |
+| 03 | Mei Lin | Cortigiana | Arrivata dall'Oriente, lavora in autonomia e conosce le consuetudini dei viaggiatori facoltosi. Riservata e indipendente. | Deceduta CCLIX; introdotta e detenuta CCLVII | file_00000000f5908243ae07273c717a1ca1.png |
 | 04 | Selene | Mercante di stoffe | Gestisce un banco di tessuti importati; abile nelle trattative, tiene molto alla reputazione della sua bottega. | Deceduta CCXXXIV; introdotta CCIII | file_00000000f5c481f4ac80dc7bf064e2db.png |
 | 05 | Roslyn | Cortigiana del bordello di Ditocorto | Lavora presso una proprietà di Petyr Baelish. Arguta, conosce molti clienti abituali e sogna una propria casa. | Viva, libera; introdotta CXCVIII | file_00000000d5a881f4bbec5e287cb9b8e3.png |
 | 06 | Myrla | Erborista | Prepara tisane e rimedi tradizionali per gli abitanti; schietta, pratica e rispettata nel quartiere. | Viva, libera; introdotta CXCVI | file_0000000080d8821094207511387fc55a.png |
@@ -15,7 +15,7 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 | 09 | Brina | Contadina | Coltiva ortaggi nei dintorni della capitale e li vende al mercato. Energica e affezionata alla propria terra. | Viva, libera; introdotta CCVII | file_0000000032ec8210983774ff1779068d.png |
 | 10 | Samira | Accompagnatrice di carovana orientale | Viaggia con una carovana proveniente da Essos; conosce diverse consuetudini commerciali ed è curiosa della vita cittadina. | Deceduta CCXXXVII; introdotta CXCVIII | file_000000001f5481f4869835d67c2b12dc.png |
 | 11 | Talia | Panettiera | Lavora nel forno del quartiere e conosce molti abitanti attraverso le consegne quotidiane. Allegra e tenace. | Viva, libera; introdotta CXCV; episodio fallito CCXXX, non ferita | file_0000000058b081f4b8c2200c23efce5d.png |
-| 12 | Elara | Pastora | Alleva pecore nelle campagne circostanti e vende lana al mercato; ama la vita all'aperto e l'indipendenza. | Viva, libera; non introdotta | file_0000000000e081f4aa8bc1b943aab934.png |
+| 12 | Elara | Pastora | Alleva pecore nelle campagne circostanti e vende lana al mercato; ama la vita all'aperto e l'indipendenza. | Deceduta CCLVIII; introdotta e detenuta CCLVII | file_0000000000e081f4aa8bc1b943aab934.png |
 
 ## Stato delle immagini
 Tutti i 12 file verificati nel tree GitHub. Associazioni 03–12 confermate dall'utente tramite i due screenshot; originali conservati con i loro nomi effettivi. Screenshot e varianti non selezionate esclusi dal catalogo. Nessun controllo pixel per pixel. Nessuna modifica agli eventi narrativi.
@@ -51,3 +51,7 @@ Selene prigioniera adulta viva illesa CCXXXIII (D10040/75); deceduta CCXXXIV nel
 
 ## Eventi CCXXXV–CCXXXVII
 Samira adulta prigioniera viva illesa prima della celebrazione CCXXXVII, esito narrativo D10067/75; deceduta nell'offerta civile della investitura Dana, 0 SV; ritratto ufficiale utilizzato, nessun riuso. Compagno denuncia scomparsa, sorte ignota esterni. Sei vivi introdotti, due non introdotti, quattro deceduti, nessuna prigioniera residua.
+
+
+## Eventi CCLVII–CCLIX
+Elara e Mei Lin adulte introdotte e detenute vive CCLVII (risoluzione narrativa, nessun tiro di cattura); Elara deceduta CCLVIII nell'offerta civile dell'investitura Lola, Mei Lin deceduta CCLIX nell'offerta civile dell'iniziazione fallita Obara. Entrambe 0 SV, nessuna grazia, ritratti ufficiali usati, nessun riuso. Venditore di lana attende Elara; sorte ignota fuori dal Culto. Sei civili vivi introdotti, sei deceduti, nessun civile non introdotto o prigioniero residuo.
