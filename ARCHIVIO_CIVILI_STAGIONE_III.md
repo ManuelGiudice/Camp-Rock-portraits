@@ -54,4 +54,4 @@ Samira adulta prigioniera viva illesa prima della celebrazione CCXXXVII, esito n
 
 
 ## Eventi CCLVII–CCLIX
-Elara e Mei Lin adulte introdotte e detenute vive CCLVII (risoluzione narrativa, nessun tiro di cattura); Elara deceduta CCLVIII nell'offerta civile dell'investitura Lola, Mei Lin deceduta CCLIX nell'offerta civile dell'iniziazione fallita Obara. Entrambe 0 SV, nessuna grazia, ritratti ufficiali usati, nessun riuso. Venditore di lana attende Elara; sorte ignota fuori dal Culto. Sei civili vivi introdotti, sei deceduti, nessun civile non introdotto o prigioniero residuo.
+Elara e Mei Lin adulte introdotte e detenute vive CCLVII (risoluzione narrativa, nessun tiro di cattura); Elara deceduta CCLVIII nell'offerta civile dell'investitura Lola, Mei Lin deceduta CCLIX nell'offerta civile dell'iniziazione riuscita di Obara. Entrambe 0 SV, nessuna grazia, ritratti ufficiali usati, nessun riuso. Venditore di lana attende Elara; sorte ignota fuori dal Culto. Sei civili vivi introdotti, sei deceduti, nessun civile non introdotto o prigioniero residuo.
