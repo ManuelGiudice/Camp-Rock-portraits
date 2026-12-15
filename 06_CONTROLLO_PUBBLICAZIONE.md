@@ -72,3 +72,7 @@ Questa sezione sostituisce lo stato storico precedente. Stagione II conclusa (10
 - Verificare che offerte spontanee singole, multiple o miste siano motivate dagli eventi e distinte dalle condizioni del contratto attivo; nessuna grazia automatica o esito imposto.
 - Per ogni sacrificio verificare liturgia, invocazione nominativa conclusiva e chiarezza dell'esito non grafico secondo il protocollo narrativo, anche in caso di offerte civili, spontanee o riparatrici.
 - Se il pool civile è esaurito, verificare che il riuso riguardi soltanto il ritratto, con identità nuova, catalogo aggiornato e storico dei precedenti personaggi intatto.
+
+
+## Direttiva approvata — valorizzazione delle capacità, dal CCIV
+Prima di ogni blocco consultare le capacità innate e le grazie acquisite dei personaggi coinvolti, di tutte le fazioni e stagioni future. Considerarne concretamente l'impiego nelle situazioni pertinenti, distinguendo capacità attive, passive e temporanee; rispettare costi, resistenze, durata e limiti canonici. Morticia conserva premonizioni non infallibili e percezione degli incantesimi attivi vicini senza identificazione automatica; Bianca conserva persuasione vocale soprannaturale non assoluta e resistenza al fuoco magico40%. Consultare le schede originali per le altre capacità. Nessun impiego forzato in ogni capitolo, nessun nuovo potere, cooldown o mana. Sorteggi soltanto per esiti decisivi incerti secondo le regole vigenti; registrare effetti effettivi nel checkpoint. Nessuna modifica retroattiva.

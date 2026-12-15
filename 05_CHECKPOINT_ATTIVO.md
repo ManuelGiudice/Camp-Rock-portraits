@@ -1,5 +1,9 @@
 # Checkpoint attivo — pre CCIV
 
+## Aggiornamento direttive — pre CCIV
+Approvata valorizzazione delle capacità innate e grazie per tutte le fazioni e stagioni, secondo 01, 03 e 06. Nessun evento, variazione statistica o modifica al patto.
+
+
 ## Stagione III — dopo CCI–CCIII, pre CCIV
 203 capitoli complessivi, 34 della III; ancore capitolo-201/202/203. SV61,5/200, vittorie1/15 invariati. Connie80 PV libera e rientrata al santuario; nessun nuovo morto, prigioniero, iniziazione, investitura, grazia, variazione PV/PL o nuovo contratto. Nessun recupero interstagionale ripetuto. Medicazioni narrative senza recuperi numerici.
 Evento decisivo: raggiungimento dell'accordo e liberazione effettiva di Connie entro tramonto giorno13. Soglia55% fissata prima dell'estrazione in base a compromesso politico verificabile, pressione Tyrell/Dorne, interesse di Cersei a un successo pubblico, resistenza della corona e debolezza militare del Culto. Eseguito realmente in container Python secrets.randbelow(100)+1: D100=27, soglia55, successo. Nessuna riestrazione. Connie rilasciata senza custodia obbligatoria e rientrata libera nel pomeriggio del giorno13 prima del tramonto; Morticia la accompagna. Nessuna ferita, costo o variazione inventariale.
