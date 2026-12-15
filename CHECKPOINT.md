@@ -77,3 +77,7 @@ Approvato punto 2: iniziative clandestine e varietà narrativa per tutte le fazi
 ## Direttiva approvata — recupero naturale dal CCIV
 Sostituisce ogni precedente recupero interstagionale: per tutte le fazioni, ogni 24 ore narrative effettivamente trascorse dal CCIV, recuperare in base ai PV massimi: riposo completo con assistenza medica 15%, riposo completo senza assistenza 10%, attività leggera 5%, combattimento o attività intensa 0%. Vale anche per PV consumati da magie e rituali. Nessun recupero retroattivo, doppio recupero, resurrezione o superamento dei massimi. Contabilizzare giornalmente nel checkpoint senza calcoli continui. Grazia di Babilonia invariata: guarigione completa immediata dei fedeli vivi idonei. Patto attivo invariato.
 Decorrenza dalla sera del giorno13, ripresa CCIV; nessun PV già recuperato.
+
+
+## Aggiornamento direttive — pre CCIV
+Approvato punto 4: realismo sociale, morale e politico, conoscenze individuali e comunicazioni non automatiche secondo 01, 02, 03 e 06. Confermati i punti 1–3 già salvati. Nessun evento, modifica ai PV, patto o tregua.
