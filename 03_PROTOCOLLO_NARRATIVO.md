@@ -176,3 +176,7 @@ Testo identico già conservato in [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md)
 
 ## Direttiva approvata — realismo sociale, morale e politico dal CCIV
 Testo identico già conservato in [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md), sezione «Direttiva approvata — realismo sociale, morale e politico dal CCIV». Applicare integralmente tale direttiva anche qui.
+
+
+## Controllo devozione permanente — pre CCXII
+Applicare la precisazione vincolante «appartenenza permanente e tributo interno» in 01_CANONE_E_REGOLE.md. Non confondere autonomia e personalità delle fedeli con libertà dalla corruzione o possibilità di fuga per evitare un tributo decretato. Paura e lutto restano; impedimenti esterni possibili. Distinguere candidate non iniziate e prigioniere ostili.

@@ -88,3 +88,7 @@ Testo identico già conservato in [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md)
 
 ## Direttiva approvata — realismo sociale, morale e politico dal CCIV
 Testo identico già conservato in [01_CANONE_E_REGOLE.md](01_CANONE_E_REGOLE.md), sezione «Direttiva approvata — realismo sociale, morale e politico dal CCIV». Applicare integralmente tale direttiva anche qui.
+
+
+## Controllo integrativo vincolante — pre CCXII
+Prima della scrittura e pubblicazione controllare la precisazione di 01_CANONE_E_REGOLE.md sulla devozione permanente: nessuna fuga o rifiuto delle iniziate per sottrarsi al sacrificio decretato, senza cancellare emozioni, individualità o possibilità di impedimenti esterni. Non applicare la regola alle non iniziate. Verificare che gli eventuali sorteggi siano reali e pertinenti.
