@@ -693,3 +693,8 @@ CCXVII: Daenerys comunica a Qotho/Aggo visita e vecchio patto Doreah/Tyene, Qoth
 
 ## Consolidamento contratti paralleli e iniziativa di Connie — pre CCXVIII
 Manuel approva un contratto principale e fino a tre secondari contemporanei, indipendenti, registrati separatamente; Connie ha iniziativa autonoma nella crescita e nella proposta di patti, Azmerys mantiene autorità assoluta, subordinate possono proporre secondari con autorizzazione. Possibile coesistenza di più Sacerdotesse, promozioni non garantite, iniziazioni e grazie secondo condizioni esistenti. Patto Daenerys/Drogo riclassificato principale a termini invariati, 0/3 secondari attivi. Nessun nuovo evento, promozione, grazia, variazione PV/PL/SV o modifica al roster/ausiliari. Capitoli precedenti invariati, ripresa CCXVIII. Aggiornati i documenti operativi 01,02,03,05,06 e storico; nessun nuovo documento.
+
+---
+
+## Precisazione ricambio gerarchico — pre CCXVIII
+Manuel conferma pluralità di Sacerdotesse e ricambio della gerarchia, responsabilità più alte con l'ascesa e conseguenze secondo lore, incluse Offerte Riparatrici già disciplinate. Connie sostiene formazione e crescita, nuove adepte fra personaggi adulti idonei del roster, nessun posto fisso o promozione automatica; nessuna quota di morti. Aggiornati 01,03,05,06 e storico; corretta anche una frase residua in 01 incompatibile con contratti paralleli approvati. Nessun capitolo, patto, rango, PV/PL/SV o esito modificato. Ripresa CCXVIII.
