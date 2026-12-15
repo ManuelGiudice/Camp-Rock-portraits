@@ -32,3 +32,7 @@ Roslyn introdotta CXCVIII: accetta di riferire a Petyr eventuali voci pubbliche 
 
 ## Eventi CCI–CCIII
 Lady Alysanne introdotta CCI: sostiene pubblicamente la richiesta di proseguire l'inchiesta, senza adesione a fazioni o impegni economici/militari. Selene introdotta CCIII: mercante presente nel quartiere al passaggio di Connie, commenta la protesta e invita un aiutante a non intromettersi. Entrambe vive e libere. Sette civili vivi introdotti, tre non introdotti (Mei Lin, Brina, Elara), due deceduti. Nessuna prigionia civile, nessun riutilizzo dei ritratti.
+
+
+## Eventi CCIV–CCVI
+Alysanne accetta scambi commerciali ordinari riservati a pagamento con il Culto, senza alleanza o rinuncia all'inchiesta. Roslyn riceve compenso narrativo da Petyr per informazioni precedenti; nuove voci non confermate. Myrla presta assistenza medica durante il primo intervallo di recupero e riceve compenso non quantificato; resta libera, non aderisce al Culto. Nessun nuovo civile introdotto, nessun nuovo prigioniero, nessun nuovo ritratto o riuso; stati individuali invariati.
