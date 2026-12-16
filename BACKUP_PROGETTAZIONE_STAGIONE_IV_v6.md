@@ -40,3 +40,32 @@ Eliminare contatore globale 15 vittorie (storico 1/15 non più operativo). Obiet
 Stagione IV «Il Regno del Caos», Thanedd/Aretuza, villaggio costiero, santuario del Culto, foreste/rovine, accampamenti esterni. Palette smeraldo scuro #123D32, nero #161616, oro antico #B49A58, avorio #E7DFCB; gotico medievale Netflix, elementi babilonesi, nuovo altare, simboli consolidati, atmosfera cupa e magica. Riferimenti atmosferici non ufficiali.
 ### Punto di ripresa aggiornato
 Backup intermedio: tutte le decisioni sopra approvate. Prossimo passo definire statistiche, poteri ed equipaggiamento dei 20 avversari, poi archivio visivo, consolidamento finale v6 con rimozione ridondanze e regole obsolete, checkpoint iniziale IV. Non avviare narrazione prima. Conservare checkpoint finale III e documenti operativi v5.1 fino al consolidamento. Verificare dati storici mancanti (es. PL Sandor, equipaggiamento) senza inventare.
+
+## Roster avversario definitivo — 18 schede approvate
+Sostituisce il roster precedente di 20: Istredd e Cahir esclusi prima dell'inizio, senza sostituti né eventi canonici. Tutti adulti nella continuità alternativa Netflix. Statistiche originali v6. PV iniziali massimi; SV non applicabile per uomini. Magia standard: O offensiva40, D difensiva50%, G guarigione+30, C controllo narrativo. Nessun bonus non esplicitato.
+### Alleati di Geralt
+- Geralt: PV150 PL7,5 SV—. Spade acciaio/argento35, armatura30%, resistenza magica25%. Igni O, Aard C, Quen D, Axii C, Yrden C. Taciturno, sarcastico, pragmatico, indipendente; protettivo verso Ciri, legato a Yennefer e Jaskier; reagisce a minacce agli affetti.
+- Yennefer: PV100 PL7 SV7 (revisionato). O/D/G/C. Orgogliosa, ambiziosa, sarcastica, indipendente, determinata; Geralt compagno, Ciri affetto materno, Tissaia rapporto complesso. Difende libertà e affetti.
+- Ciri adulta: PV100 PL6,5 SV10 (eccezione Sangue Antico). Spada35, O/C e Sangue Antico narrativo, potenziale elevato ma controllo inferiore a maghe esperte. Coraggiosa, impulsiva, indipendente; Geralt/Yennefer figure genitoriali. Nessuna immunità narrativa.
+- Jaskier: PV100 PL1 SV—. Liuto, nessuna armatura o potere. Ironico, loquace, vanitoso, sentimentale, imprudente; amico Geralt, battibecchi Yennefer, affetto Ciri; bardo e contatti locali, coraggio per affetti.
+- Triss: PV100 PL5,5 SV5 (revisionato). O/D/G/C, specializzazione guarigione e piante senza bonus. Empatica, gentile, intelligente, prudente, coraggiosa; amica Yennefer/Geralt, protettiva Ciri, legami Confraternita.
+- Vesemir: PV120 PL7 SV—. Spade35, armatura30%, segni standard come Geralt, resistenza magica25%. Saggio, pragmatico, disciplinato, protettivo; mentore Geralt/Lambert/Eskel, affetto Ciri, prudenza ed esperienza.
+- Lambert: PV120 PL6 SV—. Spade35, armatura30%, segni standard, resistenza magica25%. Sarcastico, provocatorio, impulsivo, volgare, leale; fratellanza Geralt/Eskel, rispetto Vesemir; incline allo scontro, insofferente autorità.
+- Eskel: PV120 PL6 SV—. Spade35, armatura30%, segni standard, resistenza magica25%. Arrogante, competitivo, irriverente, sconsiderato (Netflix); fratellanza Geralt/Lambert, rispetto Vesemir. Vivo e non trasformato in questa continuità.
+### Confraternita
+- Tissaia: PV100 PL8 SV7 (revisionato). O/D/G/C. Austera, autorevole, disciplinata, orgogliosa, esigente; affetto materno Yennefer, autorità Aretuza, legame Vilgefortz; difende indipendenza magia.
+- Philippa: PV100 PL7,5 SV6 (revisionato). O/D/C, trasformazione in gufo narrativa. Ambiziosa, manipolatrice, intelligente, calcolatrice, indipendente; rapporti strategici e rivalità politiche, preferisce inganno e alleanze.
+- Sabrina: PV100 PL5,5 SV4. O/D/C. Sicura, competitiva, provocatoria, orgogliosa, pungente; rispetta Tissaia, rivalità Yennefer e altre maghe; difende prestigio.
+- Stregobor: PV100 PL6,5 SV—. O/D/C, illusioni narrative. Arrogante, conservatore, manipolatore, opportunista, diffidente verso elfi; rivalità Yennefer, conflitti Geralt, divergenze Tissaia; possibili accordi opportunistici.
+### Vilgefortz
+- Vilgefortz: PV150 PL9 SV—. Bastone35, O/D/C. Ambizioso, spietato, manipolatore, carismatico, intelligente; legame Tissaia, Lydia/Rience subordinati, interesse strategico Ciri; persegue potere, possibili tradimenti. Più potente individualmente, nessuna immunità.
+- Lydia: PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
+- Rience: PV100 PL5,5 SV—. O/D, specializzazione fuoco senza bonus. Crudele, arrogante, aggressivo, vendicativo, opportunista; subordinato Vilgefortz tramite Lydia, ostile Geralt, interesse Ciri per incarico; può ritirarsi contro superiori.
+### Elfi e Nilfgaard
+- Fringilla: PV100 PL6,5 SV6. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche. Riferimenti a Cahir non operativi.
+- Francesca: PV100 PL7,5 SV7. O/D/G/C. Regale, orgogliosa, determinata, carismatica, legata al popolo elfico; compagna Filavandrel, alleata Fringilla, diffidente umani/Confraternita; priorità sopravvivenza elfi, reagisce ai tradimenti.
+- Filavandrel: PV100 PL5 SV—. Spada35, arco25, armatura30%, nessun potere o bonus razziale. Dignitoso, orgoglioso, riflessivo, diffidente umani, leale agli elfi; compagno Francesca, alleato Fringilla per necessità; prudente e protettivo.
+### SV e consistenza
+Scala indicativa: civile1, secondario2–3, importante4–5, grande rilevanza6–7, eccezionale8; Ciri10 eccezione. Elara5, Vereena8 invariati. PL indipendente da SV. Totale 18 avversari (8+4+3+3), 17 fedeli, 3 mostri, Azmerys: 39 esclusi civili. Elara/Strige e Vereena nelle due forme contano ciascuna una volta.
+### Ripresa
+Schede avversari completate e approvate. Prossimo passo archivio visivo ufficiale, poi consolidamento operativo v6 e checkpoint iniziale. Nessuna narrazione avviata. Rimuovere riferimenti operativi a Istredd/Cahir e proposte superate nel consolidamento finale, preservando storico.
