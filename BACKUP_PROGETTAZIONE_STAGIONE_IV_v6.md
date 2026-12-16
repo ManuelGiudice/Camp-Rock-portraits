@@ -138,3 +138,7 @@ Revisione delle facoltà liturgiche: preghiera collettiva da II; iniziazioni e c
 - Continuità delle celebrazioni: quando un'iniziazione o un'investitura approvata richiede presupposti narrativi specifici, anticiparne la preparazione in parallelo alle altre trame, anche fuori scena, senza dettagli operativi lesivi. Registrare nel checkpoint soltanto gli stati effettivamente raggiunti e verificare le condizioni prima della celebrazione. Non annunciare continuamente eventi poi rinviati. Eventuali imprevisti devono avere conseguenze reali nella storia.
 - Interazioni gerarchiche: rispetto formale in pubblico, informalità in privato secondo confidenza e carattere. Registri distinti, anche volgari e pungenti quando coerenti con la scena; evitare dialoghi edulcorati, ripetitivi o metanarrativi.
 Nessun evento canonico o modifica del checkpoint. Integrare queste direttive nella futura ottimizzazione dei documenti operativi v6.
+
+
+## Consolidamento operativo v6
+Creati i sette documenti 00–06 aggiornati; versioni v5.1 identiche archiviate in `archivio/v5_1_finale_III/`. Fonte di approvazioni storiche: questo backup, non lettura obbligatoria ad ogni ripresa. Caratterizzazioni e indice visivo rimangono allegati operativi unici. PL Sandor5,5 recuperato da STAGIONE_II_REVISIONE_ROSTER.md. Restano da verificare quando pertinenti dati individuali storici non certificati e compatibilità di Rito della Carne/Consacrazione non ridefiniti; nessun valore nuovo inventato. Nessun capitolo avviato.
