@@ -105,3 +105,7 @@ Ritratto a figura intera scelto dall'utente: `s4_azmerys_standard.png`. Archivio
 
 ## Sala dell'altare — immagine S4 approvata
 Percorso ufficiale: `s4_altare.png`. Statua dorata di Azmerys, lungo tappeto bordeaux e oro, marmo nero, bracieri, fiori laterali d'ispirazione babilonese e piano centrale dell'altare libero. Sostituisce le precedenti proposte visive per la S4, senza alterare gli archivi storici. Inventario: 91 ritratti e 1 ambientazione (92 immagini). Restano il consolidamento dei riferimenti storici riutilizzabili e dei documenti operativi v6. Nessun capitolo iniziato.
+
+
+## Archivio visivo S4 consolidato
+92 nuovi asset e 31 riferimenti storici riutilizzabili (8 guerrieri/combattimento, 11 cerimoniali del Culto, 12 civili) verificati per presenza e indicizzati in `INDICE_RITRATTI_STAGIONE_IV.md`. Totale 123 percorsi distinti. Non risultano certificate coppie standard/cerimoniale per tutte le civili: non inventare percorsi. Conservare tutti gli originali storici. Restano consolidamento v6 e checkpoint iniziale; nessun capitolo iniziato.

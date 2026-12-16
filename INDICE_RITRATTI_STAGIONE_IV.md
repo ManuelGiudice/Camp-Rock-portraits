@@ -1,6 +1,6 @@
 # Indice ritratti — Stagione IV: Il Regno del Caos
 
-Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, branch main. Indice dei 92 asset con prefisso s4_ verificati nel commit ed588d1712d38541ffd3a0daac5adccd87127787. Le identità seguono la rinomina approvata; controllo effettuato sui percorsi e sulla presenza dei file, non nuova ispezione visiva di ciascuna immagine. Non modifica il canone, le statistiche o il checkpoint narrativo.
+Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, branch main. Indice dei 92 asset con prefisso s4_ verificati nel commit 7b2d7858603e6a35bd5843803117932de880263f. Le identità seguono la rinomina approvata; controllo effettuato sui percorsi e sulla presenza dei file, non nuova ispezione visiva di ciascuna immagine. Non modifica il canone, le statistiche o il checkpoint narrativo.
 
 ## Regole di utilizzo
 
@@ -89,7 +89,62 @@ Sala dell'altare ufficiale: `s4_altare.png`. Versione approvata dall'utente: sta
 
 ## Controllo di completezza e continuità
 
-54 ritratti degli avversari (18 personaggi, 45 ritratti femminili e 9 maschili), 29 varianti del Culto, 7 immagini mostri, 1 Azmerys: 91 ritratti (61 PNG, 30 WebP), più 1 ambientazione PNG: 92 file complessivi. Il totale conta le immagini, non i personaggi. I ritratti militari, cerimoniali storici e civili riutilizzabili non sono inclusi nel totale; consultarli tramite INDICE_RITRATTI_STAGIONE_III.md e gli archivi esistenti. Il nuovo altare S4 è identificato e approvato: s4_altare.png. Non dedurre che tutti i materiali della stagione siano completi dal solo totale dei 92 file.
+54 ritratti degli avversari (18 personaggi, 45 ritratti femminili e 9 maschili), 29 varianti del Culto, 7 immagini mostri, 1 Azmerys: 91 ritratti (61 PNG, 30 WebP), più 1 ambientazione PNG: 92 file complessivi. Il totale conta le immagini, non i personaggi. I 31 riferimenti storici riutilizzabili sono elencati nella sezione seguente e non sono inclusi nei 92 nuovi file. Il nuovo altare S4 è identificato e approvato: s4_altare.png. Non dedurre che tutti i materiali della stagione siano completi dal solo totale dei 92 file.
+
+
+## Riferimenti storici riutilizzabili — 31 file verificati
+
+Usare i percorsi originali, senza copiarli o rinominarli; le nuove varianti S4 hanno precedenza per i ranghi religiosi. Questi 31 file non fanno parte dei 92 nuovi asset. Nessuna resurrezione o variazione di rango implicita.
+
+### Guerrieri e combattimento (8)
+
+| Personaggio | Percorso |
+|---|---|
+| Brown | `portraits/stagione-iii/combattimento/brown.png` |
+| Nate | `portraits/stagione-iii/combattimento/nate.png` |
+| Sandor | `portraits/stagione-iii/combattimento/sandor.png` |
+| Drogo | `portraits/stagione-iii/standard/drogo.png` |
+| Oberyn | `portraits/stagione-iii/standard/oberyn.png` |
+| Jaime | `file_0000000080bc82109cb1a95402088817.png` |
+| Brienne | `portraits/stagione-iii/combattimento/brienne.png` |
+| Arya | `portraits/stagione-iii/combattimento/arya.png` |
+
+### Varianti cerimoniali dei membri del Culto (11)
+
+| Personaggio | Percorso |
+|---|---|
+| Connie | `portraits/stagione-iii/cerimoniali/connie.png` |
+| Mitchie | `portraits/stagione-iii/cerimoniali/mitchie.png` |
+| Morticia | `portraits/stagione-iii/cerimoniali/morticia.png` |
+| Lola | `portraits/stagione-iii/cerimoniali/lola.png` |
+| Dana | `portraits/stagione-iii/cerimoniali/dana.png` |
+| Arya | `portraits/stagione-iii/cerimoniali/arya.png` |
+| Brienne | `portraits/stagione-iii/cerimoniali/brienne.png` |
+| Obara | `portraits/stagione-iii/cerimoniali/obara.png` |
+| Nymeria | `portraits/stagione-iii/cerimoniali/nymeria.png` |
+| Irri | `portraits/stagione-iii/cerimoniali/irri.png` |
+| Tyene | `portraits/stagione-iii/cerimoniali/tyene.png` |
+
+### Pool civile storico (12)
+
+Ritratti già catalogati in ARCHIVIO_CIVILI_STAGIONE_III.md, riutilizzabili per nuove identità adulte con professione coerente. Non riprendere le identità storiche né sovrascrivere i file. Il catalogo non certifica una coppia standard/cerimoniale distinta per ciascuna civile; il vecchio protocollo identifica almeno le prime due immagini come cerimoniali. Usare ciascun asset soltanto nel contesto visivo appropriato, senza dedurre varianti mancanti. I civili possono comparire senza ritratto; eventuali nuove immagini saranno aggiunte con approvazione dell'utente.
+
+| ID storico | Professione di riferimento | Percorso |
+|---|---|---|
+| 01 | Locandiera | `file_00000000a460821094006f7fe239abec.png` |
+| 02 | Mercante di fiori | `file_00000000a08481f4990569c097799adc.png` |
+| 03 | Cortigiana | `file_00000000f5908243ae07273c717a1ca1.png` |
+| 04 | Mercante di stoffe | `file_00000000f5c481f4ac80dc7bf064e2db.png` |
+| 05 | Cortigiana del bordello di Ditocorto | `file_00000000d5a881f4bbec5e287cb9b8e3.png` |
+| 06 | Erborista | `file_0000000080d8821094207511387fc55a.png` |
+| 07 | Cameriera della locanda | `file_000000001a74821083cc54c9615b1d36.png` |
+| 08 | Nobildonna | `file_00000000f9a881f498a2eb4b4abd2323.png` |
+| 09 | Contadina | `file_0000000032ec8210983774ff1779068d.png` |
+| 10 | Accompagnatrice di carovana orientale | `file_000000001f5481f4869835d67c2b12dc.png` |
+| 11 | Panettiera | `file_0000000058b081f4b8c2200c23efce5d.png` |
+| 12 | Pastora | `file_0000000000e081f4aa8bc1b943aab934.png` |
+
+Totale inventario: 92 nuovi asset + 31 storici riutilizzabili = 123 file distinti. Presenza dei file verificata nel tree 7b2d7858603e6a35bd5843803117932de880263f. Identità e varianti derivano dagli indici approvati, non da una nuova ispezione pixel per pixel.
 
 ## Ripresa della progettazione
 
