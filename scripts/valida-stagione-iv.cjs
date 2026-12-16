@@ -10,6 +10,8 @@ function validate(html,checkpoint,index,files,manifest){
  if(!match||+match[1]!==last||+match[2]!==last+1)fail("Checkpoint non allineato alla numerazione");
  const assets=new Set(files), authorized=new Set([...index.matchAll(/`([^`]+)`/g)].map(m=>m[1]));
  for(const [chapter,s] of by){if(chapter<manifest.startChapter)continue;for(const m of s.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)){if(!assets.has(m[1]))fail("Cap. "+chapter+": asset inesistente "+m[1]);if(!authorized.has(m[1]))fail("Cap. "+chapter+": asset non indicizzato "+m[1]);}}
+ const ceremonial=new Set([...index.split("\n").filter(l=>/cerimoniale|cerimoniali/i.test(l)).flatMap(l=>[...l.matchAll(/`([^`]+\.(?:png|webp|jpg))`/gi)].map(m=>m[1]).filter(p=>/cerimoniale|cerimoniali/i.test(p)||/\|\s*Cerimoniale\s*\|/i.test(l)))]);
+ for(const [chapter,s] of by){if(chapter<38)continue;for(const m of s.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)){if(!ceremonial.has(m[1]))continue;const allowed=manifest.events.filter(e=>e.chapter===chapter&&e.portrait===m[1]&&s.indexOf("accetta in tuo nome il sacrificio di "+e.person)>=0&&m.index>s.indexOf("accetta in tuo nome il sacrificio di "+e.person)&&m.index<s.indexOf(e.outcome));if(allowed.length!==1)fail("Ritratto cerimoniale fuori contesto: "+chapter+" "+m[1]);}}
  const keys=new Set();
  for(const event of manifest.events){
  const {chapter,person,officiant,portrait,sv,outcome,rankPortrait}=event;
@@ -21,7 +23,7 @@ function validate(html,checkpoint,index,files,manifest){
  if(at<0)fail("Invocazione nominativa mancante "+key);
  if(!outcome||!outcome.includes(officiant)||!outcome.includes(person)||!outcome.includes("Azmerys")||end<0||end<=at)fail("Esito dichiarato mancante o fuori ordine "+key);
  const img=s.indexOf('src="'+portrait+'"');
- if(!portrait||img<0||img>=end||!authorized.has(portrait)||!assets.has(portrait))fail("Ritratto cerimoniale assente, non autorizzato o fuori ordine "+key);
+ if(!portrait||img<0||img>=end||(chapter>=38&&img<=at)||!authorized.has(portrait)||!assets.has(portrait))fail("Ritratto cerimoniale assente, non autorizzato o fuori ordine "+key);
  if(rankPortrait&&s.indexOf('src="'+rankPortrait+'"',Math.max(0,end))<0)fail("Variante del nuovo rango assente dopo esito "+key);
  if(!/processione/i.test(s)||!/fior[ei]/i.test(s)||!/flaut/i.test(s)||!/tambur/i.test(s)||!/cant|coro/i.test(s)||!/avorio/i.test(s))fail("Elementi liturgici da verificare "+key);
  }
