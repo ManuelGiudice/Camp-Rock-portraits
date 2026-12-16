@@ -1,9 +1,30 @@
-# Caratterizzazioni del Culto — Stagione IV, v6
-16 dicembre 2026. Revisione individuale approvata nella progettazione: Azmerys e 17 fedeli. Le presenti direttive aggiornano le caratterizzazioni precedenti, non le statistiche, i poteri, le conoscenze individuali, i ranghi o gli eventi canonici. Restano valide continuità, relazioni, lutti e vincoli del backup v6. Nessun capitolo iniziato.
-
-## Regola trasversale — narrazione e meccaniche separate
-Nessun personaggio pronuncia o conosce PV, PL, SV, percentuali, probabilità, danni numerici o altre astrazioni del regolamento. Azmerys concede grazie descrivendone la natura soprannaturale con linguaggio immersivo; le proprietà possono essere scoperte con l'esperienza. Le condizioni dei patti sono formulate narrativamente. Valori e aggiornamenti esclusivamente nei registri tecnici e nel checkpoint. Nessuna spiegazione metanarrativa nei dialoghi. Registri distinti, iniziativa personale, vita quotidiana e umorismo senza ripetizioni. Conflitti e abusi di autorità sono elementi della caratterizzazione antagonistica, non spettacolarizzati; rapporti intimi tra adulti liberamente consenzienti, non espliciti. Le relazioni possibili non sono eventi già accaduti.
-
+# Personaggi, poteri, fazioni e mondo — v6
+## Roster Culto iniziale
+| Personaggio | Rango/incarico | PV max | PL | SV individuale |
+|---|---|---:|---:|---:|
+| Connie | VII |120|1,5|9|
+| Mitchie | VI |120|6|10|
+| Morticia | IV |120|4,5|9|
+| Lola | IV |120|1|3|
+| Dana | III |120|1|3|
+| Arya | II |120|4|3|
+| Brienne | II/vice |120|5,5|3|
+| Obara | I |120|4,5|3|
+| Nymeria | I |120|4|3|
+| Tyene | I |100|3,5|3|
+| Irri | I |100|1|3|
+| Brown | comandante |150|6|—|
+| Nate | guerriero |100|5,5|—|
+| Sandor | guerriero |100|5,5|—|
+| Drogo | guerriero |100|6|—|
+| Oberyn | guerriero |100|5,5|—|
+| Jaime | guerriero |100|5,5|—|
+Valori iniziali approvati; 17 fedeli, 11 donne e 6 uomini, Brienne contata una volta. Rango V vacante. Aumenti PL sono rivalutazioni delle capacità esistenti, non nuove grazie.
+## Grazie e poteri
+Grazia Corte: Connie, Mitchie, Morticia, Lola, Dana, Arya, Brienne, Obara, Nymeria max120 e resistenza magica25%, non cumulabile con protezioni superiori; Irri/Tyene escluse. Connie nessun potere personale nuovo. Mitchie Ira60 magico costo5 PV, Velo passivo50% fisico/magico non cumulabile, Sigillo immunità manipolazione mentale avversaria, Custodia Corona eliminata. Morticia percezione incantesimi vicini e premonizioni fallibili; Maledizione Tenebre35 magico costo5 e indebolimento narrativo NON acquisita. Lola Tocco Azmerys +40 a un altro fedele costo5, niente autocura, NON acquisito. Dana nessun nuovo potere. Brown resistenza magica50% generale e armatura fisica30%, sostituisce vecchie resistenze; Nate resistenza magica25% e Marchio Folgore +15 danni magici per colpo riuscito senza costo; Brienne resistenza magica40% generale, armatura30%, Giuramento Guardiana intercetta narrativamente se possibile, nessun costo o garanzia. Sandor paura fuoco, nessun nuovo potere. Revisioni disponibili da inizio IV; poteri futuri da meritare.
+## Comando e specializzazioni
+Connie strategia generale, Morticia conoscenze arcane, Brown comando e guardia Morticia, Brienne vice e protezione degli alleati, Arya esplorazione e missioni speciali (prevalentemente religiosa), Mitchie supporto magico, Lola formazione e futuro potere curativo non acquisito, Dana coordinamento religioso, Oberyn esperienza militare e intuito politico. Drogo guardia Lola, Nate protezione informale Dana. Connie e Mitchie autorità diretta sull'esercito, senza scorte esclusive; Mitchie subordinata a Connie. Nessun grado extra. Equipaggiamento ordinario appropriato: Brown, Nate, Sandor, Brienne, Jaime spade/armature; Drogo arakh e spada Gómez; Oberyn lancia/armatura; Arya Ago/pugnale, Obara lancia, Nymeria frusta/pugnale, Tyene pugnali; mansioni e rango effettivo determinano l'uso narrativo. Nessuna contabilità delle dotazioni ordinarie.
+## Caratterizzazioni individuali (18)
 ## 1. Azmerys — Imperatrice del Peccato
 Superba, crudele, capricciosa, autoritaria, edonista. Ambizione: potere, prestigio, dominio. Vanitosa, possessiva, suscettibile, impaziente. Favoritismi, rivalità, ricompense e punizioni; linguaggio imperioso, provocatorio, talvolta sarcastico. Iniziativa molto elevata, indipendente da Connie. Può cambiare desideri, preferenze e condizioni proposte dei patti nel rispetto delle regole vigenti. Pretende risultati concreti, riconosce iniziative meritevoli, alimenta rivalità, mette alla prova ambizioni e orgoglio, non è necessariamente imparziale. Alterna compiacimento, divertimento, furia, disprezzo e noia. Manifestazioni significative, non semplici assegnazioni di missioni. Non enuncia meccaniche.
 Registro: «Connie, comincio a trovare le tue giustificazioni terribilmente noiose.» «Non ti ho chiesto un'opinione, mia cara.»
@@ -75,17 +96,46 @@ Registro: «Obara, la rabbia è utile. Ma soltanto quando sai dove indirizzarla.
 Carismatico, sarcastico, orgoglioso, coraggioso, affascinante. Vuole riconquistare prestigio e nuova vita; presunzione, impulsività, gelosia, difficoltà sentimentali. Linguaggio elegante, pungente, provocatorio, occasionalmente volgare. Devozione sincera senza particolare interesse per formalità. Iniziativa elevata militare e personale. Innamorato di Brienne, corteggiamento, battute e complimenti, sviluppo progressivo verso intimità consensuale come sopra. Conserva ricordi Lannister e passato. Rispetta Brown, riconosce Oberyn e Drogo, provocazioni reciproche con Sandor. Principale interesse sentimentale Brienne. Arroganza apparente e sincerità sentimentale, ironia e cavalleria.
 Registro: «Non ti sto prendendo in giro, Brienne. Almeno non stavolta.»
 
-## Applicazione
-Caratterizzazioni da integrare nel futuro documento operativo 02 e regola immersiva nel 03; non duplicarle in tutti i file. Consultare il backup v6 e il checkpoint per relazioni, segreti, equipaggiamento e progressione. Gli sviluppi desiderati Brienne–Jaime e Drogo–Irri/Lola sono direttive di sviluppo narrativo, non eventi iniziali; conservare autonomia e consenso. Gli altri sviluppi sentimentali eventuali restano aperti. Nessun avanzamento narrativo, cambio di rango o modifica del checkpoint.
-
 ## Integrazione approvata — rapporti sentimentali e confidenze
 - Obara, Nymeria e Tyene competono per le attenzioni di Jaime: Obara sfacciata e diretta, Nymeria elegante e astuta, Tyene scherzosa e maliziosa. Jaime può divertirsi per i corteggiamenti ma è interessato sentimentalmente soltanto a Brienne. Brienne può provare gelosia e cercare di nasconderla. Le sorelle possono punzecchiarsi senza perdere il loro legame.
 - Arya adulta è segretamente innamorata di Nate. Nasconde i sentimenti dietro sarcasmo e irriverenza; possibile gelosia di Dana e Mitchie. Nate non manifesta interesse romantico per Arya, ma non l'ha esplicitamente respinta né si presume che conosca i suoi sentimenti. Nessuna reciprocità automatica.
 - Arya e Sandor condividono il dolore di un amore non ricambiato: Sandor ama Morticia, innamorata di Brown; Arya ama Nate senza essere ricambiata. Sandor può accorgersi del segreto e diventare il suo unico confidente se Arya sceglie di parlargliene. Il loro legame quasi familiare si rafforza mediante confidenze, sarcasmo, battibecchi, consolazione e momenti di tenerezza. Nessuna confidenza già avvenuta al checkpoint iniziale. Conservare segreti e conoscenze individuali.
-- Queste direttive prevalgono su formulazioni incompatibili precedenti; nessuna modifica a ranghi, poteri o statistiche.
 
 ## Integrazione approvata — vita sentimentale di Connie
 Connie adulta predilige frequentazioni non esclusive, spesso con compagni diversi da una sera all'altra. È orgogliosa del proprio fascino e prestigio. Brown ricambia l'attrazione, con possibile conflitto sentimentale con Morticia; Drogo ricambia, alimentando la possibile gelosia di Lola; Oberyn ricambia volentieri. Jaime rifiuta le avances perché innamorato esclusivamente di Brienne; Nate rifiuta le avances di Connie e conserva le dinamiche con Dana, Mitchie e Arya; Connie non trova Sandor fisicamente attraente, pur apprezzandone il valore militare e il sarcasmo. Frequentazioni quindi circoscritte a Brown, Drogo e Oberyn. Intimità soltanto liberamente reciproca, con possibilità effettiva di rifiutare senza conseguenze gerarchiche; nessuna descrizione esplicita. Nessuna rotazione obbligatoria, calendario o rapporto già avvenuto; rispettare relazioni e segreti canonici. Questa precisazione sostituisce le precedenti possibilità incompatibili.
 
 ## Integrazione approvata — pettegolezzi delle Serve
 Durante le mansioni negli alloggi e nei corridoi, le Serve possono notare le visite notturne dei guerrieri agli appartamenti di Connie e udire rumori indistinti. Le osservazioni alimentano conversazioni private, critiche e umorismo: Obara schietta e volgare, Nymeria ironica, Tyene maliziosa, Irri discreta e sensibile alle notizie su Drogo. Le voci possono raggiungere Morticia e Lola e incidere sui rapporti sentimentali. Distinguere osservazioni, supposizioni e fatti; nessuna conoscenza automatica dei segreti, nessuna scena intima esplicita. I pettegolezzi riguardano anche altri aspetti della vita del santuario, senza ripetizioni obbligatorie. Nessun evento già avvenuto.
+## Geografia e fazioni
+Thanedd/Aretuza e città portuale di Gors Velen in Temeria, adattamento alternativo Netflix. Santuario dell'Imperatrice isolato nell'entroterra: sala cerimoniale, appartamenti reali e alloggi per rango, caserme, armeria, biblioteca, cucine, giardini, sala consiglio. Culto inizialmente sconosciuto. 
+Alleati di Geralt: dimora fortificata nelle campagne come rifugio temporaneo; proteggono Ciri, Witcher professionisti indipendenti, Yennefer/Triss mantengono rapporti con Aretuza. Confraternita: Aretuza sull'isola di Thanedd, collegata a Gors Velen, apprendiste, personale, guardie; Tissaia autorità accademica, rivalità interne. Vilgefortz, Lydia e Rience: tenuta appartata con biblioteca/laboratori; pubblicamente legami Confraternita/Tissaia, obiettivi segreti indipendenti, interesse per Ciri. Elfi e Nilfgaard: accampamento forestale con famiglie, combattenti e sostenitori; Francesca/Filavandrel tutelano popolo elfico, Fringilla vuole potere e autonomia; alleanza non indissolubile. Gors Velen: porto, mercati, botteghe, locande, templi, abitazioni, guarnigione. Popolazione autonoma, voci, mestieri, interessi e reazioni. Kikimora nelle paludi, Strige nelle rovine di fortezza, Vereena in dimora abbandonata. Nessuna base inviolabile. Relazioni iniziali: Geralt–Confraternita collaborazione parziale; Yennefer–Tissaia affetto/rispetto; Vilgefortz–Confraternita collaborazione apparente; elfi–Confraternita diffidenza; Fringilla–Francesca alleate. Tutti inizialmente ignari del Culto.
+Witcher stigmatizzati come mutanti, diffidenza, insulti, contratti, compensi e contese per pagamento; alcuni abitanti grati. Geralt distaccato e sarcastico, Lambert provocatorio, Vesemir saggio, Eskel arrogante. Incarichi indipendenti contro creature minori (nekker, drowner, ghoul, leshen, wyvern, spettri), senza schede permanenti, ritratti obbligatori o nuovi contatori, denaro narrativo. Tre mostri principali distinti, nessun rimpiazzo. Ausiliari e guardie coerenti con il mondo, senza tetto numerico fisso né rinforzi infiniti, niente schede individuali; perdite significative producono conseguenze. Fazioni autonome anche quando il Culto non agisce.
+## Roster avversario definitivo — 18 schede approvate
+Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Netflix. Statistiche originali v6. PV iniziali massimi; SV non applicabile per uomini. Magia standard: O offensiva40, D difensiva50%, G guarigione+30, C controllo narrativo. Nessun bonus non esplicitato.
+### Alleati di Geralt
+- Geralt: PV150 PL7,5 SV—. Spade acciaio/argento35, armatura30%, resistenza magica25%. Igni O, Aard C, Quen D, Axii C, Yrden C. Taciturno, sarcastico, pragmatico, indipendente; protettivo verso Ciri, legato a Yennefer e Jaskier; reagisce a minacce agli affetti.
+- Yennefer: PV100 PL7 SV7. O/D/G/C. Orgogliosa, ambiziosa, sarcastica, indipendente, determinata; Geralt compagno, Ciri affetto materno, Tissaia rapporto complesso. Difende libertà e affetti.
+- Ciri adulta: PV100 PL6,5 SV10 (eccezione Sangue Antico). Spada35, O/C e Sangue Antico narrativo, potenziale elevato ma controllo inferiore a maghe esperte. Coraggiosa, impulsiva, indipendente; Geralt/Yennefer figure genitoriali. Nessuna immunità narrativa.
+- Jaskier: PV100 PL1 SV—. Liuto, nessuna armatura o potere. Ironico, loquace, vanitoso, sentimentale, imprudente; amico Geralt, battibecchi Yennefer, affetto Ciri; bardo e contatti locali, coraggio per affetti.
+- Triss: PV100 PL5,5 SV5. O/D/G/C, specializzazione guarigione e piante senza bonus. Empatica, gentile, intelligente, prudente, coraggiosa; amica Yennefer/Geralt, protettiva Ciri, legami Confraternita.
+- Vesemir: PV120 PL7 SV—. Spade35, armatura30%, segni standard come Geralt, resistenza magica25%. Saggio, pragmatico, disciplinato, protettivo; mentore Geralt/Lambert/Eskel, affetto Ciri, prudenza ed esperienza.
+- Lambert: PV120 PL6 SV—. Spade35, armatura30%, segni standard, resistenza magica25%. Sarcastico, provocatorio, impulsivo, volgare, leale; fratellanza Geralt/Eskel, rispetto Vesemir; incline allo scontro, insofferente autorità.
+- Eskel: PV120 PL6 SV—. Spade35, armatura30%, segni standard, resistenza magica25%. Arrogante, competitivo, irriverente, sconsiderato (Netflix); fratellanza Geralt/Lambert, rispetto Vesemir. Vivo e non trasformato in questa continuità.
+### Confraternita
+- Tissaia: PV100 PL8 SV7. O/D/G/C. Austera, autorevole, disciplinata, orgogliosa, esigente; affetto materno Yennefer, autorità Aretuza, legame Vilgefortz; difende indipendenza magia.
+- Philippa: PV100 PL7,5 SV6. O/D/C, trasformazione in gufo narrativa. Ambiziosa, manipolatrice, intelligente, calcolatrice, indipendente; rapporti strategici e rivalità politiche, preferisce inganno e alleanze.
+- Sabrina: PV100 PL5,5 SV4. O/D/C. Sicura, competitiva, provocatoria, orgogliosa, pungente; rispetta Tissaia, rivalità Yennefer e altre maghe; difende prestigio.
+- Stregobor: PV100 PL6,5 SV—. O/D/C, illusioni narrative. Arrogante, conservatore, manipolatore, opportunista, diffidente verso elfi; rivalità Yennefer, conflitti Geralt, divergenze Tissaia; possibili accordi opportunistici.
+### Vilgefortz
+- Vilgefortz: PV150 PL9 SV—. Bastone35, O/D/C. Ambizioso, spietato, manipolatore, carismatico, intelligente; legame Tissaia, Lydia/Rience subordinati, interesse strategico Ciri; persegue potere, possibili tradimenti. Più potente individualmente, nessuna immunità.
+- Lydia: PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
+- Rience: PV100 PL5,5 SV—. O/D, specializzazione fuoco senza bonus. Crudele, arrogante, aggressivo, vendicativo, opportunista; subordinato Vilgefortz tramite Lydia, ostile Geralt, interesse Ciri per incarico; può ritirarsi contro superiori.
+### Elfi e Nilfgaard
+- Fringilla: PV100 PL6,5 SV6. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
+- Francesca: PV100 PL7,5 SV7. O/D/G/C. Regale, orgogliosa, determinata, carismatica, legata al popolo elfico; compagna Filavandrel, alleata Fringilla, diffidente umani/Confraternita; priorità sopravvivenza elfi, reagisce ai tradimenti.
+- Filavandrel: PV100 PL5 SV—. Spada35, arco25, armatura30%, nessun potere o bonus razziale. Dignitoso, orgoglioso, riflessivo, diffidente umani, leale agli elfi; compagno Francesca, alleato Fringilla per necessità; prudente e protettivo.
+### SV e consistenza
+Scala indicativa: civile1, secondario2–3, importante4–5, grande rilevanza6–7, eccezionale8; Ciri10 eccezione. Elara5, Vereena8 invariati. PL indipendente da SV. Totale 18 avversari (8+4+3+3), 17 fedeli, 3 mostri, Azmerys: 39 esclusi civili. Elara/Strige e Vereena nelle due forme contano ciascuna una volta.
+## Civili e mostri
+Civili adulti originali PL1, PV100, SV1, niente poteri ordinari, nomi, professioni, personalità e relazioni. Nessun numero fisso; registrare solo coinvolti. Pool immagini secondo INDICE_RITRATTI.md, nuove identità senza resurrezioni.
+Kikimora PV150 PL5 SV non applicabile, forza/resistenza; Strige PV150 PL6, Elara umana liberata PV100 PL1 SV5, agilità/forza; Vereena Bruxa PV150 PL7 SV8 in entrambe le forme, velocità/trasformazione/urlo, aspetto umano non elimina poteri. Elara adulta 24 anni, figlia di mercante costiero, erbe medicinali, maledetta per rivalità familiare, vive in rovine e creduta morta; ricordi recuperabili dopo liberazione. Un esemplare ciascuno, niente rimpiazzi/rigenerazione/resurrezione; nessun esito obbligatorio. Forme contano come medesima persona.

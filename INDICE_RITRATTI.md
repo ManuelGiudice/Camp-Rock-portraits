@@ -1,6 +1,6 @@
 # Indice ritratti — Stagione IV: Il Regno del Caos
 
-Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, branch main. Indice dei 92 asset con prefisso s4_ verificati nel commit 7b2d7858603e6a35bd5843803117932de880263f. Le identità seguono la rinomina approvata; controllo effettuato sui percorsi e sulla presenza dei file, non nuova ispezione visiva di ciascuna immagine. Non modifica il canone, le statistiche o il checkpoint narrativo.
+Indice operativo unico della IV. 92 nuovi asset + 31 riutilizzabili; percorsi relativi alla radice.
 
 ## Regole di utilizzo
 
@@ -8,7 +8,7 @@ Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, br
 - Standard: personaggio esterno al Culto; serva: rango I; media: Adepta II o Prediletta III; alta: Sacerdotessa IV o Gran Sacerdotessa V. Eccezioni esplicite per Connie, Mitchie e Morticia.
 - Selezionare il ritratto in base allo stato e al rango effettivo nel checkpoint, non alla sola disponibilità di una variante. La presenza di una variante non implica una promozione o una conversione avvenuta.
 - Cerimoniale: soltanto la variante ufficiale prevista nel protocollo visivo e narrativo, in contesto non grafico. Non usare il cerimoniale come ritratto ordinario, né come rappresentazione di un atto violento.
-- Non rigenerare immagini approvate o utilizzare nomi generici quando esiste il percorso ufficiale. Non sostituire né cancellare le immagini delle stagioni precedenti. Per immagini non indicizzate qui, consultare gli indici storici e verificare il percorso prima dell'uso.
+- Non rigenerare immagini approvate o utilizzare nomi generici quando esiste il percorso ufficiale. Non sostituire né cancellare le immagini delle stagioni precedenti. Per immagini non indicizzate, non inventare un percorso; usare il testo o chiedere una nuova variante.
 - Yennefer media: usare esclusivamente s4_yennefer_media.png (nuova variante); Triss media: usare esclusivamente s4_triss_media.png (seconda variante approvata).
 
 ## Avversarie — 45 immagini
@@ -41,7 +41,7 @@ Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, br
 
 ## Culto — 29 immagini nuove
 
-| Personaggio | Rango al termine della S3 | Variante speciale |
+| Personaggio | Rango iniziale IV | Variante speciale |
 |---|---|---|
 | Connie | VII Regina | `s4_connie_culto.webp` |
 | Mitchie | VI Principessa | `s4_mitchie_culto.webp` |
@@ -59,7 +59,7 @@ Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, br
 
 ### Eccezione Morticia
 
-Rango IV al termine della S3. I ranghi II–IV condividono un solo ritratto; il rango V ha una variante distinta.
+Rango IV iniziale. I ranghi II–IV condividono un solo ritratto; il rango V ha una variante distinta.
 
 | Ranghi | Percorso |
 |---|---|
@@ -127,7 +127,7 @@ Usare i percorsi originali, senza copiarli o rinominarli; le nuove varianti S4 h
 
 ### Pool civile storico (12)
 
-Ritratti già catalogati in ARCHIVIO_CIVILI_STAGIONE_III.md, riutilizzabili per nuove identità adulte con professione coerente. Non riprendere le identità storiche né sovrascrivere i file. Il catalogo non certifica una coppia standard/cerimoniale distinta per ciascuna civile; il vecchio protocollo identifica almeno le prime due immagini come cerimoniali. Usare ciascun asset soltanto nel contesto visivo appropriato, senza dedurre varianti mancanti. I civili possono comparire senza ritratto; eventuali nuove immagini saranno aggiunte con approvazione dell'utente.
+Ritratti riutilizzabili per nuove identità adulte con professione coerente. Non riprendere le identità storiche né sovrascrivere i file. Il catalogo non certifica una coppia standard/cerimoniale distinta per ciascuna civile; le prime due immagini sono identificate come cerimoniali. Usare ciascun asset soltanto nel contesto visivo appropriato, senza dedurre varianti mancanti. I civili possono comparire senza ritratto; eventuali nuove immagini saranno aggiunte con approvazione dell'utente.
 
 | ID storico | Professione di riferimento | Percorso |
 |---|---|---|
@@ -146,6 +146,3 @@ Ritratti già catalogati in ARCHIVIO_CIVILI_STAGIONE_III.md, riutilizzabili per 
 
 Totale inventario: 92 nuovi asset + 31 storici riutilizzabili = 123 file distinti. Presenza dei file verificata nel tree 7b2d7858603e6a35bd5843803117932de880263f. Identità e varianti derivano dagli indici approvati, non da una nuova ispezione pixel per pixel.
 
-## Ripresa della progettazione
-
-Leggere questo indice insieme a BACKUP_PROGETTAZIONE_STAGIONE_IV_v6.md. Integrare il riferimento nei documenti operativi v6 al consolidamento, senza alterare il checkpoint finale III né iniziare i capitoli prima dell'approvazione.
