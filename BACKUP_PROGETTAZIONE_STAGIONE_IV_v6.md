@@ -122,3 +122,6 @@ Frequentazioni non esclusive e frequenti, secondo la direttiva in `CARATTERIZZAZ
 
 ## Connie — precisazione definitiva approvata
 Frequentazioni non esclusive con Brown, Drogo e Oberyn; Jaime e Nate rifiutano le avances, Sandor non suscita attrazione in Connie. Consultare la scheda aggiornata; nessuna modifica al checkpoint.
+
+## Vita quotidiana — pettegolezzi approvati
+Integrare le osservazioni e conversazioni private delle Serve sulle frequentazioni della Regina e sulle altre vicende del santuario, secondo `CARATTERIZZAZIONI_CULTO_STAGIONE_IV_v6.md`. Nessuna modifica al checkpoint.
