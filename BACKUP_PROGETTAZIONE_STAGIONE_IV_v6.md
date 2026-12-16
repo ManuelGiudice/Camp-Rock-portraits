@@ -101,3 +101,7 @@ Consultare `INDICE_RITRATTI_STAGIONE_IV.md` per i 90 ritratti S4 rinominati e in
 
 ## Azmerys — ritratto S4 approvato
 Ritratto a figura intera scelto dall'utente: `s4_azmerys_standard.png`. Archivio S4: 91 immagini indicizzate. Conservare il ritratto storico. Nessuna modifica narrativa.
+
+
+## Sala dell'altare — immagine S4 approvata
+Percorso ufficiale: `s4_altare.png`. Statua dorata di Azmerys, lungo tappeto bordeaux e oro, marmo nero, bracieri, fiori laterali d'ispirazione babilonese e piano centrale dell'altare libero. Sostituisce le precedenti proposte visive per la S4, senza alterare gli archivi storici. Inventario: 91 ritratti e 1 ambientazione (92 immagini). Restano il consolidamento dei riferimenti storici riutilizzabili e dei documenti operativi v6. Nessun capitolo iniziato.
