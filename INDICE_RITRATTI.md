@@ -46,7 +46,7 @@ Indice operativo unico della IV. 105 nuovi asset + 31 riutilizzabili; percorsi r
 | Connie | VII Regina | `s4_connie_culto.webp` |
 | Mitchie | VI Principessa | `s4_mitchie_culto.webp` |
 
-| Personaggio | Rango al termine della S3 | Serva I | Media II–III | Alta IV–V |
+| Personaggio | Rango corrente IV | Serva I | Media II–III | Alta IV–V |
 |---|---|---|---|---|
 | Lola | IV | `s4_lola_serva.webp` | `s4_lola_media.webp` | `s4_lola_alta.webp` |
 | Dana | I | `s4_dana_serva.webp` | `s4_dana_media.webp` | `s4_dana_alta.webp` |
