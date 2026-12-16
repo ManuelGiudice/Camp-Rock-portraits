@@ -18,6 +18,14 @@
       "sv": 1,
       "outcome": "Lola sgozzò Fenna, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_obara_media.webp"
+    },
+    {
+      "chapter": 54,
+      "person": "Lola",
+      "officiant": "Morticia",
+      "portrait": "portraits/stagione-iii/cerimoniali/lola.png",
+      "sv": 3,
+      "outcome": "Morticia sgozzò Lola, sacrificandola ad Azmerys."
     }
   ]
 }
