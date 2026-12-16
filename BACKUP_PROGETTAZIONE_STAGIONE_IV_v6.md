@@ -69,3 +69,27 @@ Sostituisce il roster precedente di 20: Istredd e Cahir esclusi prima dell'inizi
 Scala indicativa: civile1, secondario2–3, importante4–5, grande rilevanza6–7, eccezionale8; Ciri10 eccezione. Elara5, Vereena8 invariati. PL indipendente da SV. Totale 18 avversari (8+4+3+3), 17 fedeli, 3 mostri, Azmerys: 39 esclusi civili. Elara/Strige e Vereena nelle due forme contano ciascuna una volta.
 ### Ripresa
 Schede avversari completate e approvate. Prossimo passo archivio visivo ufficiale, poi consolidamento operativo v6 e checkpoint iniziale. Nessuna narrazione avviata. Rimuovere riferimenti operativi a Istredd/Cahir e proposte superate nel consolidamento finale, preservando storico.
+
+## Checkpoint archivio visivo IV — 16 dicembre 2026
+Stagione IV Il Regno del Caos, progettazione ancora in corso. Roster 18 avversari e regolamento approvati nelle sezioni precedenti. Nessuna promozione o degradazione avvenuta per effetto della creazione dei ritratti.
+Stile santuario approvato: marmo nero, oro antico, effigie alata di Azmerys, architettura gotica con motivi babilonesi, drappi bordeaux e smeraldo, bracieri, candele, tappeto ricamato e gradinate. Immagine di riferimento altare condivisa in chat, file_000000004334821096e74fc9541c4b50; non ancora caricata su GitHub. Sfondo comune dei ritratti del Culto: sala del santuario, colonne, bracieri, stendardo alato, luce calda cinematografica.
+Modello visivo: Regina e Principessa hanno corona/diadema distintivi, cappuccio abbassato, abiti sontuosi; ranghi IV/V mantello e ricami elaborati, emblemi solari e pietre rosse, senza corona, colori personali; ranghi II/III vesti e ornamenti più semplici; Serva I veste di lino bianco/avorio semplice, cordicella in vita, senza insegne di rango, posa naturale in piedi con mani raccolte, personalità riconoscibile.
+### Riferimenti visivi approvati e salvati nell'account ChatGPT (non ancora file immagine GitHub)
+I nomi esatti servono per recuperare i riferimenti nelle nuove chat. Gli ID sono riferimenti alle immagini caricate, non URL pubblici.
+- Connie — Culto stagione IV: Regina VII, bordeaux/oro, corona e rubini, cappuccio abbassato. file_000000006a5482108f52aef1b4aa114f.
+- Mitchie — Culto stagione IV: Principessa VI, avorio/oro, diadema, scettro, posa altezzosa, cappuccio abbassato. file_00000000d6f882109186350cd0237ec5.
+- Morticia — Sacerdotessa, Prediletta o Adepta: IV–II, bronzo/nero e oro. file_00000000401881f48d9222c5c2f83a69.
+- Morticia — Gran Sacerdotessa: V, nero/oro elaborato senza corona. file_0000000016f081f49932d8f8eb61983b.
+- Morticia — Serva: I, lino avorio. file_00000000573881f4b9d04b2e1cb1ccf7.
+- Lola — Adepta o Prediletta: II–III, grigio/oro. file_0000000087c481f4b368d15885bd98df.
+- Lola — Sacerdotessa o Gran Sacerdotessa: IV–V, antracite/oro. file_00000000972081f491503a17fda44293.
+- Lola — Serva: I, lino avorio. file_00000000cc088210bb7b02737de0581e.
+- Dana — Adepta o Prediletta: II–III, grigio/oro. file_00000000a95881f4a0473a2de51448cc.
+- Dana — Sacerdotessa o Gran Sacerdotessa: IV–V, smeraldo/oro. file_0000000041808210893337f573718451.
+- Dana — Serva: I, lino avorio. file_0000000044a082109f5a33582883676f.
+- Arya — Adepta o Prediletta: II–III, grigio/oro. file_00000000cc388210aabc1ac2c94b312e.
+- Arya — Sacerdotessa o Gran Sacerdotessa: IV–V, blu notte/oro, colletto alto. file_000000006bf081f483609a300f2b5f3d.
+- Arya — Serva: I, lino avorio e cordicella, cicatrice e capelli parzialmente intrecciati. file_00000000ac548210bb850c9b6aabc01f.
+Totale 14 riferimenti di personaggi salvati, più riferimento altare in chat. Non rigenerare quelli approvati. Conservare anche archivio storico.
+### Ripresa esatta
+Prossima Brienne (Adepta II e vicecomandante): valutare ritratto militare già esistente e varianti religiose, procedere una variante alla volta su indicazione utente. Poi Obara, Nymeria, Irri, Tyene (Serve I) e altre varianti richieste. Quindi 18 avversari, varianti visive appropriate e 7 immagini mostri previste. Non confondere riferimenti ChatGPT con asset realmente pubblicati su GitHub: caricamento e verifica percorsi ancora pendenti. Completare archivio, poi consolidamento operativo v6 e checkpoint iniziale. Non iniziare narrazione senza approvazione. Attuali ranghi: Connie VII, Mitchie VI, V vacante, Morticia/Lola IV, Dana III, Arya/Brienne II, Obara/Nymeria/Irri/Tyene I. Le varianti future non cambiano rango.
