@@ -26,6 +26,24 @@
       "portrait": "portraits/stagione-iii/cerimoniali/lola.png",
       "sv": 3,
       "outcome": "Morticia sgozzò Lola, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 56,
+      "person": "Hedda",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_hedda_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Hedda, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_sabrina_serva.png"
+    },
+    {
+      "chapter": 57,
+      "person": "Samira",
+      "officiant": "Connie",
+      "portrait": "s4_civile_samira_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Connie sgozzò Samira, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_morticia_gran_sacerdotessa.webp"
     }
   ]
 }

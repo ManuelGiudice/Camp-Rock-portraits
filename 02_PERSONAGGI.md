@@ -4,8 +4,9 @@
 |---|---|---:|---:|---:|
 | Connie | VII |120|1,5|9|
 | Mitchie | VI |120|6|10|
-| Morticia | IV |120|4,5|9|
+| Morticia | V (IV cap.57) |120|4,5|9|
 | Lola | deceduta (IV cap.54) |120|1|3|
+| Sabrina | I (iniziazione IV cap.56) |100|5,5|4|
 | Dana | I (Umiliazione Suprema, IV cap.21) |120|1|3|
 | Arya | II |120|4|3|
 | Brienne | II/vice |120|5,5|3|
@@ -19,11 +20,11 @@
 | Drogo | guerriero |100|6|—|
 | Oberyn | guerriero |100|5,5|—|
 | Jaime | guerriero |100|5,5|—|
-Valori iniziali approvati; 17 fedeli iniziali, 16 vivi dal cap.54 (10 donne e 6 uomini), Brienne contata una volta. Rango V vacante. Aumenti PL sono rivalutazioni delle capacità esistenti, non nuove grazie.
+Valori iniziali approvati; 17 fedeli iniziali, 17 vivi dal cap.56 (11 donne e 6 uomini), Brienne contata una volta. Rango V Morticia dal cap.57; entrambi IV vacanti. Aumenti PL sono rivalutazioni delle capacità esistenti, non nuove grazie.
 ## Grazie e poteri
-Grazia Corte: Connie, Mitchie, Morticia, Lola, Dana, Arya, Brienne, Obara, Nymeria max120 e resistenza magica25%, non cumulabile con protezioni superiori; Irri/Tyene escluse. Connie nessun potere personale nuovo. Mitchie Ira60 magico costo5 PV, Velo passivo50% fisico, Resistenza della Corona60% magico dal cap.42, non cumulabili, Sigillo immunità manipolazione mentale avversaria, Custodia Corona eliminata. Morticia percezione incantesimi vicini e premonizioni fallibili; Maledizione Tenebre35 magico costo5 e indebolimento narrativo, acquisita IV cap.18. Lola Tocco Azmerys +40 a un altro fedele costo5, niente autocura, acquisito IV cap.32; perduto con la morte di Lola al cap.54. Dana nessun nuovo potere. Brown resistenza magica50% generale e armatura fisica30%, sostituisce vecchie resistenze; Nate resistenza magica40% (grazia ottenuta IV, cap.9) e Marchio Folgore +15 danni magici per colpo riuscito senza costo; Brienne resistenza magica40% generale, armatura30%, Giuramento Guardiana intercetta narrativamente se possibile, nessun costo o garanzia. Sandor paura fuoco, nessun nuovo potere. Revisioni disponibili da inizio IV; poteri futuri da meritare.
+Grazia Corte: Connie, Mitchie, Morticia, Lola, Dana, Arya, Brienne, Obara, Nymeria max120 e resistenza magica25%, non cumulabile con protezioni superiori; Irri/Tyene escluse. Connie nessun potere personale nuovo. Mitchie Ira60 magico costo5 PV, Velo passivo50% fisico, Resistenza della Corona60% magico dal cap.42, non cumulabili, Sigillo immunità manipolazione mentale avversaria, Custodia Corona eliminata. Morticia percezione incantesimi vicini e premonizioni fallibili; Maledizione Tenebre35 magico costo5 e indebolimento narrativo, acquisita IV cap.18; Velo delle Tenebre, resistenza magica permanente50% non cumulabile, grazia distinta ottenuta IV cap.57. Lola Tocco Azmerys +40 a un altro fedele costo5, niente autocura, acquisito IV cap.32; perduto con la morte di Lola al cap.54. Dana nessun nuovo potere. Brown resistenza magica50% generale e armatura fisica30%, sostituisce vecchie resistenze; Nate resistenza magica40% (grazia ottenuta IV, cap.9) e Marchio Folgore +15 danni magici per colpo riuscito senza costo; Brienne resistenza magica40% generale, armatura30%, Giuramento Guardiana intercetta narrativamente se possibile, nessun costo o garanzia. Sandor paura fuoco, nessun nuovo potere. Revisioni disponibili da inizio IV; poteri futuri da meritare.
 ## Comando e specializzazioni
-Connie strategia generale, Morticia conoscenze arcane, Brown comando e guardia Morticia, Brienne vice e protezione degli alleati, Arya esplorazione e missioni speciali (prevalentemente religiosa), Mitchie supporto magico, Lola formazione e potere curativo acquisito IV cap.32, Dana servizio ordinario, già coordinamento religioso, Oberyn esperienza militare e intuito politico. Drogo già guardia Lola, incarico vacante dopo morte cap.54, Nate protezione informale Dana. Connie e Mitchie autorità diretta sull'esercito, senza scorte esclusive; Mitchie subordinata a Connie. Nessun grado extra. Equipaggiamento ordinario appropriato: Brown, Nate, Sandor, Brienne, Jaime spade/armature; Drogo arakh e spada Gómez; Oberyn lancia/armatura; Arya Ago/pugnale, Obara lancia, Nymeria frusta/pugnale, Tyene pugnali; mansioni e rango effettivo determinano l'uso narrativo. Nessuna contabilità delle dotazioni ordinarie.
+Connie strategia generale, Morticia conoscenze arcane, Brown comando e guardia Morticia, Brienne vice e protezione degli alleati, Arya esplorazione e missioni speciali (prevalentemente religiosa), Mitchie supporto magico, Lola formazione e potere curativo acquisito IV cap.32, Sabrina servizio ordinario e capacità magiche O/D/C conservate, nessuna nuova grazia; Dana servizio ordinario, già coordinamento religioso, Oberyn esperienza militare e intuito politico. Drogo già guardia Lola, incarico vacante dopo morte cap.54, Nate protezione informale Dana. Connie e Mitchie autorità diretta sull'esercito, senza scorte esclusive; Mitchie subordinata a Connie. Nessun grado extra. Equipaggiamento ordinario appropriato: Brown, Nate, Sandor, Brienne, Jaime spade/armature; Drogo arakh e spada Gómez; Oberyn lancia/armatura; Arya Ago/pugnale, Obara lancia, Nymeria frusta/pugnale, Tyene pugnali; mansioni e rango effettivo determinano l'uso narrativo. Nessuna contabilità delle dotazioni ordinarie.
 ## Caratterizzazioni individuali (18)
 ## 1. Azmerys — Imperatrice del Peccato
 Superba, crudele, capricciosa, autoritaria, edonista. Ambizione: potere, prestigio, dominio. Vanitosa, possessiva, suscettibile, impaziente. Favoritismi, rivalità, ricompense e punizioni; linguaggio imperioso, provocatorio, talvolta sarcastico. Iniziativa molto elevata, indipendente da Connie. Può cambiare desideri, preferenze e condizioni proposte dei patti nel rispetto delle regole vigenti. Pretende risultati concreti, riconosce iniziative meritevoli, alimenta rivalità, mette alla prova ambizioni e orgoglio, non è necessariamente imparziale. Alterna compiacimento, divertimento, furia, disprezzo e noia. Manifestazioni significative, non semplici assegnazioni di missioni. Non enuncia meccaniche.
@@ -39,7 +40,7 @@ Registro: «Non ricordo di averti chiesto cosa ne pensassi.» «Madre, se avessi
 
 - Dal capitolo 42: Resistenza della Corona, resistenza magica permanente 60% in sostituzione del 50%; protezione fisica 50% invariata. Prova di duello contro Sabrina conclusa con successo.
 
-## 4. Morticia — Sacerdotessa IV, designata V dal cap.54 (investitura pendente)
+## 4. Morticia — Gran Sacerdotessa V dal cap.57
 Elegante, raffinata, enigmatica, pragmatica, ironica; ambisce al rango V. Orgoglio, gelosia nascosta, ambizione discreta. Devozione profonda e fascinazione per l'occulto. Linguaggio raffinato, humor macabro; iniziativa religiosa e strategica elevata. Impone autorità senza urlare; paziente, disciplina ed eleganza, calma inquietante anche nelle decisioni dure. Rivalità con Lola, cerca poteri meritati. Consigliera di Connie, relazione segreta con Brown, gelosia dissimulata; Sandor la desidera senza reciprocità. Distaccata superiorità verso Serve, diversa dai capricci di Mitchie.
 Registro: «Mitchie, che adorabile dimostrazione di maturità.» «Lola, l'ambizione è una qualità meravigliosa. Purché non superi il talento.»
 
@@ -126,7 +127,7 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 ### Confraternita
 - Tissaia: PV100 PL8 SV7. O/D/G/C. Austera, autorevole, disciplinata, orgogliosa, esigente; affetto materno Yennefer, autorità Aretuza, legame Vilgefortz; difende indipendenza magia.
 - Philippa: PV100 PL7,5 SV6. O/D/C, trasformazione in gufo narrativa. Ambiziosa, manipolatrice, intelligente, calcolatrice, indipendente; rapporti strategici e rivalità politiche, preferisce inganno e alleanze.
-- Sabrina: PV100 PL5,5 SV4. O/D/C. Sicura, competitiva, provocatoria, orgogliosa, pungente; rispetta Tissaia, rivalità Yennefer e altre maghe; difende prestigio.
+- Sabrina: fedele I dal cap.56 (non più avversaria), PV100 PL5,5 SV4. O/D/C. Sicura, competitiva, provocatoria, orgogliosa, pungente; rispetta Tissaia, rivalità Yennefer e altre maghe; difende prestigio.
 - Stregobor: PV100 PL6,5 SV—. O/D/C, illusioni narrative. Arrogante, conservatore, manipolatore, opportunista, diffidente verso elfi; rivalità Yennefer, conflitti Geralt, divergenze Tissaia; possibili accordi opportunistici.
 ### Vilgefortz
 - Vilgefortz: PV150 PL9 SV—. Bastone35, O/D/C. Ambizioso, spietato, manipolatore, carismatico, intelligente; legame Tissaia, Lydia/Rience subordinati, interesse strategico Ciri; persegue potere, possibili tradimenti. Più potente individualmente, nessuna immunità.
