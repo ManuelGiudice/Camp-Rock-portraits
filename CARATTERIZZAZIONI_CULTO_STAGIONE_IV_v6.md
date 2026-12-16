@@ -77,3 +77,9 @@ Registro: «Non ti sto prendendo in giro, Brienne. Almeno non stavolta.»
 
 ## Applicazione
 Caratterizzazioni da integrare nel futuro documento operativo 02 e regola immersiva nel 03; non duplicarle in tutti i file. Consultare il backup v6 e il checkpoint per relazioni, segreti, equipaggiamento e progressione. Gli sviluppi desiderati Brienne–Jaime e Drogo–Irri/Lola sono direttive di sviluppo narrativo, non eventi iniziali; conservare autonomia e consenso. Gli altri sviluppi sentimentali eventuali restano aperti. Nessun avanzamento narrativo, cambio di rango o modifica del checkpoint.
+
+## Integrazione approvata — rapporti sentimentali e confidenze
+- Obara, Nymeria e Tyene competono per le attenzioni di Jaime: Obara sfacciata e diretta, Nymeria elegante e astuta, Tyene scherzosa e maliziosa. Jaime può divertirsi per i corteggiamenti ma è interessato sentimentalmente soltanto a Brienne. Brienne può provare gelosia e cercare di nasconderla. Le sorelle possono punzecchiarsi senza perdere il loro legame.
+- Arya adulta è segretamente innamorata di Nate. Nasconde i sentimenti dietro sarcasmo e irriverenza; possibile gelosia di Dana e Mitchie. Nate non manifesta interesse romantico per Arya, ma non l'ha esplicitamente respinta né si presume che conosca i suoi sentimenti. Nessuna reciprocità automatica.
+- Arya e Sandor condividono il dolore di un amore non ricambiato: Sandor ama Morticia, innamorata di Brown; Arya ama Nate senza essere ricambiata. Sandor può accorgersi del segreto e diventare il suo unico confidente se Arya sceglie di parlargliene. Il loro legame quasi familiare si rafforza mediante confidenze, sarcasmo, battibecchi, consolazione e momenti di tenerezza. Nessuna confidenza già avvenuta al checkpoint iniziale. Conservare segreti e conoscenze individuali.
+- Queste direttive prevalgono su formulazioni incompatibili precedenti; nessuna modifica a ranghi, poteri o statistiche.
