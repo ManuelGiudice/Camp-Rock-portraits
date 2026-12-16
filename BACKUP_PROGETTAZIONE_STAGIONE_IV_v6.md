@@ -119,3 +119,6 @@ Orientamento concordato per la progettazione v6: brevi scene di pasti, banchetti
 
 ## Connie — aggiornamento sentimentale approvato
 Frequentazioni non esclusive e frequenti, secondo la direttiva in `CARATTERIZZAZIONI_CULTO_STAGIONE_IV_v6.md`. Nessuna rotazione obbligatoria o modifica del checkpoint.
+
+## Connie — precisazione definitiva approvata
+Frequentazioni non esclusive con Brown, Drogo e Oberyn; Jaime e Nate rifiutano le avances, Sandor non suscita attrazione in Connie. Consultare la scheda aggiornata; nessuna modifica al checkpoint.
