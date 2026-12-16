@@ -1,0 +1,23 @@
+{
+  "startChapter": 34,
+  "baseSV": 101.5,
+  "events": [
+    {
+      "chapter": 36,
+      "person": "Vereena",
+      "officiant": "Morticia",
+      "portrait": "s4_vereena_cerimoniale.png",
+      "sv": 8,
+      "outcome": "Morticia sgozzò Vereena, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 38,
+      "person": "Fenna",
+      "officiant": "Lola",
+      "portrait": "file_00000000a08481f4990569c097799adc.png",
+      "sv": 1,
+      "outcome": "Lola sgozzò Fenna, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_obara_media.webp"
+    }
+  ]
+}

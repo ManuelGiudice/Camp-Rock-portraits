@@ -21,3 +21,6 @@ Dal capitolo 34 applicare anche la sezione finale «Correzione di ritmo e qualit
 
 ## Precisione dell'esito rituale
 Applicare la sezione «Dicitura vincolante dell'esito sacrificale» in 03_NARRAZIONE.md: esito nominativo, diretto, non grafico, senza dettagli pratici. Controllarlo prima del commit.
+
+## Gate automatico di pubblicazione (dal capitolo 40)
+Prima di creare tree/commit o aggiornare main, aggiornare VALIDAZIONE_STAGIONE_IV.json con gli eventi realmente conclusi nel nuovo blocco (capitolo, nomi, ritratto autorizzato, SV, frase di esito approvata; variante nuova di rango se pertinente). Eseguire il validatore scripts/valida-stagione-iv.cjs sulla bozza HTML, checkpoint e indice effettivi: in un checkout usare `node scripts/valida-stagione-iv.cjs`; in chat con accesso API riprodurre la funzione validate del file sulla bozza e sui percorsi del tree. Non chiamare create_tree/create_commit/update_ref se il risultato contiene errori; correggere e rieseguire. Non modificare il registro per mascherare errori. Il controllo strutturale non certifica la qualità letteraria o le autorizzazioni narrative: verificare anche quelle. Non riportare il registro nella pagina di lettura. Nessuna modifica alle protezioni di main. Conservare la procedura v6.1.
