@@ -18,3 +18,6 @@ Registri individuali naturali, anche volgari quando coerenti; niente retorica ri
 
 ## Priorità correttiva attiva
 Dal capitolo 34 applicare anche la sezione finale «Correzione di ritmo e qualità» di 03_NARRAZIONE.md prima della pubblicazione di ogni blocco. È una precisazione operativa, non un nuovo motore né una revisione retroattiva. Conservare la ripresa selettiva v6.1.
+
+## Precisione dell'esito rituale
+Applicare la sezione «Dicitura vincolante dell'esito sacrificale» in 03_NARRAZIONE.md: esito nominativo, diretto, non grafico, senza dettagli pratici. Controllarlo prima del commit.
