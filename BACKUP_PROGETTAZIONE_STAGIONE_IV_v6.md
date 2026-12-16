@@ -97,3 +97,7 @@ Prossima Brienne (Adepta II e vicecomandante): valutare ritratto militare già e
 
 ## Aggiornamento archivio visivo — indice pubblicato
 Consultare `INDICE_RITRATTI_STAGIONE_IV.md` per i 90 ritratti S4 rinominati e indicizzati. Nuove varianti Yennefer e Triss media presenti. Percorsi verificati; identità seguono la rinomina precedente. Preservare gli archivi storici. Restano da verificare il percorso del nuovo altare e gli eventuali asset storici riutilizzati, poi consolidare i documenti operativi v6 e il checkpoint iniziale. Nessun capitolo iniziato.
+
+
+## Azmerys — ritratto S4 approvato
+Ritratto a figura intera scelto dall'utente: `s4_azmerys_standard.png`. Archivio S4: 91 immagini indicizzate. Conservare il ritratto storico. Nessuna modifica narrativa.

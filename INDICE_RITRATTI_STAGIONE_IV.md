@@ -1,6 +1,6 @@
 # Indice ritratti — Stagione IV: Il Regno del Caos
 
-Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, branch main. Indice dei 90 asset con prefisso s4_ verificati nel commit ed588d1712d38541ffd3a0daac5adccd87127787. Le identità seguono la rinomina approvata; controllo effettuato sui percorsi e sulla presenza dei file, non nuova ispezione visiva di ciascuna immagine. Non modifica il canone, le statistiche o il checkpoint narrativo.
+Aggiornato il 16 dicembre 2026. Repository ManuelGiudice/Camp-Rock-portraits, branch main. Indice dei 91 asset con prefisso s4_ verificati nel commit ed588d1712d38541ffd3a0daac5adccd87127787. Le identità seguono la rinomina approvata; controllo effettuato sui percorsi e sulla presenza dei file, non nuova ispezione visiva di ciascuna immagine. Non modifica il canone, le statistiche o il checkpoint narrativo.
 
 ## Regole di utilizzo
 
@@ -75,9 +75,17 @@ Rango IV al termine della S3. I ranghi II–IV condividono un solo ritratto; il 
 | Elara / Strige | `s4_elara_strige.png` | `s4_elara_umana.png` | `s4_elara_cerimoniale.png` |
 | Vereena / Bruxa | `s4_vereena_bruxa.png` | `s4_vereena_umana.png` | `s4_vereena_cerimoniale.png` |
 
+## Azmerys — 1 immagine
+
+| Personaggio | Ritratto ufficiale |
+|---|---|
+| Azmerys, Imperatrice del Peccato | `s4_azmerys_standard.png` |
+
+Versione a figura intera scelta dall'utente e caricata nel commit b58216bc41c660db1c4cf05b9a2ea299ab78d912. La versione storica resta intatta.
+
 ## Controllo di completezza e continuità
 
-54 avversari (18 personaggi, 45 ritratti femminili e 9 maschili), 29 varianti del Culto, 7 immagini mostri: 90 file (60 PNG, 30 WebP). Il totale conta le immagini, non i personaggi. I ritratti militari, cerimoniali storici e civili riutilizzabili non sono inclusi nel totale; consultarli tramite INDICE_RITRATTI_STAGIONE_III.md e gli archivi esistenti. Il nuovo altare della S4 non risulta identificato con un percorso s4_ in questo inventario: verificarne l'asset prima della pubblicazione. Non dedurre che tutti i materiali della stagione siano completi dal solo totale dei 90 file.
+54 ritratti degli avversari (18 personaggi, 45 ritratti femminili e 9 maschili), 29 varianti del Culto, 7 immagini mostri, 1 Azmerys: 91 file (61 PNG, 30 WebP). Il totale conta le immagini, non i personaggi. I ritratti militari, cerimoniali storici e civili riutilizzabili non sono inclusi nel totale; consultarli tramite INDICE_RITRATTI_STAGIONE_III.md e gli archivi esistenti. Il nuovo altare della S4 non risulta identificato con un percorso s4_ in questo inventario: verificarne l'asset prima della pubblicazione. Non dedurre che tutti i materiali della stagione siano completi dal solo totale dei 91 file.
 
 ## Ripresa della progettazione
 
