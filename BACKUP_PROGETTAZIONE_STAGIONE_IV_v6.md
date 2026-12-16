@@ -93,3 +93,7 @@ I nomi esatti servono per recuperare i riferimenti nelle nuove chat. Gli ID sono
 Totale 14 riferimenti di personaggi salvati, più riferimento altare in chat. Non rigenerare quelli approvati. Conservare anche archivio storico.
 ### Ripresa esatta
 Prossima Brienne (Adepta II e vicecomandante): valutare ritratto militare già esistente e varianti religiose, procedere una variante alla volta su indicazione utente. Poi Obara, Nymeria, Irri, Tyene (Serve I) e altre varianti richieste. Quindi 18 avversari, varianti visive appropriate e 7 immagini mostri previste. Non confondere riferimenti ChatGPT con asset realmente pubblicati su GitHub: caricamento e verifica percorsi ancora pendenti. Completare archivio, poi consolidamento operativo v6 e checkpoint iniziale. Non iniziare narrazione senza approvazione. Attuali ranghi: Connie VII, Mitchie VI, V vacante, Morticia/Lola IV, Dana III, Arya/Brienne II, Obara/Nymeria/Irri/Tyene I. Le varianti future non cambiano rango.
+
+
+## Aggiornamento archivio visivo — indice pubblicato
+Consultare `INDICE_RITRATTI_STAGIONE_IV.md` per i 90 ritratti S4 rinominati e indicizzati. Nuove varianti Yennefer e Triss media presenti. Percorsi verificati; identità seguono la rinomina precedente. Preservare gli archivi storici. Restano da verificare il percorso del nuovo altare e gli eventuali asset storici riutilizzati, poi consolidare i documenti operativi v6 e il checkpoint iniziale. Nessun capitolo iniziato.
