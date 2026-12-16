@@ -142,3 +142,7 @@ Nessun evento canonico o modifica del checkpoint. Integrare queste direttive nel
 
 ## Consolidamento operativo v6
 Creati i sette documenti 00–06 aggiornati; versioni v5.1 identiche archiviate in `archivio/v5_1_finale_III/`. Fonte di approvazioni storiche: questo backup, non lettura obbligatoria ad ogni ripresa. Caratterizzazioni e indice visivo rimangono allegati operativi unici. PL Sandor5,5 recuperato da STAGIONE_II_REVISIONE_ROSTER.md. Restano da verificare quando pertinenti dati individuali storici non certificati e compatibilità di Rito della Carne/Consacrazione non ridefiniti; nessun valore nuovo inventato. Nessun capitolo avviato.
+
+
+## Precisazioni approvate dopo il consolidamento v6
+Registro adulto naturale e diretto nelle conversazioni, anche volgare secondo carattere, senza formule burocratiche; intimità non esplicita, autonomia e reciprocità rispettate. Terminologia diretta degli esiti di violenza immaginaria, anche liturgica, senza dettagli grafici o procedurali. Dubbi e verifiche redazionali esclusi dal romanzo. Reti arcane disponibili come dotazione ordinaria fantastica del Culto all'avvio IV, senza conteggio ordinario; conservare eventuali perdite narrative significative. Sostituisce la precedente incertezza sulla disponibilità nel checkpoint operativo, non altera gli eventi storici. Nessun capitolo iniziato.
