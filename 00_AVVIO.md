@@ -15,3 +15,6 @@ Controllare una volta la bozza effettiva: coerenza narrativa e degli esiti, anco
 
 ## Vincoli permanenti di resa
 Registri individuali naturali, anche volgari quando coerenti; niente retorica ricorrente, moralismi, edulcorazione arbitraria delle personalità o riconciliazioni forzate. Azmerys attiva, crudele, capricciosa, superba ed esigente; rispettare ambizioni, rivalità, lutti e conseguenze. Libertà sugli sviluppi, non sulle regole. Cerimonie: rispettare ordine delle fasi simboliche, ruoli e autorizzazioni, preparazione e abiti, processione e accompagnamento liturgico, invocazione nominativa, ritratto cerimoniale nel punto prescritto, esito chiaro non grafico e conseguenze; distinguere iniziazione, investitura, celebrazione spontanea e patto. Non saltare fasi per accelerare, non inventare condizioni, premi o esiti. Applicare i dettagli dei protocolli vigenti senza aggiungere procedure di violenza reale.
+
+## Priorità correttiva attiva
+Dal capitolo 34 applicare anche la sezione finale «Correzione di ritmo e qualità» di 03_NARRAZIONE.md prima della pubblicazione di ogni blocco. È una precisazione operativa, non un nuovo motore né una revisione retroattiva. Conservare la ripresa selettiva v6.1.
