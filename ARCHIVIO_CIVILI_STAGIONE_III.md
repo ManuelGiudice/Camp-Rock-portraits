@@ -17,6 +17,8 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 | 11 | Talia | Panettiera | Lavora nel forno del quartiere e conosce molti abitanti attraverso le consegne quotidiane. Allegra e tenace. | Viva, libera; introdotta CXCV; episodio fallito CCXXX, non ferita | file_0000000058b081f4b8c2200c23efce5d.png |
 | 12 | Elara | Pastora | Alleva pecore nelle campagne circostanti e vende lana al mercato; ama la vita all'aperto e l'indipendenza. | Deceduta CCLVIII; introdotta e detenuta CCLVII | file_0000000000e081f4aa8bc1b943aab934.png |
 
+| 13 | Maera | Mercante di stoffe | Adulta, fornitrice della casa Tyrell; tiene alla bottega e lavora con un collaboratore. | Deceduta CCLXIII; introdotta e detenuta CCLXII | file_00000000f5c481f4ac80dc7bf064e2db.png (riuso ritratto Selene, identità distinta) |
+
 ## Stato delle immagini
 Tutti i 12 file verificati nel tree GitHub. Associazioni 03–12 confermate dall'utente tramite i due screenshot; originali conservati con i loro nomi effettivi. Screenshot e varianti non selezionate esclusi dal catalogo. Nessun controllo pixel per pixel. Nessuna modifica agli eventi narrativi.
 
@@ -55,3 +57,6 @@ Samira adulta prigioniera viva illesa prima della celebrazione CCXXXVII, esito n
 
 ## Eventi CCLVII–CCLIX
 Elara e Mei Lin adulte introdotte e detenute vive CCLVII (risoluzione narrativa, nessun tiro di cattura); Elara deceduta CCLVIII nell'offerta civile dell'investitura Lola, Mei Lin deceduta CCLIX nell'offerta civile dell'iniziazione riuscita di Obara. Entrambe 0 SV, nessuna grazia, ritratti ufficiali usati, nessun riuso. Venditore di lana attende Elara; sorte ignota fuori dal Culto. Sei civili vivi introdotti, sei deceduti, nessun civile non introdotto o prigioniero residuo.
+
+## Eventi CCLXII–CCLXIII
+Maera adulta introdotta e detenuta CCLXII al Palazzo Rose, collaboratore cerca aiuto presso gli scrivani; condotta al santuario, offerta civile dell'iniziazione di Nymeria CCLXIII officiata da Connie, deceduta, 0 SV. Ritratto approvato Selene riutilizzato per identità nuova, file originale e precedenti associazioni intatti; nessuna nuova immagine. Sei civili vivi, sette deceduti, nessuna prigioniera residua. Sorte Maera ignota agli esterni.
