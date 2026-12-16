@@ -8,7 +8,7 @@ Personaggi adulti immaginari, separati dal roster combattente. Nessuna nuova sta
 | 02 | Lysa | Mercante di fiori | Vendeva fiori e ghirlande al mercato; aveva già incontrato Tess. La famiglia attendeva il suo ritorno. | Deceduta, CXCI | file_00000000a08481f4990569c097799adc.png |
 | 03 | Mei Lin | Cortigiana | Arrivata dall'Oriente, lavora in autonomia e conosce le consuetudini dei viaggiatori facoltosi. Riservata e indipendente. | Deceduta CCLIX; introdotta e detenuta CCLVII | file_00000000f5908243ae07273c717a1ca1.png |
 | 04 | Selene | Mercante di stoffe | Gestisce un banco di tessuti importati; abile nelle trattative, tiene molto alla reputazione della sua bottega. | Deceduta CCXXXIV; introdotta CCIII | file_00000000f5c481f4ac80dc7bf064e2db.png |
-| 05 | Roslyn | Cortigiana del bordello di Ditocorto | Lavora presso una proprietà di Petyr Baelish. Arguta, conosce molti clienti abituali e sogna una propria casa. | Viva, libera; introdotta CXCVIII | file_00000000d5a881f4bbec5e287cb9b8e3.png |
+| 05 | Roslyn | Cortigiana del bordello di Ditocorto | Lavora presso una proprietà di Petyr Baelish. Arguta, conosce molti clienti abituali e sogna una propria casa. | Deceduta CCLXIX; detenuta CCLXVIII, introdotta CXCVIII | file_00000000d5a881f4bbec5e287cb9b8e3.png |
 | 06 | Myrla | Erborista | Prepara tisane e rimedi tradizionali per gli abitanti; schietta, pratica e rispettata nel quartiere. | Viva, libera; introdotta CXCVI | file_0000000080d8821094207511387fc55a.png |
 | 07 | Nella | Cameriera della locanda | Lavora in una locanda cittadina; socievole e laboriosa, risparmia per aprire un'attività con la famiglia. | Viva, libera; introdotta CXCV; tentativo fallito CCXXVII, non ferita | file_000000001a74821083cc54c9615b1d36.png |
 | 08 | Lady Alysanne | Nobildonna | Appartiene a una casata minore della capitale, frequenta ricevimenti e difende la reputazione familiare. | Viva, libera; introdotta CCI | file_00000000f9a881f498a2eb4b4abd2323.png |
@@ -60,3 +60,7 @@ Elara e Mei Lin adulte introdotte e detenute vive CCLVII (risoluzione narrativa,
 
 ## Eventi CCLXII–CCLXIII
 Maera adulta introdotta e detenuta CCLXII al Palazzo Rose, collaboratore cerca aiuto presso gli scrivani; condotta al santuario, offerta civile dell'iniziazione di Nymeria CCLXIII officiata da Connie, deceduta, 0 SV. Ritratto approvato Selene riutilizzato per identità nuova, file originale e precedenti associazioni intatti; nessuna nuova immagine. Sei civili vivi, sette deceduti, nessuna prigioniera residua. Sorte Maera ignota agli esterni.
+
+
+## Eventi CCLXVIII–CCLXIX
+Roslyn adulta accetta incarico da Petyr con anticipo non quantificato per notizie su Jaime, detenuta al Palazzo delle Rose CCLXVIII e condotta al santuario viva illesa; deceduta CCLXIX nell'accompagnamento civile dell'iniziazione Irri officiato da Connie, 0SV. Ritratto ufficiale utilizzato in preparazione, nessun riuso. Petyr sa solo che non è tornata. Nella accompagna Doreah al commiato di Aggo con due civili adulti non combattenti, rimane viva e libera. Cinque civili vivi, otto deceduti, nessuna prigioniera o nuova identità del catalogo.
