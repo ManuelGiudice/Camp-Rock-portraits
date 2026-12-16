@@ -136,6 +136,40 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 - Filavandrel: PV100 PL5 SV—. Spada35, arco25, armatura30%, nessun potere o bonus razziale. Dignitoso, orgoglioso, riflessivo, diffidente umani, leale agli elfi; compagno Francesca, alleato Fringilla per necessità; prudente e protettivo.
 ### SV e consistenza
 Scala indicativa: civile1, secondario2–3, importante4–5, grande rilevanza6–7, eccezionale8; Ciri10 eccezione. Elara5, Vereena8 invariati. PL indipendente da SV. Totale 18 avversari (8+4+3+3), 17 fedeli, 3 mostri, Azmerys: 39 esclusi civili. Elara/Strige e Vereena nelle due forme contano ciascuna una volta.
-## Civili e mostri
-Civili adulti originali PL1, PV100, SV1, niente poteri ordinari, nomi, professioni, personalità e relazioni. Nessun numero fisso; registrare solo coinvolti. Pool immagini secondo INDICE_RITRATTI.md, nuove identità senza resurrezioni.
+## Civili — 25 identità adulte originali
+PL1, PV100, SV1, nessun potere aggiuntivo automatico; Elyne apprendista non ha statistiche magiche ulteriori definite. Pool illustrato per la vita del mondo e le scene religiose immaginarie previste dal canone, non roster di nemici né esiti predeterminati. Nessun numero massimo di civili nel mondo. Registrare nel checkpoint soltanto chi è effettivamente coinvolto e gli stati narrati. Identità e lore sono contesto iniziale, non nuovi eventi; percorsi solo in INDICE_RITRATTI.md.
+### Nuove figure (13)
+| Nome | Professione | Età indicativa | Ambiente | Personalità e lore |
+|---|---|---:|---|---|
+| Brena | Nana artigiana | 58 | Quartiere artigiano di Gors Velen | Lavora metalli e ripara serrature. Orgogliosa della bottega, vuole tramandare il mestiere alla nipote adulta. Amica di Ragna. |
+| Maren | Pescatrice | 39 | Porto | Conosce correnti e cambiamenti del tempo. Mantiene una barca con il fratello e racconta storie di mare in locanda. Diffida dei nobili. |
+| Lethiel | Elfa rifugiata | 34 | Foreste presso Gors Velen | Ha lasciato il villaggio, cerca una dimora e spera di ritrovare amici dispersi. Riservata, tenace, legata alla comunità elfica. |
+| Milda | Guaritrice di campagna | 65 | Borgo rurale | Conosce erbe e tradizioni locali, ha due figli adulti e cura senza distinzioni. Schietta, paziente e indipendente. |
+| Samira | Mercante di gioielli | 40 | Mercato | Attenta alla reputazione, negozia con fermezza; rapporti commerciali con Brena e famiglie benestanti. |
+| Elyne | Maga apprendista | 28 | Aretuza | Studia il Caos con dedizione, ammira Triss e teme le proprie insufficienze. Vorrebbe specializzarsi nella guarigione; nessuna capacità aggiuntiva già stabilita. |
+| Ragna | Fabbra | 40 | Quartiere artigiano | Produce e ripara attrezzi agricoli e armature. Competitiva, concreta, leale, amica di Brena; tratta i Witcher come normali clienti. |
+| Zahira | Mercante zerrikaniana | 35 | Porto e mercato | Viaggia con mercanti di terre lontane, fiera delle proprie usanze; desidera un emporio stabile, ama storie di viaggio e spezie. |
+| Avelda | Allevatrice di cavalli | 45 | Campagne | Vedova, alleva cavalli da sella e tiro con due dipendenti adulti. Severa sul benessere animale, apprezza chi mantiene la parola. |
+| Ilyss | Sarta elfica | 42 | Gors Velen | Realizza abiti di pregio e riparazioni, lavora con umani ed elfi. Desidera tranquillità, solidale con Lethiel; ironica e meticolosa. |
+| Hedda | Birraia | 50 | Gors Velen | Piccolo birrificio, rifornisce taverne. Schietta, generosa con amici e inflessibile sui debiti; conosce il quartiere attraverso la clientela. |
+| Veyra | Bibliotecaria di Aretuza | 55 | Aretuza | Custodisce e cataloga manoscritti, ama ordine e storia della magia, detesta chi maltratta libri. Nessun potere aggiuntivo stabilito. |
+| Neris | Cantastorie della taverna | 38 | Locande | Raccoglie leggende e compone ballate; umorismo pungente, ama il pubblico, sogna di viaggiare oltre Temeria. Possibile collega o rivale artistica di Jaskier. |
+### Figure da ritratti riutilizzati (12)
+Nuove identità, non personaggi risorti. Età adulte non ulteriormente fissate.
+| Nome | Professione | Personalità e lore |
+|---|---|---|
+| Alwen | Locandiera | Vedova, gestisce una locanda del porto frequentata da mercanti e Witcher; amica di Hedda. |
+| Fenna | Fioraia | Solare e chiacchierona, vende fiori e coltiva piante profumate nel proprio giardino. |
+| Liora | Cortigiana | Intelligente e indipendente, appassionata di arte e poesia. |
+| Tilda | Mercante di stoffe | Ambiziosa, commercia lino e lana e collabora con Ilyss. |
+| Ressa | Cortigiana | Sarcastica, amante del vino e del gioco; amica di Neris. |
+| Orla | Erborista | Riservata e superstiziosa, ha imparato il mestiere da Milda. |
+| Nellaia | Cameriera | Lavora per Alwen e sogna di possedere una locanda. |
+| Mirena | Nobildonna | Aristocratica annoiata, appassionata di magia e letteratura; sostiene musicisti. |
+| Dagna | Contadina | Madre di famiglia, laboriosa e testarda; coltiva ortaggi per il mercato. |
+| Asha | Accompagnatrice di carovane | Viaggiatrice intraprendente, conosce Zahira, diverse lingue e culture. |
+| Berta | Panettiera | Materna, generosa e pettegola; gestisce un forno familiare, famosa per il pane di segale. |
+| Sella | Pastora | Solitaria, amante degli animali e delle leggende; vende lana a Tilda. |
+
+## Mostri indipendenti
 Kikimora PV150 PL5 SV non applicabile, forza/resistenza; Strige PV150 PL6, Elara umana liberata PV100 PL1 SV5, agilità/forza; Vereena Bruxa PV150 PL7 SV8 in entrambe le forme, velocità/trasformazione/urlo, aspetto umano non elimina poteri. Elara adulta 24 anni, figlia di mercante costiero, erbe medicinali, maledetta per rivalità familiare, vive in rovine e creduta morta; ricordi recuperabili dopo liberazione. Un esemplare ciascuno, niente rimpiazzi/rigenerazione/resurrezione; nessun esito obbligatorio. Forme contano come medesima persona.

@@ -1,6 +1,6 @@
 # Indice ritratti — Stagione IV: Il Regno del Caos
 
-Indice operativo unico della IV. 92 nuovi asset + 31 riutilizzabili; percorsi relativi alla radice.
+Indice operativo unico della IV. 105 nuovi asset + 31 riutilizzabili; percorsi relativi alla radice.
 
 ## Regole di utilizzo
 
@@ -87,10 +87,8 @@ Versione a figura intera scelta dall'utente e caricata nel commit b58216bc41c660
 
 Sala dell'altare ufficiale: `s4_altare.png`. Versione approvata dall'utente: statua dorata di Azmerys, marmo nero, lungo tappeto bordeaux e oro, bracieri laterali, composizioni floreali di ispirazione babilonese ai lati e superficie centrale dell'altare completamente libera. Caricamento: 1f01983adb44cfb6abd6158273eddacdb81c663d.
 
-## Controllo di completezza e continuità
-
-54 ritratti degli avversari (18 personaggi, 45 ritratti femminili e 9 maschili), 29 varianti del Culto, 7 immagini mostri, 1 Azmerys: 91 ritratti (61 PNG, 30 WebP), più 1 ambientazione PNG: 92 file complessivi. Il totale conta le immagini, non i personaggi. I 31 riferimenti storici riutilizzabili sono elencati nella sezione seguente e non sono inclusi nei 92 nuovi file. Il nuovo altare S4 è identificato e approvato: s4_altare.png. Non dedurre che tutti i materiali della stagione siano completi dal solo totale dei 92 file.
-
+## Inventario operativo
+92 asset originali S4, 13 nuovi ritratti civili e 31 riferimenti storici: 136 file distinti, inclusi altare e divinità. Nomi e identità in 02_PERSONAGGI.md.
 
 ## Riferimenti storici riutilizzabili — 31 file verificati
 
@@ -125,24 +123,34 @@ Usare i percorsi originali, senza copiarli o rinominarli; le nuove varianti S4 h
 | Irri | `portraits/stagione-iii/cerimoniali/irri.png` |
 | Tyene | `portraits/stagione-iii/cerimoniali/tyene.png` |
 
-### Pool civile storico (12)
-
-Ritratti riutilizzabili per nuove identità adulte con professione coerente. Non riprendere le identità storiche né sovrascrivere i file. Il catalogo non certifica una coppia standard/cerimoniale distinta per ciascuna civile; le prime due immagini sono identificate come cerimoniali. Usare ciascun asset soltanto nel contesto visivo appropriato, senza dedurre varianti mancanti. I civili possono comparire senza ritratto; eventuali nuove immagini saranno aggiunte con approvazione dell'utente.
-
-| ID storico | Professione di riferimento | Percorso |
+### Civili — 25 riferimenti
+Le 13 nuove immagini sono soltanto varianti cerimoniali. Le 12 recuperate corrispondono a nuove identità; le prime due sono documentate come cerimoniali, per le altre non si certificano coppie distinte standard/cerimoniale. Usare solo nel contesto appropriato e non dedurre varianti mancanti. Nessuna immagine di violenza. I civili possono comparire senza ritratto, e le immagini non anticipano alcun esito.
+| Nome | Percorso | Variante |
 |---|---|---|
-| 01 | Locandiera | `file_00000000a460821094006f7fe239abec.png` |
-| 02 | Mercante di fiori | `file_00000000a08481f4990569c097799adc.png` |
-| 03 | Cortigiana | `file_00000000f5908243ae07273c717a1ca1.png` |
-| 04 | Mercante di stoffe | `file_00000000f5c481f4ac80dc7bf064e2db.png` |
-| 05 | Cortigiana del bordello di Ditocorto | `file_00000000d5a881f4bbec5e287cb9b8e3.png` |
-| 06 | Erborista | `file_0000000080d8821094207511387fc55a.png` |
-| 07 | Cameriera della locanda | `file_000000001a74821083cc54c9615b1d36.png` |
-| 08 | Nobildonna | `file_00000000f9a881f498a2eb4b4abd2323.png` |
-| 09 | Contadina | `file_0000000032ec8210983774ff1779068d.png` |
-| 10 | Accompagnatrice di carovana orientale | `file_000000001f5481f4869835d67c2b12dc.png` |
-| 11 | Panettiera | `file_0000000058b081f4b8c2200c23efce5d.png` |
-| 12 | Pastora | `file_0000000000e081f4aa8bc1b943aab934.png` |
+| Brena | `s4_civile_brena_cerimoniale.webp` | Cerimoniale |
+| Maren | `s4_civile_maren_cerimoniale.webp` | Cerimoniale |
+| Lethiel | `s4_civile_lethiel_cerimoniale.webp` | Cerimoniale |
+| Milda | `s4_civile_milda_cerimoniale.webp` | Cerimoniale |
+| Samira | `s4_civile_samira_cerimoniale.webp` | Cerimoniale |
+| Elyne | `s4_civile_elyne_cerimoniale.webp` | Cerimoniale |
+| Ragna | `s4_civile_ragna_cerimoniale.webp` | Cerimoniale |
+| Zahira | `s4_civile_zahira_cerimoniale.webp` | Cerimoniale |
+| Avelda | `s4_civile_avelda_cerimoniale.webp` | Cerimoniale |
+| Ilyss | `s4_civile_ilyss_cerimoniale.webp` | Cerimoniale |
+| Hedda | `s4_civile_hedda_cerimoniale.webp` | Cerimoniale |
+| Veyra | `s4_civile_veyra_cerimoniale.webp` | Cerimoniale |
+| Neris | `s4_civile_neris_cerimoniale.webp` | Cerimoniale |
+| Alwen | `file_00000000a460821094006f7fe239abec.png` | Cerimoniale |
+| Fenna | `file_00000000a08481f4990569c097799adc.png` | Cerimoniale |
+| Liora | `file_00000000f5908243ae07273c717a1ca1.png` | Storica, contesto appropriato |
+| Tilda | `file_00000000f5c481f4ac80dc7bf064e2db.png` | Storica, contesto appropriato |
+| Ressa | `file_00000000d5a881f4bbec5e287cb9b8e3.png` | Storica, contesto appropriato |
+| Orla | `file_0000000080d8821094207511387fc55a.png` | Storica, contesto appropriato |
+| Nellaia | `file_000000001a74821083cc54c9615b1d36.png` | Storica, contesto appropriato |
+| Mirena | `file_00000000f9a881f498a2eb4b4abd2323.png` | Storica, contesto appropriato |
+| Dagna | `file_0000000032ec8210983774ff1779068d.png` | Storica, contesto appropriato |
+| Asha | `file_000000001f5481f4869835d67c2b12dc.png` | Storica, contesto appropriato |
+| Berta | `file_0000000058b081f4b8c2200c23efce5d.png` | Storica, contesto appropriato |
+| Sella | `file_0000000000e081f4aa8bc1b943aab934.png` | Storica, contesto appropriato |
 
-Totale inventario: 92 nuovi asset + 31 storici riutilizzabili = 123 file distinti. Presenza dei file verificata nel tree 7b2d7858603e6a35bd5843803117932de880263f. Identità e varianti derivano dagli indici approvati, non da una nuova ispezione pixel per pixel.
-
+Totale 136 percorsi distinti. Presenza verificata nell'albero del repository; associazioni dai riferimenti approvati. Nessuna nuova ispezione pixel per pixel.

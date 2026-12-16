@@ -8,4 +8,4 @@ Romanzo dark fantasy illustrato.
 - [Indice ritratti](INDICE_RITRATTI.md)
 
 ## Lettura
-[Galleria](https://manuelgiudice.github.io/Camp-Rock-portraits/) · [Stagione I](blackthorn.html) · [Stagione II](game-of-thrones.html) · [Stagione III](stagione-iii-approdo-del-re.html).
+[Galleria](https://manuelgiudice.github.io/Camp-Rock-portraits/) · [Stagione I](blackthorn.html) · [Stagione II](game-of-thrones.html) · [Stagione III](stagione-iii-approdo-del-re.html) · [Stagione IV — Il Regno del Caos](stagione-iv-il-regno-del-caos.html).
