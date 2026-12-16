@@ -109,3 +109,7 @@ Percorso ufficiale: `s4_altare.png`. Statua dorata di Azmerys, lungo tappeto bor
 
 ## Archivio visivo S4 consolidato
 92 nuovi asset e 31 riferimenti storici riutilizzabili (8 guerrieri/combattimento, 11 cerimoniali del Culto, 12 civili) verificati per presenza e indicizzati in `INDICE_RITRATTI_STAGIONE_IV.md`. Totale 123 percorsi distinti. Non risultano certificate coppie standard/cerimoniale per tutte le civili: non inventare percorsi. Conservare tutti gli originali storici. Restano consolidamento v6 e checkpoint iniziale; nessun capitolo iniziato.
+
+
+## Revisione caratteriale completata — Culto S4
+Le 18 caratterizzazioni (Azmerys e 17 fedeli) approvate sono consolidate in `CARATTERIZZAZIONI_CULTO_STAGIONE_IV_v6.md`. Include separazione rigorosa tra dialoghi e meccaniche, registri individuali, ambizioni, difetti, rapporti, iniziative e direttive sentimentali aggiornate. Integrare nel futuro 02/03 senza duplicazioni; nessun capitolo iniziato, nessuna modifica al checkpoint finale III.
