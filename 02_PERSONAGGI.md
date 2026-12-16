@@ -9,7 +9,7 @@
 | Dana | I (Umiliazione Suprema, IV cap.21) |120|1|3|
 | Arya | II |120|4|3|
 | Brienne | II/vice |120|5,5|3|
-| Obara | I |120|4,5|3|
+| Obara | II (investitura IV cap.38) |120|4,5|3|
 | Nymeria | I |120|4|3|
 | Tyene | I |100|3,5|3|
 | Irri | I |100|1|3|
@@ -56,8 +56,8 @@ Registro: «Se devo dimostrare qualcosa ad Azmerys, preferisco farlo con una spa
 Disciplinata, coraggiosa, leale, riservata, pragmatica. Ambisce al rispetto militare, rigidità, ostinazione e difficoltà espressive. Linguaggio diretto, asciutto, autorevole, raramente volgare. Devozione tramite dovere e disciplina; iniziativa militare elevata, religiosa prudente. Severa ma corretta con Serve. Rispetta Brown, legame quasi familiare con Arya, amicizia conflittuale con Sandor. Non sopporta capricci di Mitchie, preferisce concretezza di Morticia e Connie. Eventuale promozione per poteri utili. Attrazione reciproca con Jaime: sviluppo progressivo verso relazione intima consensuale, con iniziativa soprattutto di Jaime e Brienne che supera riservatezza; momento non fissato, nessun rapporto già avvenuto.
 Registro: «Non mi interessa essere riverita. Mi interessa essere rispettata.»
 
-## 9. Obara — Serva I
-Aggressiva, orgogliosa, combattiva, irascibile; vuole lasciare rapidamente il rango I. Impulsività, impazienza, disprezzo difficile da nascondere. Linguaggio brusco, provocatorio, frequentemente volgare. Devozione sincera, insofferenza gerarchica. Iniziativa elevata nelle prove di coraggio e forza. Detesta mansioni domestiche e arroganza di Mitchie. Legame con Nymeria e Tyene, competizione per promozione; rispetta Oberyn e capacità di Arya e Brienne. Orgoglio ferito e volontà di riscatto.
+## 9. Obara — Adepta II
+Aggressiva, orgogliosa, combattiva, irascibile; vuole avanzare ulteriormente nella gerarchia. Impulsività, impazienza, disprezzo difficile da nascondere. Linguaggio brusco, provocatorio, frequentemente volgare. Devozione sincera, insofferenza gerarchica. Iniziativa elevata nelle prove di coraggio e forza. Detesta mansioni domestiche e arroganza di Mitchie; dal cap.38 Adepta, dal cap.39 incaricata dell'addestramento delle fedeli interessate alla difesa. Legame con Nymeria e Tyene, competizione per promozione; rispetta Oberyn e capacità di Arya e Brienne. Orgoglio ferito e volontà di riscatto.
 Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrovo a lavare pavimenti.»
 
 ## 10. Nymeria — Serva I
