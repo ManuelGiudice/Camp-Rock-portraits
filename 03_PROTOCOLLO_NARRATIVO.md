@@ -1,5 +1,15 @@
 # Narrazione
 
+## Priorità approvate per il finale della Stagione III — dal CCLXVI (16 dicembre 2026)
+
+Approvate da Manuel nel briefing successivo al CCLXV. Direzione narrativa circoscritta ad Approdo del Re; prevale sulle precedenti priorità creative di fase incompatibili, senza modificare canone, meccaniche, gerarchie, probabilità o eventi già pubblicati.
+
+- Prima fase: concludere l'arco dothraki, con il Culto intenzionato a eliminare la resistenza militare di Aggo. Drogo ha un ruolo centrale. Obiettivo del Culto: assoggettamento e successiva iniziazione di Irri, secondo requisiti e sorteggio effettivo previsti dal canone; risolvere anche l'arco di Doreah.
+- Seconda fase: conquista della capitale e caduta della corona come obiettivi del Culto, con azione concreta di Connie, Brown e Azmerys. Cersei è l'obiettivo principale. Risolvere l'arco di Tyene; Tyrion, Varys e Petyr mantengono iniziativa e autonomia.
+- Terza fase: grande celebrazione religiosa della vittoria, se conseguita. Il Culto aspira ad almeno cinque offerte umane immaginarie, comprendenti Cersei, Tess e almeno tre civili adulte, fra cui Lady Alysanne (nobildonna già nel catalogo). Le altre due civili non sono predeterminate. Dana e Tess mantengono il loro arco personale e la richiesta divina già registrata. Connie e Mitchie possono valutare ulteriori offerte interne, senza obbligo; decisioni motivate dalla caratterizzazione e dal giudizio di Azmerys. Trattare la celebrazione come horror dark fantasy non grafico, con dignità e prospettiva dei personaggi, senza dettagli procedurali di violenza né compiacimento.
+- Questi sono obiettivi dei personaggi, non catture riuscite, morti già avvenute, conversioni garantite, contratti attivati o nuove regole quantitative. Non forzare gli esiti, i sorteggi, le ricompense o gli SV per raggiungere la quota desiderata. Conservare possibilità di resistenza, fallimento e conseguenze.
+- Accelerare verso una conclusione compiuta, senza introdurre nuove sottotrame dispersive. Azmerys attiva, esigente e centrale; eventuali contratti e grazie significativi nel rispetto di 01. Epilogo con bilancio effettivo di perdite, appartenenze, poteri e gerarchia. Nessun numero rigido di capitoli.
+
 ## Direttiva permanente prioritaria — accelerazione dark fantasy e collera divina (dal CCXL)
 Approvata da Manuel nel briefing dopo CCXXXIX. Vale dalla ripresa CCXL e nelle stagioni successive. Consolida le preferenze di ritmo, azione, espansione religiosa e caratterizzazione di Azmerys; prevale su indicazioni creative di fase incompatibili, senza modificare il regolamento, le eccezioni gerarchiche, i requisiti rituali o gli esiti pubblicati.
 
