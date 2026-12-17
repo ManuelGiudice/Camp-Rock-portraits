@@ -185,3 +185,7 @@ Aggiornamento IV cap.118–120: Fringilla Adepta II, capacità preesistenti inva
 Cap.135: Obara definitivamente deceduta, rimossa dal roster operativo. Nymeria Sacerdotessa IV, prima sede occupata, PV120 PL4 invariati, nessuna grazia automatica. Tyene Prediletta III PV100 PL3,5 invariati.
 
 Aggiornamento cap.141: Nymeria IV ottiene Marchio delle Tenebre, attacco magico35 e resistenza magica40% permanente non cumulabile (prevale sulla Grazia Corte25%); nessun costo SM/ST, rango e PL invariati.
+
+
+## Aggiornamento cap.153
+Sabrina, Adepta II, morta definitivamente nel Sacrificio Riparatore del giorno54 dopo il fallimento della prova Tissaia. Fuori roster operativo, nessuna resurrezione. Tissaia libera e non iniziata. Sede IV vacante.
