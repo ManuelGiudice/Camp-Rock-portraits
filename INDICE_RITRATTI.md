@@ -154,3 +154,6 @@ Le 13 nuove immagini sono soltanto varianti cerimoniali. Le 12 recuperate corris
 | Sella | `file_0000000000e081f4aa8bc1b943aab934.png` | Storica, contesto appropriato |
 
 Totale 136 percorsi distinti. Presenza verificata nell'albero del repository; associazioni dai riferimenti approvati. Nessuna nuova ispezione pixel per pixel.
+
+### Aggiornamento visivo — 17 dicembre 2026
+Aggiornate le quattro varianti di Sabrina (I, II–III, IV–V, cerimoniale) e tre di Morticia (I, V, cerimoniale), mantenendo i percorsi ufficiali. Sabrina standard e Morticia II–IV conservano temporaneamente le versioni precedenti. Nessuna modifica narrativa o di rango.
