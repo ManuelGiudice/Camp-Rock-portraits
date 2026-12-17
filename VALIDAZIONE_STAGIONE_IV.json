@@ -191,6 +191,51 @@
       "person": "Philippa",
       "opened": 173,
       "due": 179,
+      "status": "resolved",
+      "closed": 176,
+      "evidence": "Philippa concluse la visita e decise di riferire a Tissaia soltanto quanto aveva personalmente verificato, senza aderire alla fede."
+    },
+    {
+      "id": "fringilla-prova-175",
+      "kind": "prova",
+      "person": "Fringilla",
+      "opened": 175,
+      "due": 180,
+      "status": "resolved",
+      "closed": 177,
+      "evidence": "Azmerys giudicò superata la prova di Fringilla."
+    },
+    {
+      "id": "lydia-prova-175",
+      "kind": "prova",
+      "person": "Lydia",
+      "opened": 175,
+      "due": 180,
+      "status": "open"
+    },
+    {
+      "id": "arya-prova-175",
+      "kind": "prova",
+      "person": "Arya",
+      "opened": 175,
+      "due": 180,
+      "status": "open"
+    },
+    {
+      "id": "fringilla-IV-177",
+      "kind": "investitura",
+      "person": "Fringilla",
+      "rank": "IV",
+      "opened": 177,
+      "due": 180,
+      "status": "open"
+    },
+    {
+      "id": "yennefer-visione-177",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 177,
+      "due": 183,
       "status": "open"
     }
   ],
