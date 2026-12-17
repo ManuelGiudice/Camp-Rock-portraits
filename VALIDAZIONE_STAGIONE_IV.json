@@ -116,6 +116,15 @@
       "sv": 1,
       "outcome": "Morticia sgozzò Zahira, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_fringilla_media.png"
+    },
+    {
+      "chapter": 130,
+      "person": "Alwen",
+      "officiant": "Tyene",
+      "portrait": "file_00000000a460821094006f7fe239abec.png",
+      "sv": 1,
+      "outcome": "Tyene sgozzò Alwen, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_tyene_media.webp"
     }
   ]
 }

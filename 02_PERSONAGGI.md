@@ -12,7 +12,7 @@
 | Brienne | II/vice |120|5,5|3|
 | Obara | III (investitura IV cap.104) |120|4,5|3|
 | Nymeria | III (investitura IV cap.113) |120|4|3|
-| Tyene | II (IV cap.89) |100|3,5|3|
+| Tyene | III (investitura IV cap.130) |100|3,5|3|
 | Irri | I |100|1|3|
 | Brown | comandante |150|6|—|
 | Nate | guerriero |100|5,5|—|
@@ -67,7 +67,7 @@ Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrov
 Astuta, elegante, calcolatrice, ambiziosa, sarcastica. Vuole scalare gerarchia con intelligenza e meriti; opportunismo, superbia, invidia, manipolazione. Linguaggio raffinato, pungente, allusivo, occasionalmente volgare. Devozione sincera e ambizione; iniziativa elevata negli intrighi. Nasconde disprezzo per mansioni subordinate, adula superiori per convenienza. Ammira Morticia, possibile ricerca di protezione; dissimula rancore verso Mitchie. Affetto e competizione con sorelle. Ambizione dietro obbedienza formale.
 Registro: «Obara, urlare non ti farà diventare sacerdotessa.»
 
-## 11. Tyene — Adepta II (IV cap.89)
+## 11. Tyene — Prediletta III dal cap.130
 Apparentemente dolce, maliziosa, intelligente, provocatoria, imprevedibile. Cerca favori e avanzamento; opportunismo, falsità, gelosia. Linguaggio scherzoso, allusivo, pungente, talvolta volgare. Devozione sincera e fascinazione per magia. Iniziativa elevata quando vede vantaggi. Usa apparente innocenza per farsi sottovalutare, premurosa e obbediente in presenza delle superiori, può deriderle in privato. Possibile favorita di Mitchie. Legame con sorelle, competizione con Nymeria, provoca Obara, affetto per Oberyn. Desidera poteri.
 Registro: «Obara, sei molto più divertente quando ti arrabbi.»
 

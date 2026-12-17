@@ -125,3 +125,6 @@ Elara esercita autonomia e ottiene impegno concreto su registro, Rience avanza s
 
 ## Verifica cap.127–129
 Registro amministratore presentato, contestazione avviata con esito concreto e autonomia Elara; nessuna prova maledizione inventata. Rapporto Rience consegnato. Valutazione Connie giudicata, nessuna IV concessa, limitazione rappresentanza Mitchie specifica e permanente fino a modifica divina. Cena sorelle mantenuta. Prova Tyene conclusa secondo condizioni originali, investitura autorizzata da celebrare prioritariamente; Neris rifiuta liberamente e non è trattenuta. Nota maghe consegnata, niente nuove spedizioni arbitrarie. Vipera: tutte e tre le sorelle vicine al rango III, lasciare spazio alle reazioni dopo investitura, nessun patto anticipato. Recuperare Lydia e conseguenze scomparse.
+
+## Verifica cap.130–132
+Investitura Tyene conclusa, tre sorelle III. Ritorno Geralt compiuto, Lydia e Rience aggiornati, nessuna conoscenza trasferita indebitamente. Azmerys convoca sorelle e prepara fase decisiva Vipera senza imporre esito o anticipare contratto; prossimo sviluppo deve essere sostanziale, non altra allusione ripetitiva. Nessuna investitura arretrata o prova attiva. Recuperare conseguenze scomparse e avviso guarnigione.

@@ -55,7 +55,7 @@ Indice operativo unico della IV. 105 nuovi asset + 31 riutilizzabili; percorsi r
 | Obara | III | `s4_obara_serva.webp` | `s4_obara_media.webp` | `s4_obara_alta.webp` |
 | Nymeria | III | `s4_nymeria_serva.webp` | `s4_nymeria_media.webp` | `s4_nymeria_alta.webp` |
 | Irri | I | `s4_irri_serva.webp` | `s4_irri_media.webp` | `s4_irri_alta.webp` |
-| Tyene | II | `s4_tyene_serva.webp` | `s4_tyene_media.webp` | `s4_tyene_alta.webp` |
+| Tyene | III | `s4_tyene_serva.webp` | `s4_tyene_media.webp` | `s4_tyene_alta.webp` |
 
 ### Eccezione Morticia
 
