@@ -183,3 +183,5 @@ Sabrina e Nymeria Adepta II, alloggio condiviso, studio delle anomalie sotto Mor
 Aggiornamento IV cap.118–120: Fringilla Adepta II, capacità preesistenti invariate. Oberyn deceduto definitivamente in battaglia cap.120, fuori roster operativo; nessuna resurrezione. Riferimenti alle sue relazioni nelle schede storiche sono conservati come passato.
 
 Cap.135: Obara definitivamente deceduta, rimossa dal roster operativo. Nymeria Sacerdotessa IV, prima sede occupata, PV120 PL4 invariati, nessuna grazia automatica. Tyene Prediletta III PV100 PL3,5 invariati.
+
+Aggiornamento cap.141: Nymeria IV ottiene Marchio delle Tenebre, attacco magico35 e resistenza magica40% permanente non cumulabile (prevale sulla Grazia Corte25%); nessun costo SM/ST, rango e PL invariati.
