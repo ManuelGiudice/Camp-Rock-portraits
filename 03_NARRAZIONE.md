@@ -131,3 +131,6 @@ Investitura Tyene conclusa, tre sorelle III. Ritorno Geralt compiuto, Lydia e Ri
 
 ## Verifica cap.133–135
 Proposta eccezionale Vipera effettivamente formulata e rifiutata dalle tre sorelle, ritirata da Azmerys senza sanzione promessa; nessun esito identitario imposto, nessun rito o promozione. Avviso guarnigione completato, quattro scomparse riunite per confronto, domanda nominativa ricevuta da Sabrina e deferita a Connie: prossima risposta concreta, senza rinvii. Conservare autonomia delle fazioni, distinguere conoscenze effettive e sospetti. Nessuna variazione SV/ranghi.
+
+## Verifica cap.136–138
+Prima domanda nominativa risolta con ammissione responsabilità, conseguenze effettive: sospensione scambio, famiglie informate, rapporto elfi-Culto deteriorato. Seconda domanda più specifica ricevuta: rispondere concretamente nel prossimo blocco, senza ulteriore rinvio. Lydia mantiene rifiuto; Rience nuovo incarico relativo alla minaccia esistente, non arco indipendente. Arya unica prova attiva, verifica giudizio autonomo alla prima occasione reale. Sabrina incarico conseguente alla scelta precedente, non nuova prova. Nessuna modifica SV, ranghi o poteri.
