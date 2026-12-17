@@ -44,6 +44,24 @@
       "sv": 1,
       "outcome": "Connie sgozzò Samira, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_morticia_gran_sacerdotessa.webp"
+    },
+    {
+      "chapter": 68,
+      "person": "Maren",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_maren_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Maren, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_sabrina_media.png"
+    },
+    {
+      "chapter": 68,
+      "person": "Ragna",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_ragna_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Ragna, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_nymeria_media.webp"
     }
   ]
 }

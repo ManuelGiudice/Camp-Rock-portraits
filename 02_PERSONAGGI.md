@@ -6,12 +6,12 @@
 | Mitchie | VI |120|6|10|
 | Morticia | V (IV cap.57) |120|4,5|9|
 | Lola | deceduta (IV cap.54) |120|1|3|
-| Sabrina | I (iniziazione IV cap.56) |100|5,5|4|
+| Sabrina | II (investitura IV cap.68) |100|5,5|4|
 | Dana | I (Umiliazione Suprema, IV cap.21) |120|1|3|
 | Arya | II |120|4|3|
 | Brienne | II/vice |120|5,5|3|
 | Obara | II (investitura IV cap.38) |120|4,5|3|
-| Nymeria | I |120|4|3|
+| Nymeria | II (investitura IV cap.68) |120|4|3|
 | Tyene | I |100|3,5|3|
 | Irri | I |100|1|3|
 | Brown | comandante |150|6|—|
@@ -24,7 +24,7 @@ Valori iniziali approvati; 17 fedeli iniziali, 17 vivi dal cap.56 (11 donne e 6 
 ## Grazie e poteri
 Grazia Corte: Connie, Mitchie, Morticia, Lola, Dana, Arya, Brienne, Obara, Nymeria max120 e resistenza magica25%, non cumulabile con protezioni superiori; Irri/Tyene escluse. Connie nessun potere personale nuovo. Mitchie Ira60 magico costo5 PV, Velo passivo50% fisico, Resistenza della Corona60% magico dal cap.42, non cumulabili, Sigillo immunità manipolazione mentale avversaria, Custodia Corona eliminata. Morticia percezione incantesimi vicini e premonizioni fallibili; Maledizione Tenebre35 magico costo5 e indebolimento narrativo, acquisita IV cap.18; Velo delle Tenebre, resistenza magica permanente50% non cumulabile, grazia distinta ottenuta IV cap.57. Lola Tocco Azmerys +40 a un altro fedele costo5, niente autocura, acquisito IV cap.32; perduto con la morte di Lola al cap.54. Dana nessun nuovo potere. Brown resistenza magica50% generale e armatura fisica30%, sostituisce vecchie resistenze; Nate resistenza magica40% (grazia ottenuta IV, cap.9) e Marchio Folgore +15 danni magici per colpo riuscito senza costo; Brienne resistenza magica40% generale, armatura30%, Giuramento Guardiana intercetta narrativamente se possibile, nessun costo o garanzia. Sandor paura fuoco, nessun nuovo potere. Revisioni disponibili da inizio IV; poteri futuri da meritare.
 ## Comando e specializzazioni
-Connie strategia generale, Morticia conoscenze arcane, Brown comando e guardia Morticia, Brienne vice e protezione degli alleati, Arya esplorazione e missioni speciali (prevalentemente religiosa), Mitchie supporto magico, Lola formazione e potere curativo acquisito IV cap.32, Sabrina servizio ordinario e capacità magiche O/D/C conservate, nessuna nuova grazia; Dana servizio ordinario, già coordinamento religioso, Oberyn esperienza militare e intuito politico. Drogo già guardia Lola, incarico vacante dopo morte cap.54, Nate protezione informale Dana. Connie e Mitchie autorità diretta sull'esercito, senza scorte esclusive; Mitchie subordinata a Connie. Nessun grado extra. Equipaggiamento ordinario appropriato: Brown, Nate, Sandor, Brienne, Jaime spade/armature; Drogo arakh e spada Gómez; Oberyn lancia/armatura; Arya Ago/pugnale, Obara lancia, Nymeria frusta/pugnale, Tyene pugnali; mansioni e rango effettivo determinano l'uso narrativo. Nessuna contabilità delle dotazioni ordinarie.
+Connie strategia generale, Morticia conoscenze arcane, Brown comando e guardia Morticia, Brienne vice e protezione degli alleati, Arya esplorazione e missioni speciali (prevalentemente religiosa), Mitchie supporto magico, Lola formazione e potere curativo acquisito IV cap.32, Sabrina Adepta, studio anomalie e capacità magiche O/D/C conservate, nessuna nuova grazia; Dana servizio ordinario, già coordinamento religioso, Oberyn esperienza militare e intuito politico. Drogo già guardia Lola, incarico vacante dopo morte cap.54, Nate protezione informale Dana. Connie e Mitchie autorità diretta sull'esercito, senza scorte esclusive; Mitchie subordinata a Connie. Nessun grado extra. Equipaggiamento ordinario appropriato: Brown, Nate, Sandor, Brienne, Jaime spade/armature; Drogo arakh e spada Gómez; Oberyn lancia/armatura; Arya Ago/pugnale, Obara lancia, Nymeria frusta/pugnale, Tyene pugnali; mansioni e rango effettivo determinano l'uso narrativo. Nessuna contabilità delle dotazioni ordinarie.
 ## Caratterizzazioni individuali (18)
 ## 1. Azmerys — Imperatrice del Peccato
 Superba, crudele, capricciosa, autoritaria, edonista. Ambizione: potere, prestigio, dominio. Vanitosa, possessiva, suscettibile, impaziente. Favoritismi, rivalità, ricompense e punizioni; linguaggio imperioso, provocatorio, talvolta sarcastico. Iniziativa molto elevata, indipendente da Connie. Può cambiare desideri, preferenze e condizioni proposte dei patti nel rispetto delle regole vigenti. Pretende risultati concreti, riconosce iniziative meritevoli, alimenta rivalità, mette alla prova ambizioni e orgoglio, non è necessariamente imparziale. Alterna compiacimento, divertimento, furia, disprezzo e noia. Manifestazioni significative, non semplici assegnazioni di missioni. Non enuncia meccaniche.
@@ -63,7 +63,7 @@ Registro: «Non mi interessa essere riverita. Mi interessa essere rispettata.»
 Aggressiva, orgogliosa, combattiva, irascibile; vuole avanzare ulteriormente nella gerarchia. Impulsività, impazienza, disprezzo difficile da nascondere. Linguaggio brusco, provocatorio, frequentemente volgare. Devozione sincera, insofferenza gerarchica. Iniziativa elevata nelle prove di coraggio e forza. Detesta mansioni domestiche e arroganza di Mitchie; dal cap.38 Adepta, dal cap.39 incaricata dell'addestramento delle fedeli interessate alla difesa. Legame con Nymeria e Tyene, competizione per promozione; rispetta Oberyn e capacità di Arya e Brienne. Orgoglio ferito e volontà di riscatto.
 Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrovo a lavare pavimenti.»
 
-## 10. Nymeria — Serva I
+## 10. Nymeria — Adepta II dal cap.68
 Astuta, elegante, calcolatrice, ambiziosa, sarcastica. Vuole scalare gerarchia con intelligenza e meriti; opportunismo, superbia, invidia, manipolazione. Linguaggio raffinato, pungente, allusivo, occasionalmente volgare. Devozione sincera e ambizione; iniziativa elevata negli intrighi. Nasconde disprezzo per mansioni subordinate, adula superiori per convenienza. Ammira Morticia, possibile ricerca di protezione; dissimula rancore verso Mitchie. Affetto e competizione con sorelle. Ambizione dietro obbedienza formale.
 Registro: «Obara, urlare non ti farà diventare sacerdotessa.»
 
@@ -127,7 +127,7 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 ### Confraternita
 - Tissaia: PV100 PL8 SV7. O/D/G/C. Austera, autorevole, disciplinata, orgogliosa, esigente; affetto materno Yennefer, autorità Aretuza, legame Vilgefortz; difende indipendenza magia.
 - Philippa: PV100 PL7,5 SV6. O/D/C, trasformazione in gufo narrativa. Ambiziosa, manipolatrice, intelligente, calcolatrice, indipendente; rapporti strategici e rivalità politiche, preferisce inganno e alleanze.
-- Sabrina: fedele I dal cap.56 (non più avversaria), PV100 PL5,5 SV4. O/D/C. Sicura, competitiva, provocatoria, orgogliosa, pungente; rispetta Tissaia, rivalità Yennefer e altre maghe; difende prestigio.
+- Sabrina: fedele I dal cap.56, Adepta II dal cap.68 (non più avversaria), PV100 PL5,5 SV4. O/D/C. Sicura, competitiva, provocatoria, orgogliosa, pungente; rispetta Tissaia, rivalità Yennefer e altre maghe; difende prestigio.
 - Stregobor: PV100 PL6,5 SV—. O/D/C, illusioni narrative. Arrogante, conservatore, manipolatore, opportunista, diffidente verso elfi; rivalità Yennefer, conflitti Geralt, divergenze Tissaia; possibili accordi opportunistici.
 ### Vilgefortz
 - Vilgefortz: PV150 PL9 SV—. Bastone35, O/D/C. Ambizioso, spietato, manipolatore, carismatico, intelligente; legame Tissaia, Lydia/Rience subordinati, interesse strategico Ciri; persegue potere, possibili tradimenti. Più potente individualmente, nessuna immunità.
@@ -176,3 +176,6 @@ Nuove identità, non personaggi risorti. Età adulte non ulteriormente fissate.
 
 ## Mostri indipendenti
 Kikimora PV150 PL5 SV non applicabile, forza/resistenza; Strige PV150 PL6, Elara umana liberata PV100 PL1 SV5, agilità/forza; Vereena Bruxa PV150 PL7 SV8 in entrambe le forme, velocità/trasformazione/urlo, aspetto umano non elimina poteri. Elara adulta 24 anni, figlia di mercante costiero, erbe medicinali, maledetta per rivalità familiare, vive in rovine e creduta morta; ricordi recuperabili dopo liberazione. Un esemplare ciascuno, niente rimpiazzi/rigenerazione/resurrezione; nessun esito obbligatorio. Forme contano come medesima persona.
+
+## Aggiornamento cap.68–69
+Sabrina e Nymeria Adepta II, alloggio condiviso, studio delle anomalie sotto Morticia; poteri e PV massimi invariati. Dana incaricata della ricostruzione delle testimonianze. Nessuna nuova grazia.
