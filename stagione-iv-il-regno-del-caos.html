@@ -9,7 +9,7 @@
 <style>
 :root{color-scheme:dark;--emerald:#123D32;--ink:#161616;--gold:#B49A58;--ivory:#E7DFCB;--muted:#c0b9a8;--line:#6b6045}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:auto}
 body{margin:0;background:var(--ink);color:var(--ivory);font:18px/1.82 Georgia,"Times New Roman",serif}
 main{width:min(100%,800px);margin:auto;padding:28px 24px 64px}
 a{color:var(--gold);text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:2px solid var(--ivory);outline-offset:4px}
@@ -36,6 +36,10 @@ figure{max-width:440px;width:100%;margin:24px auto}figure img{display:block;widt
 footer{text-align:center;border-top:1px solid var(--line);padding-top:24px;margin-top:40px;line-height:1.8}
 @media(max-width:400px){main{padding:18px 14px 45px}body{font-size:17px;line-height:1.75}header{padding:28px 14px 22px}.dialogue{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:10px}.speaker{font-size:11px;letter-spacing:.07em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Deep links: preceding chapters are excluded from layout until explicitly revealed. */
+#capitoli>section[hidden],.earlier-chapters[hidden]{display:none!important}
+.earlier-chapters{display:block;width:100%;margin:12px 0;padding:12px 16px;border:1px solid var(--line);border-radius:6px;background:#1b2220;color:var(--gold);font:600 14px/1.5 system-ui,sans-serif;cursor:pointer}
 </style>
 </head>
 <body><main id="inizio">
@@ -201,6 +205,45 @@ chapters.forEach((section,i)=>{
  if(i+1<chapters.length)nav.append(link('#'+chapters[i+1].id,'Successivo →'));
  section.append(nav);
 });
+
+const indice=document.getElementById('indice');
+const earlier=document.createElement('button');
+earlier.type='button';earlier.className='earlier-chapters';earlier.hidden=true;
+earlier.textContent='Mostra tutti i capitoli precedenti';
+document.getElementById('capitoli').before(earlier);
+let firstVisible=0;
+function chapterFromHash(){
+ const match=/^#capitolo-(\d+)$/.exec(location.hash);
+ return match?chapters.findIndex(s=>s.id==='capitolo-'+match[1]):-1;
+}
+function revealFrom(i){
+ firstVisible=i;
+ chapters.forEach((s,j)=>{s.hidden=j<i;});
+ earlier.hidden=i===0;
+}
+function alignChapter(i){
+ if(i<0)return;
+ const target=chapters[i];
+ target.scrollIntoView({block:'start',behavior:'instant'});
+}
+function openChapter(i,initial){
+ if(i<0)return;
+ if(initial||i<firstVisible)revealFrom(i);
+ if(initial)indice.open=false;
+ alignChapter(i);
+}
+earlier.addEventListener('click',()=>{
+ const current=chapters[firstVisible];
+ revealFrom(0);
+ if(current)current.scrollIntoView({block:'start',behavior:'instant'});
+});
+const initial=chapterFromHash();
+if(initial>=0){
+ openChapter(initial,true);
+ requestAnimationFrame(()=>alignChapter(initial));
+}
+window.addEventListener('hashchange',()=>openChapter(chapterFromHash(),false));
+
 })();
 </script>
 </body></html>
