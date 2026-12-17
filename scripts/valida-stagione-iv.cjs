@@ -1,3 +1,21 @@
+// Controllo prospettico delle formule liturgiche non sessuali.
+function validateHomage(sections,manifest){
+ const errors=[];
+ const start=manifest.homageStartChapter;
+ if(!Number.isInteger(start)||start<1)return ["Configurazione homageStartChapter mancante o non valida"];
+ const explicit=/(?:inginocchi\p{L}*|(?:si\s+)?mise\s+in\s+ginocchio|(?:si\s+)?misero\s+in\s+ginocchio|(?:piegò|piegarono)\s+le\s+ginocchia)[^.!?]{0,180}\bbaci\p{L}*[^.!?]{0,80}\bpiedi\b/iu;
+ for(const [chapter,section] of sections){
+  if(chapter<start)continue;
+  const prose=section.replace(/<[^>]*>/g," ").replace(/&nbsp;/gi," ").replace(/\s+/g," ");
+  const rites=[...prose.matchAll(/(?<!\p{L})(Omaggio alla Corona|Contesa della Vanità)(?!\p{L})/giu)];
+  for(let i=0;i<rites.length;i++){
+   const rite=rites[i], passage=prose.slice(rite.index,rites[i+1]?.index??prose.length);
+   if(!explicit.test(passage))errors.push("Cap. "+chapter+": "+rite[0]+" — gesto religioso esplicito mancante (inginocchiarsi e baciare i piedi); verificare se scena effettiva o semplice riferimento.");
+  }
+ }
+ return errors;
+}
+
 // Controllo strutturale; non sostituisce la revisione narrativa.
 function validate(html,checkpoint,index,files,manifest){
  const errors=[], fail=s=>errors.push(s);
@@ -28,6 +46,7 @@ function validate(html,checkpoint,index,files,manifest){
  if(!/processione/i.test(s)||!/fior[ei]/i.test(s)||!/flaut/i.test(s)||!/tambur/i.test(s)||!/cant|coro/i.test(s)||!/avorio/i.test(s))fail("Elementi liturgici da verificare "+key);
  }
  for(const [chapter,s] of by){if(chapter<manifest.startChapter)continue;for(const m of s.matchAll(/accetta in tuo nome il sacrificio di\s+([^\s<.,;:»]+)/gi)){if(!keys.has(chapter+":"+m[1]))fail("Invocazione senza evento nel registro: "+chapter+":"+m[1]);}}
+ errors.push(...validateHomage(by,manifest));
  const sv=checkpoint.match(/\bSV(\d+(?:[,.]\d+)?)\/200/);
  const total=manifest.baseSV+manifest.events.reduce((sum,e)=>sum+e.sv,0);
  if(!sv||Math.abs(Number(sv[1].replace(",","."))-total)>1e-8)fail("SV checkpoint non coincide col registro: atteso "+total);
@@ -38,4 +57,4 @@ const fs=require("node:fs"), cp=require("node:child_process");
 const read=p=>fs.readFileSync(p,"utf8");
 const files=cp.execFileSync("git",["ls-files","-z"],{encoding:"utf8"}).split("\0").filter(Boolean);
 const errors=validate(read("stagione-iv-il-regno-del-caos.html"),read("04_CHECKPOINT.md"),read("INDICE_RITRATTI.md"),files,JSON.parse(read("VALIDAZIONE_STAGIONE_IV.json")));
-if(errors.length){console.error(errors.join("\n"));process.exitCode=1;}else{console.log("PASS: struttura, immagini, registro eventi e checkpoint");}
+if(errors.length){console.error(errors.join("\n"));process.exitCode=1;}else{console.log("PASS: struttura, immagini, registro eventi, checkpoint e formule liturgiche");}
