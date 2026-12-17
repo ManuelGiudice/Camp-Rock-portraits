@@ -116,3 +116,6 @@ Recuperate Lydia e Rience, tentazione attraverso fenomeno ambiguo senza accordo 
 
 ## Verifica cap.118–120
 Investitura Fringilla completata e registrata. Ricognizione recinto attuata, scontro significativo e morte di Oberyn secondo arco Vipera approvato. Priorità al rientro, comunicazione ai familiari e lutto credibile, senza anticipare proposta divina o identità delle sorelle coinvolte. Nessun nuovo arco indipendente. Prova Tyene rimane aperta; non dimenticare fazioni esterne e conseguenze scomparse.
+
+## Verifica cap.121–123
+Rientro, comunicazione morte e onori funebri Oberyn completati; lutto sviluppato con reazioni distinte delle figlie, Connie e guerrieri. Nessun contratto Vipera anticipato. Prova Tyene rimane aperta, mansioni sospese durante lutto; Azmerys non concede grazia. Rapporti delle spedizioni consegnati, diario Irri acquisito. Alternare nei prossimi capitoli le conseguenze del lutto con Lydia/Rience, Elara e scomparse, senza nuove trame indipendenti né ripetizione del funerale.
