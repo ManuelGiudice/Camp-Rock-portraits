@@ -110,3 +110,6 @@ Inventario consultato e risultato concreto applicato alla prova Nymeria, autoriz
 
 ## Verifica cap.112–114
 Investitura Nymeria completata; conseguenze Brena presso comunità artigiana da sviluppare. Vipera: due sorelle III, Tyene II in prova, Oberyn vivo; Azmerys introduce tensione familiare senza anticipare contratto. Filavandrel consegna inventario, possibile ubicazione recinto da comunicare; Fringilla e Tyene avanzano ma non hanno ancora superato prove. Nessuna nuova prova introdotta. Alternare Lydia/Rience, Elara e corte; evitare ulteriori indagini ripetitive prive di conseguenze.
+
+## Verifica cap.115–117
+Recuperate Lydia e Rience, tentazione attraverso fenomeno ambiguo senza accordo o guarigione; prova Fringilla conclusa e investitura autorizzata, da celebrare prioritariamente secondo canone. Comunicazione recinto conclusa, ricognizioni distinte autorizzate; preparato sviluppo Vipera senza predeterminare esito della prossima spedizione. Tyene prova ancora aperta; non aggiungere altre prove prima di svilupparla. Nessuna variazione SV o rango anticipata.
