@@ -301,6 +301,24 @@
       "person": "Yennefer",
       "opened": 183,
       "due": 189,
+      "status": "resolved",
+      "closed": 185,
+      "evidence": "Yennefer incontrò Fringilla e accettò di visitare il santuario per esaminare direttamente i reperti del Velo."
+    },
+    {
+      "id": "yennefer-santuario-185",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 185,
+      "due": 191,
+      "status": "open"
+    },
+    {
+      "id": "lydia-prova-186",
+      "kind": "prova",
+      "person": "Lydia",
+      "opened": 186,
+      "due": 189,
       "status": "open"
     }
   ],

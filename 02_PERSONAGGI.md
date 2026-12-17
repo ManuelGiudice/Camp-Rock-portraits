@@ -199,3 +199,5 @@ Azmerys predilige le maghe adulte ambiziose che aspirano a potere, prestigio e c
 Aggiornamento cap.180: Neris deceduta definitivamente; Fringilla IV, capacità invariate, guardia personale ancora da assegnare tra disponibili.
 
 Aggiornamento cap.181–182: Lydia II, Arya III, poteri e PV invariati; Tilda e Orla decedute definitivamente.
+
+Aggiornamento cap.186: Lydia II ottiene Occhio dell'Inganno (percezione presenza illusioni magiche vicine, nessuna dissipazione automatica o lettura pensieri, nessun bonus combattimento); Jaime guardia personale Fringilla sotto comando Brown, rapporto Brienne invariato.
