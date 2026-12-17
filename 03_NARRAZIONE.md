@@ -198,3 +198,7 @@ Nelle attività religiose quotidiane e nelle celebrazioni serali narrate in scen
 
 ## Chiarimento prova Sabrina e qualità delle celebrazioni
 La seconda prova della Contesa della Strige richiede l'iniziazione effettiva di Tissaia al rango I entro il tramonto del giorno54, con officiante autorizzata; la semplice cattura non basta. Successo: candidatura IV Sabrina, investitura distinta in sera successiva. Fallimento: Sacrificio Riparatore Sabrina. Celebrazioni della Lussuria: dare spazio a partecipanti adulti nominati, dialoghi, musica, scelte volontarie e conseguenze sentimentali; gli incontri intimi rimangono non grafici. Nessuna modifica retroattiva.
+
+
+## Priorità strategica dal capitolo 157 — espansione e potenza magica
+Azmerys assume iniziativa autonoma mediante manifestazioni soprannaturali fittizie parallele, recuperando l'arco Lydia e sviluppando quelli delle altre maghe secondo caratterizzazione e autonomia. Le fedeli partecipano agli sviluppi senza ripetere colloqui inconcludenti. Priorità a nuove iniziazioni effettive secondo canone, crescita delle maghe con meriti concreti e investiture tempestive, senza saltare requisiti o predeterminare esiti. Fringilla riceve occasioni sostanziali di crescita gerarchica e magica, eventuale grazia personale e candidatura IV solo secondo meriti e giudizio divino. Conservare autonomia fazioni, azione, rapporti e conseguenze. Rappresentare la corruzione come fenomeno fantastico, senza tecniche reali di manipolazione. Nessuna modifica retroattiva.
