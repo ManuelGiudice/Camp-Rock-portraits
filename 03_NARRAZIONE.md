@@ -86,3 +86,6 @@ Recuperare e completare le trame lasciate a metà, senza confondere questo obiet
 
 ## Verifica di progressione cap.91–93
 Recuperati Elara (proprietà e autonomia), Drogo/Irri (chiarimento e incarico effettivo), fratture (testimonianza materiale anteriore alle manifestazioni). Non confondere gli archi aperti con obblighi immediatamente risolvibili; cena concordata, lettera Elara da consegnare e conseguenze Lethiel da mantenere in ordine di priorità. Nessuna anticipazione di esiti.
+
+## Verifica progressione cap.94–96
+Recuperate celebrazione di corte, supplica Sandor (risposta personale definita, nessuna reciprocità), ambizione Nate (prova attiva con termine diegetico), cena Irri/Drogo conclusa, conseguenze Lethiel avviate senza conoscenze improprie. Competizione sacerdotale richiede meriti effettivi. Prossima priorità agli archi esterni e agli impegni già fissati; non introdurre prove ulteriori per accumulo.
