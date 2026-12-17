@@ -92,3 +92,6 @@ Recuperate celebrazione di corte, supplica Sandor (risposta personale definita, 
 
 ## Verifica progressione cap.97–99
 Recuperati Rience e Lydia, sviluppate conseguenze delle tre scomparse con conoscenze limitate, avviata consegna lettera Elara senza anticipare ricezione. Non ripetere indefinitamente indagini prive di risultati; inventario e testimonianze devono produrre conseguenze verificabili. Prova Nate già attiva, nessuna nuova prova introdotta. Alternare nuovamente corte e fazioni esterne.
+
+## Verifica progressione cap.100–102
+Azmerys avvia direttamente competizione III attraverso prove individuali sostanziali: Obara supera prova e investitura autorizzata, Nymeria ancora attiva; non anticipare promozione prima rito. Conservare diversità delle prove, nessun numero fisso di posti III introdotto. L'eredità della Vipera sviluppata con rapporto padre/figlie e competizione, non anticipare morte o contratto. Dare seguito all'investitura autorizzata e ai pendenti esterni senza comprimere scene; Nate entro giorno40.
