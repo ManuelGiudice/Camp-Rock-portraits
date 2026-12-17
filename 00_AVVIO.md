@@ -40,3 +40,7 @@ Non aggiungere ulteriori documenti di controllo per ogni errore. Prima della ste
 
 ## Link di lettura stabili
 Conservare il sistema di navigazione della pagina Stagione IV: un collegamento #capitolo-N apre il capitolo N con i precedenti esclusi temporaneamente dal layout, indice richiudibile e pulsante per mostrarli. I capitoli successivi rimangono leggibili in continuità, e i collegamenti ai precedenti li rendono nuovamente visibili. Non ripristinare lo scorrimento animato iniziale o eliminare il codice di allineamento. Link anti-cache come sempre. Questo evita lo spostamento dovuto ai ritratti dei capitoli precedenti.
+
+
+## Collegamenti di lettura autonoma — correzione mobile
+Per ogni nuovo blocco pubblicare atomicamente anche `s4-lettura-N.html` (N = primo capitolo del blocco): documento HTML autonomo con gli stessi stili e soltanto le sezioni originali del nuovo blocco, senza capitoli precedenti e senza script o ancore necessarie per aprire il primo capitolo. Conservare percorsi relativi dei ritratti, indice e link alla pagina integrale. Verificare che il primo capitolo nella pagina autonoma coincida con N e che le sezioni coincidano esattamente con l'HTML validato. Fornire come link principale la pagina autonoma con parametro anti-cache, senza hash. La pagina integrale resta l'archivio canonico. In caso di correzioni retroattive aggiornare anche le pagine autonome interessate.
