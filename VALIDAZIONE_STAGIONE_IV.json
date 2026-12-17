@@ -134,6 +134,14 @@
       "sv": 3,
       "outcome": "Nymeria sgozzò Obara, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_nymeria_alta.webp"
+    },
+    {
+      "chapter": 150,
+      "person": "Elara",
+      "officiant": "Morticia",
+      "portrait": "s4_elara_cerimoniale.png",
+      "sv": 5,
+      "outcome": "Morticia sacrificò Elara ad Azmerys."
     }
   ]
 }
