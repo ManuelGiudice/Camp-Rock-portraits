@@ -11,7 +11,7 @@
 | Arya | II |120|4|3|
 | Brienne | II/vice |120|5,5|3|
 | Obara | III (investitura IV cap.104) |120|4,5|3|
-| Nymeria | II (investitura IV cap.68) |120|4|3|
+| Nymeria | III (investitura IV cap.113) |120|4|3|
 | Tyene | II (IV cap.89) |100|3,5|3|
 | Irri | I |100|1|3|
 | Brown | comandante |150|6|—|
@@ -63,7 +63,7 @@ Registro: «Non mi interessa essere riverita. Mi interessa essere rispettata.»
 Aggressiva, orgogliosa, combattiva, irascibile; vuole avanzare ulteriormente nella gerarchia. Impulsività, impazienza, disprezzo difficile da nascondere. Linguaggio brusco, provocatorio, frequentemente volgare. Devozione sincera, insofferenza gerarchica. Iniziativa elevata nelle prove di coraggio e forza. Detesta mansioni domestiche e arroganza di Mitchie; dal cap.38 Adepta, dal cap.39 incaricata dell'addestramento delle fedeli interessate alla difesa. Legame con Nymeria e Tyene, competizione per promozione; rispetta Oberyn e capacità di Arya e Brienne. Orgoglio ferito e volontà di riscatto.
 Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrovo a lavare pavimenti.»
 
-## 10. Nymeria — Adepta II dal cap.68
+## 10. Nymeria — Prediletta III dal cap.113
 Astuta, elegante, calcolatrice, ambiziosa, sarcastica. Vuole scalare gerarchia con intelligenza e meriti; opportunismo, superbia, invidia, manipolazione. Linguaggio raffinato, pungente, allusivo, occasionalmente volgare. Devozione sincera e ambizione; iniziativa elevata negli intrighi. Nasconde disprezzo per mansioni subordinate, adula superiori per convenienza. Ammira Morticia, possibile ricerca di protezione; dissimula rancore verso Mitchie. Affetto e competizione con sorelle. Ambizione dietro obbedienza formale.
 Registro: «Obara, urlare non ti farà diventare sacerdotessa.»
 

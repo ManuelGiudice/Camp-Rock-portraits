@@ -98,6 +98,15 @@
       "sv": 1,
       "outcome": "Obara sgozzò Avelda, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_obara_media.webp"
+    },
+    {
+      "chapter": 113,
+      "person": "Brena",
+      "officiant": "Nymeria",
+      "portrait": "s4_civile_brena_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Nymeria sgozzò Brena, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_nymeria_media.webp"
     }
   ]
 }

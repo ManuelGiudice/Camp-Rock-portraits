@@ -107,3 +107,6 @@ Prova Nate conclusa entro scadenza, grazia personale distinta e registrata. Lett
 
 ## Verifica cap.109–111
 Inventario consultato e risultato concreto applicato alla prova Nymeria, autorizzata investitura III da completare con liturgia integrale secondo canone. Tyene e Fringilla ricevono incarichi individuali coerenti, senza adesioni forzate o promozioni anticipate. Visita Geralt/Elara conclusa, patrimonio non risolto. Vipera: legami familiari e possibile futura spedizione, nessuna morte anticipata. Prossimo blocco: rito Nymeria prioritario; mantenere conseguenze esterne e prove in registro senza moltiplicare ulteriori prove.
+
+## Verifica cap.112–114
+Investitura Nymeria completata; conseguenze Brena presso comunità artigiana da sviluppare. Vipera: due sorelle III, Tyene II in prova, Oberyn vivo; Azmerys introduce tensione familiare senza anticipare contratto. Filavandrel consegna inventario, possibile ubicazione recinto da comunicare; Fringilla e Tyene avanzano ma non hanno ancora superato prove. Nessuna nuova prova introdotta. Alternare Lydia/Rience, Elara e corte; evitare ulteriori indagini ripetitive prive di conseguenze.
