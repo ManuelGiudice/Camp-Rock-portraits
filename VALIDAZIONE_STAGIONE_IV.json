@@ -177,6 +177,24 @@
       "sv": 1,
       "outcome": "Morticia sgozzò Neris, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_fringilla_alta.png"
+    },
+    {
+      "chapter": 181,
+      "person": "Tilda",
+      "officiant": "Fringilla",
+      "portrait": "file_00000000f5c481f4ac80dc7bf064e2db.png",
+      "sv": 1,
+      "outcome": "Fringilla sgozzò Tilda, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_lydia_media.png"
+    },
+    {
+      "chapter": 182,
+      "person": "Orla",
+      "officiant": "Morticia",
+      "portrait": "file_0000000080d8821094207511387fc55a.png",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Orla, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_arya_media.webp"
     }
   ],
   "homageStartChapter": 163,
@@ -262,7 +280,9 @@
       "rank": "II",
       "opened": 178,
       "due": 181,
-      "status": "open"
+      "status": "resolved",
+      "closed": 181,
+      "evidence": "Connie conferì a Lydia il rango II di Adepta."
     },
     {
       "id": "arya-III-179",
@@ -271,6 +291,16 @@
       "rank": "III",
       "opened": 179,
       "due": 182,
+      "status": "resolved",
+      "closed": 182,
+      "evidence": "Connie conferì ad Arya il rango III di Prediletta."
+    },
+    {
+      "id": "yennefer-incontro-183",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 183,
+      "due": 189,
       "status": "open"
     }
   ],

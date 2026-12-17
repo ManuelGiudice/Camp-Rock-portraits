@@ -8,7 +8,7 @@
 | Lola | deceduta (IV cap.54) |120|1|3|
 | Sabrina | II (investitura IV cap.68) |100|5,5|4|
 | Dana | II (reinvestitura IV cap.89) |120|1|3|
-| Arya | II |120|4|3|
+| Arya | III |120|4|3|
 | Brienne | II/vice |120|5,5|3|
 | Obara | deceduta IV cap.135 |0|4,5|—|
 | Nymeria | IV (investitura IV cap.135) |120|4|4|
@@ -51,7 +51,7 @@ Estroversa, vivace, ambiziosa, competitiva, impulsiva. Vuole il rango V prima di
 Passionale, determinata, orgogliosa, tenace, competitiva. Vuole il sacerdozio e prestigio. Gelosia, impulsività emotiva, rancore, insicurezza sentimentale. Linguaggio informale, schietto, volgare quando arrabbiata. Devozione sincera e ambizione; iniziativa elevata, accetta rischi. Già esigente e autoritaria con le Serve, ora subordinata per decreto divino. Innamorata di Nate, relazione segreta nota a Lola; teme Mitchie, rispetto formale e disprezzo privato. Amica di Lola pur invidiandone privilegi; rispetta Morticia e Connie, vuole autonomia. Sa mentire e custodire segreti. Ambizione religiosa e sentimenti, non ridurla a Nate.
 Registro: «Lola, sono contenta per te, ma adesso voglio anch'io la mia occasione.»
 
-## 7. Arya — Adepta II
+## 7. Arya — Prediletta III
 Ribelle, coraggiosa, sarcastica, indipendente, intraprendente. Vuole potere e autonomia; testardaggine, impulsività, rancore, insofferenza agli ordini. Linguaggio diretto, irriverente, spesso volgare. Fedele ad Azmerys senza perdere personalità. Iniziativa alta nelle missioni speciali, non militare stabile. Informale con Serve, poco interessata alla superiorità. Legame quasi familiare con Sandor, fiducia in Brienne, apprezza Lola, detesta Mitchie. Critica privatamente le superiori rispettando gerarchia. Conserva famiglia e lutto per Sansa. Eventuale sacerdozio per poteri più che lusso.
 Registro: «Se devo dimostrare qualcosa ad Azmerys, preferisco farlo con una spada in mano.»
 
@@ -131,7 +131,7 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 - Stregobor: PV100 PL6,5 SV—. O/D/C, illusioni narrative. Arrogante, conservatore, manipolatore, opportunista, diffidente verso elfi; rivalità Yennefer, conflitti Geralt, divergenze Tissaia; possibili accordi opportunistici.
 ### Vilgefortz
 - Vilgefortz: PV150 PL9 SV—. Bastone35, O/D/C. Ambizioso, spietato, manipolatore, carismatico, intelligente; legame Tissaia, Lydia/Rience subordinati, interesse strategico Ciri; persegue potere, possibili tradimenti. Più potente individualmente, nessuna immunità.
-- Lydia: Serva I del Culto dal cap.167 per iniziazione regolare, PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
+- Lydia: Adepta II dal cap.181, Serva I del Culto dal cap.167 per iniziazione regolare, PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
 - Rience: PV100 PL5,5 SV—. O/D, specializzazione fuoco senza bonus. Crudele, arrogante, aggressivo, vendicativo, opportunista; subordinato Vilgefortz tramite Lydia, ostile Geralt, interesse Ciri per incarico; può ritirarsi contro superiori.
 ### Elfi e Nilfgaard
 - Fringilla: Sacerdotessa IV dal cap.180 (Prediletta III dal cap.174, Adepta II dal cap.118), fedele del Culto (non più avversaria), PV100 PL6,5 SV6. Grazia personale Senso del Velo dal cap.168: percezione narrativa di fratture dimensionali attive nelle immediate vicinanze, nessun bonus combattimento. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
@@ -197,3 +197,5 @@ Aggiornamento correttivo cap.167: Ilyss deceduta definitivamente, Lydia iniziata
 Azmerys predilige le maghe adulte ambiziose che aspirano a potere, prestigio e conoscenze proibite: vede nelle loro capacità e ambizioni un vantaggio per il Culto e dedica loro più attenzione, prove individuali, opportunità di avanzamento e possibili grazie. Priorità attuali: Fringilla e Lydia per la crescita interna, Yennefer per l'espansione. Morticia conserva il rilievo derivante dal suo rango e dalle sue capacità; Arya mantiene la priorità di sviluppo già approvata come guerriera e fedele, pur non essendo una maga. Dana e Irri passano in secondo piano rispetto alle priorità di Azmerys: conservano ranghi, capacità, relazioni, autonomia narrativa e responsabilità, senza retrocessioni o punizioni automatiche. La preferenza non garantisce successi, promozioni o immunità e non modifica i requisiti canonici, le scadenze o gli esiti delle prove. Mostrare questa disparità attraverso scelte, dialoghi e conseguenze concrete, evitando ripetizioni o esiti predeterminati. Nessun evento futuro considerato già avvenuto.
 
 Aggiornamento cap.180: Neris deceduta definitivamente; Fringilla IV, capacità invariate, guardia personale ancora da assegnare tra disponibili.
+
+Aggiornamento cap.181–182: Lydia II, Arya III, poteri e PV invariati; Tilda e Orla decedute definitivamente.
