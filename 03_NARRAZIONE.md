@@ -98,3 +98,6 @@ Azmerys avvia direttamente competizione III attraverso prove individuali sostanz
 
 ## Verifica cap.103–105
 Investitura Obara completata, rango III e alloggio privato, senza grazia automatica. Arco Vipera: padre vivo e legame sorelle in evoluzione. Resoconto Filavandrel concluso. Priorità prova Nate entro giorno40 e Nymeria, alternare fazioni e conseguenze delle scomparse, mantenere registro pendenti. Nessuna nuova prova introdotta.
+
+## Controllo autocritico prima del commit
+Ogni difformità concreta dal protocollo rilevata nell'autocritica va corretta nella bozza prima della pubblicazione, non soltanto segnalata nella valutazione finale. Verificare anche la dicitura nominativa dell'esito rituale, oltre ai controlli automatici. Correzione cap.104: esito nominativo allineato alla formula canonica non grafica; nessuna variazione di rango, SV o evento.
