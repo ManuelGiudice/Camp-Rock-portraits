@@ -104,3 +104,6 @@ Ogni difformità concreta dal protocollo rilevata nell'autocritica va corretta n
 
 ## Verifica cap.106–108
 Prova Nate conclusa entro scadenza, grazia personale distinta e registrata. Lettera Elara consegnata, Geralt parte per borgo. Nymeria avanza senza dichiarare successo non verificato. Nessuna nuova prova introdotta. Mantenere priorità alle conseguenze delle scomparse, progressione Tyene/Fringilla e arco Vipera; nessuna chiusura artificiale.
+
+## Verifica cap.109–111
+Inventario consultato e risultato concreto applicato alla prova Nymeria, autorizzata investitura III da completare con liturgia integrale secondo canone. Tyene e Fringilla ricevono incarichi individuali coerenti, senza adesioni forzate o promozioni anticipate. Visita Geralt/Elara conclusa, patrimonio non risolto. Vipera: legami familiari e possibile futura spedizione, nessuna morte anticipata. Prossimo blocco: rito Nymeria prioritario; mantenere conseguenze esterne e prove in registro senza moltiplicare ulteriori prove.
