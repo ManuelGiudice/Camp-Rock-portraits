@@ -137,3 +137,6 @@ Prima domanda nominativa risolta con ammissione responsabilità, conseguenze eff
 
 ## Revisione canonica 133–138
 Azmerys non tratta i propri decreti come suggerimenti: contestazioni e mancato adempimento hanno conseguenze narrative proporzionate. La condizione volontaria del patto eccezionale resta distinta da un ordine; nessun assenso inventato. Le tre sorelle mantengono III ma candidature sacerdotali sospese e rappresentanza religiosa subordinata a Connie, fino a nuovo decreto. La corruzione permanente e la devozione restano attive. Conservati cap.134,136–138 e tutte le conseguenze esterne. Prima di pubblicare ulteriori episodi verificare coerenza di autorità, condizioni e conseguenze.
+
+## Verifica cap.139–141
+Vipera conclusa con decisione definitiva e sanzione effettiva: tutte e tre II, escluse dalla successione IV corrente, patto estinto. Nessuna morte o promozione. Decisione narrativa: esito punitivo alternativo al patto mortale. Risposta Triss e lettera Fringilla consegnate, conseguenze formali esterne. Prova Arya conclusa, investitura III da celebrare prioritariamente. Nessun nuovo arco indipendente.

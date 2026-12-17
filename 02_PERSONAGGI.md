@@ -10,9 +10,9 @@
 | Dana | II (reinvestitura IV cap.89) |120|1|3|
 | Arya | II |120|4|3|
 | Brienne | II/vice |120|5,5|3|
-| Obara | III (investitura IV cap.104) |120|4,5|3|
-| Nymeria | III (investitura IV cap.113) |120|4|3|
-| Tyene | III (investitura IV cap.130) |100|3,5|3|
+| Obara | II (retrocessione IV cap.139) |120|4,5|3|
+| Nymeria | II (retrocessione IV cap.139) |120|4|3|
+| Tyene | II (retrocessione IV cap.139) |100|3,5|3|
 | Irri | I |100|1|3|
 | Brown | comandante |150|6|—|
 | Nate | guerriero |100|5,5|—|
@@ -59,15 +59,15 @@ Registro: «Se devo dimostrare qualcosa ad Azmerys, preferisco farlo con una spa
 Disciplinata, coraggiosa, leale, riservata, pragmatica. Ambisce al rispetto militare, rigidità, ostinazione e difficoltà espressive. Linguaggio diretto, asciutto, autorevole, raramente volgare. Devozione tramite dovere e disciplina; iniziativa militare elevata, religiosa prudente. Severa ma corretta con Serve. Rispetta Brown, legame quasi familiare con Arya, amicizia conflittuale con Sandor. Non sopporta capricci di Mitchie, preferisce concretezza di Morticia e Connie. Eventuale promozione per poteri utili. Attrazione reciproca con Jaime: sviluppo progressivo verso relazione intima consensuale, con iniziativa soprattutto di Jaime e Brienne che supera riservatezza; momento non fissato, nessun rapporto già avvenuto.
 Registro: «Non mi interessa essere riverita. Mi interessa essere rispettata.»
 
-## 9. Obara — Prediletta III
+## 9. Obara — Adepta II dal cap.139
 Aggressiva, orgogliosa, combattiva, irascibile; vuole avanzare ulteriormente nella gerarchia. Impulsività, impazienza, disprezzo difficile da nascondere. Linguaggio brusco, provocatorio, frequentemente volgare. Devozione sincera, insofferenza gerarchica. Iniziativa elevata nelle prove di coraggio e forza. Detesta mansioni domestiche e arroganza di Mitchie; dal cap.38 Adepta, dal cap.39 incaricata dell'addestramento delle fedeli interessate alla difesa. Legame con Nymeria e Tyene, competizione per promozione; rispetta Oberyn e capacità di Arya e Brienne. Orgoglio ferito e volontà di riscatto.
 Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrovo a lavare pavimenti.»
 
-## 10. Nymeria — Prediletta III dal cap.113
+## 10. Nymeria — Adepta II dal cap.139
 Astuta, elegante, calcolatrice, ambiziosa, sarcastica. Vuole scalare gerarchia con intelligenza e meriti; opportunismo, superbia, invidia, manipolazione. Linguaggio raffinato, pungente, allusivo, occasionalmente volgare. Devozione sincera e ambizione; iniziativa elevata negli intrighi. Nasconde disprezzo per mansioni subordinate, adula superiori per convenienza. Ammira Morticia, possibile ricerca di protezione; dissimula rancore verso Mitchie. Affetto e competizione con sorelle. Ambizione dietro obbedienza formale.
 Registro: «Obara, urlare non ti farà diventare sacerdotessa.»
 
-## 11. Tyene — Prediletta III dal cap.130
+## 11. Tyene — Adepta II dal cap.139
 Apparentemente dolce, maliziosa, intelligente, provocatoria, imprevedibile. Cerca favori e avanzamento; opportunismo, falsità, gelosia. Linguaggio scherzoso, allusivo, pungente, talvolta volgare. Devozione sincera e fascinazione per magia. Iniziativa elevata quando vede vantaggi. Usa apparente innocenza per farsi sottovalutare, premurosa e obbediente in presenza delle superiori, può deriderle in privato. Possibile favorita di Mitchie. Legame con sorelle, competizione con Nymeria, provoca Obara, affetto per Oberyn. Desidera poteri.
 Registro: «Obara, sei molto più divertente quando ti arrabbi.»
 
@@ -181,3 +181,5 @@ Kikimora PV150 PL5 SV non applicabile, forza/resistenza; Strige PV150 PL6, Elara
 Sabrina e Nymeria Adepta II, alloggio condiviso, studio delle anomalie sotto Morticia; poteri e PV massimi invariati. Dana incaricata della ricostruzione delle testimonianze. Nessuna nuova grazia.
 
 Aggiornamento IV cap.118–120: Fringilla Adepta II, capacità preesistenti invariate. Oberyn deceduto definitivamente in battaglia cap.120, fuori roster operativo; nessuna resurrezione. Riferimenti alle sue relazioni nelle schede storiche sono conservati come passato.
+
+Cap.139: Obara, Nymeria e Tyene Adepte II, esclusione definitiva dalle due sedi IV vacanti della stagione corrente, poteri e incarichi militari invariati. Cap.141 Arya ancora II, investitura III autorizzata ma non celebrata.
