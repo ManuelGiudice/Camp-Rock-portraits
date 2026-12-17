@@ -125,6 +125,15 @@
       "sv": 1,
       "outcome": "Tyene sgozzò Alwen, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_tyene_media.webp"
+    },
+    {
+      "chapter": 135,
+      "person": "Obara",
+      "officiant": "Azmerys",
+      "portrait": "portraits/stagione-iii/cerimoniali/obara.png",
+      "sv": 3,
+      "outcome": "Azmerys decretò la morte di Obara. Obara morì.",
+      "rankPortrait": "s4_nymeria_alta.webp"
     }
   ]
 }
