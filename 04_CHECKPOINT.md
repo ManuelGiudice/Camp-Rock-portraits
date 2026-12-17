@@ -76,3 +76,13 @@ Giorno59 cap.166–168: riposo notte58–59 concluso, PV invariati. Vilgefortz r
 
 
 Giorno60 cap.169–171: riposo notte59–60 concluso, PV invariati. Lydia incontra Vilgefortz con autorizzazione Connie, rivela appartenenza al Culto senza posizione santuario; rapporto operativo con Vilgefortz concluso, affetto conservato, chiavi laboratorio restituite. Vilgefortz informa Rience, vieta azioni non autorizzate contro Lydia. Tissaia/Philippa ottengono testimonianza ultima direzione Sabrina, scomparsa segnalata alla guarnigione, morte ignota. Fringilla verifica Senso del Velo durante ricognizione con Nymeria/Brienne, creatura abbattuta, nessun ferito, distinzione provvisoria manifestazioni Azmerys/fratture incontrollate. Francesca concorda scambio concreto e limitato dati, nessuna alleanza o adesione. Fringilla II, candidatura III autorizzata, presupposto rituale ancora mancante, nessuna investitura. Connie incarica Morticia rapporti Philippa, Fringilla rapporti Francesca, Lydia assistenza ricerca. Gloria sera60 Contesa Vanità Fringilla/Tyene, Fringilla vincitrice, omaggio religioso, nessun SV/grazia/rango. Philippa nuova manifestazione, Tissaia autorizza incontro Morticia con rapporto successivo. SV136,5/200, 16 fedeli vivi, nessun prigioniero, sede IV vacante. Priorità progressione Fringilla, incontro Philippa, conseguenze scomparsa Sabrina e autonomia fazioni. Nessun costo SM/ST.
+
+<!-- ARCHI:INIZIO -->
+[
+  {
+    "id": "fringilla-III",
+    "status": "open",
+    "due": 174
+  }
+]
+<!-- ARCHI:FINE -->

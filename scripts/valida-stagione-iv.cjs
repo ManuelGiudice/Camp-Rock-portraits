@@ -1,3 +1,44 @@
+// Gate prospettico degli impegni narrativi.
+const ARC_LIMITS={investitura:3,preparazione:3,iniziazione:3,manifestazione:6};
+function validateArcs(by,checkpoint,manifest){
+ const errors=[], fail=s=>errors.push("Archi: "+s);
+ const last=Math.max(0,...by.keys()), start=manifest.arcStartChapter;
+ if(start!==172||!Array.isArray(manifest.arcs))return ["Archi: configurazione obbligatoria mancante"];
+ const block=checkpoint.match(/<!-- ARCHI:INIZIO -->([\s\S]*?)<!-- ARCHI:FINE -->/);
+ if(!block)return ["Archi: registro checkpoint mancante"];
+ let snapshot;try{snapshot=JSON.parse(block[1]);}catch{return ["Archi: registro checkpoint non valido"];}
+ const expected=manifest.arcs.map(a=>({id:a.id,status:a.status,due:a.due}));
+ if(JSON.stringify(snapshot)!==JSON.stringify(expected))fail("checkpoint e registro non coincidono");
+ const pinned=manifest.arcs.find(a=>a.id==="fringilla-III");
+ if(!pinned||pinned.kind!=="investitura"||pinned.person!=="Fringilla"||pinned.opened!==159||pinned.due!==174||pinned.rank!=="III")fail("impegno Fringilla alterato o rimosso");
+ const ids=new Set();
+ for(const a of manifest.arcs){
+  if(typeof a.id!=="string"||!a.id||ids.has(a.id)){fail("ID mancante o duplicato");continue;}ids.add(a.id);
+  if(!Object.hasOwn(ARC_LIMITS,a.kind)&&!["prova","celebrazione"].includes(a.kind)){fail(a.id+" tipo sconosciuto");continue;}
+  if(!Number.isInteger(a.opened)||!Number.isInteger(a.due)||a.opened>last||a.due<a.opened){fail(a.id+" date non valide");continue;}
+  if(a.id!=="fringilla-III"&&ARC_LIMITS[a.kind]&&a.due>a.opened+ARC_LIMITS[a.kind])fail(a.id+" scadenza oltre limite");
+  if(a.status==="open"){
+   if(a.closed!==undefined||a.evidence!==undefined)fail(a.id+" aperto con esito");
+   if(last>=a.due)fail(a.id+" scaduto al capitolo "+a.due);
+   continue;
+  }
+  if(a.status!=="resolved"){fail(a.id+" stato non ammesso");continue;}
+  if(!Number.isInteger(a.closed)||a.closed<a.opened||a.closed>a.due||a.closed>last){fail(a.id+" capitolo di risoluzione non valido");continue;}
+  const section=by.get(a.closed)||"";
+  const evidence=typeof a.evidence==="string"?a.evidence:"";
+  if(evidence.length<20||!section.includes(evidence)||!a.person||!evidence.includes(a.person)){fail(a.id+" evidenza narrativa nominativa assente");continue;}
+  if(a.kind==="investitura"){
+   const rite=[...section.matchAll(/<!--\s*rito:investitura:inizio\s*-->([\s\S]*?)<!--\s*rito:investitura:fine\s*-->/g)].some(m=>m[1].includes(evidence));
+   if(!rite||!/(?:conferì|concesse|ricevette|ottenne|fu\s+promossa|divenne)(?!\p{L})/iu.test(evidence)||!a.rank||!evidence.includes(a.rank)||/\b(?:non|ancora|futura|promessa|candidatura)\b/i.test(evidence))fail(a.id+" avanzamento effettivo non dimostrato");
+  }
+  if(a.kind==="iniziazione"&&!/(?:iniziata|divenne|accolse|rifiutò|fallì)/iu.test(evidence))fail(a.id+" esito non dimostrato");
+  if(a.kind==="celebrazione"&&(!a.rite||!section.includes("<!-- rito:"+a.rite+":inizio -->")))fail(a.id+" celebrazione mancante");
+  if(a.kind==="prova"&&!/(?:superò|fallì|superata|fallita|giudicò|decretò)/iu.test(evidence))fail(a.id+" giudizio mancante");
+  if(a.kind==="manifestazione"&&/(?:promette di|rinvia|rimanda|attende)/i.test(evidence))fail(a.id+" sviluppo soltanto promesso");
+ }
+ return errors;
+}
+
 // Controlli lessicali di completezza narrativa; non sostituiscono la revisione semantica.
 const RITES={
  corona:["Omaggio alla Corona",[/statua/i,/inno|coro|cant/i,/preghier|pregò/i]],
@@ -87,6 +128,7 @@ function validate(html,checkpoint,index,files,manifest){
  for(const [chapter,s] of by){if(chapter<manifest.startChapter)continue;for(const m of s.matchAll(/accetta in tuo nome il sacrificio di\s+([^\s<.,;:»]+)/gi)){if(!keys.has(chapter+":"+m[1]))fail("Invocazione senza evento nel registro: "+chapter+":"+m[1]);}}
  errors.push(...validateHomage(by,manifest));
  errors.push(...validateRites(by,manifest));
+ errors.push(...validateArcs(by,checkpoint,manifest));
  const sv=checkpoint.match(/\bSV(\d+(?:[,.]\d+)?)\/200/);
  const total=manifest.baseSV+manifest.events.reduce((sum,e)=>sum+e.sv,0);
  if(!sv||Math.abs(Number(sv[1].replace(",","."))-total)>1e-8)fail("SV checkpoint non coincide col registro: atteso "+total);
@@ -97,4 +139,4 @@ const fs=require("node:fs"), cp=require("node:child_process");
 const read=p=>fs.readFileSync(p,"utf8");
 const files=cp.execFileSync("git",["ls-files","-z"],{encoding:"utf8"}).split("\0").filter(Boolean);
 const errors=validate(read("stagione-iv-il-regno-del-caos.html"),read("04_CHECKPOINT.md"),read("INDICE_RITRATTI.md"),files,JSON.parse(read("VALIDAZIONE_STAGIONE_IV.json")));
-if(errors.length){console.error(errors.join("\n"));process.exitCode=1;}else{console.log("PASS: struttura, immagini, registro eventi, checkpoint e controlli liturgici");}
+if(errors.length){console.error(errors.join("\n"));process.exitCode=1;}else{console.log("PASS: struttura, immagini, registro eventi, checkpoint, controlli liturgici e scadenze narrative");}

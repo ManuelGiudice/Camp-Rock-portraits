@@ -153,5 +153,17 @@
     }
   ],
   "homageStartChapter": 163,
-  "riteStartChapter": 163
+  "riteStartChapter": 163,
+  "arcStartChapter": 172,
+  "arcs": [
+    {
+      "id": "fringilla-III",
+      "kind": "investitura",
+      "person": "Fringilla",
+      "rank": "III",
+      "opened": 159,
+      "due": 174,
+      "status": "open"
+    }
+  ]
 }
