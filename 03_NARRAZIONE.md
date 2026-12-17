@@ -101,3 +101,6 @@ Investitura Obara completata, rango III e alloggio privato, senza grazia automat
 
 ## Controllo autocritico prima del commit
 Ogni difformità concreta dal protocollo rilevata nell'autocritica va corretta nella bozza prima della pubblicazione, non soltanto segnalata nella valutazione finale. Verificare anche la dicitura nominativa dell'esito rituale, oltre ai controlli automatici. Correzione cap.104: esito nominativo allineato alla formula canonica non grafica; nessuna variazione di rango, SV o evento.
+
+## Verifica cap.106–108
+Prova Nate conclusa entro scadenza, grazia personale distinta e registrata. Lettera Elara consegnata, Geralt parte per borgo. Nymeria avanza senza dichiarare successo non verificato. Nessuna nuova prova introdotta. Mantenere priorità alle conseguenze delle scomparse, progressione Tyene/Fringilla e arco Vipera; nessuna chiusura artificiale.
