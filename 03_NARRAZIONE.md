@@ -128,3 +128,6 @@ Registro amministratore presentato, contestazione avviata con esito concreto e a
 
 ## Verifica cap.130–132
 Investitura Tyene conclusa, tre sorelle III. Ritorno Geralt compiuto, Lydia e Rience aggiornati, nessuna conoscenza trasferita indebitamente. Azmerys convoca sorelle e prepara fase decisiva Vipera senza imporre esito o anticipare contratto; prossimo sviluppo deve essere sostanziale, non altra allusione ripetitiva. Nessuna investitura arretrata o prova attiva. Recuperare conseguenze scomparse e avviso guarnigione.
+
+## Verifica cap.133–135
+Proposta eccezionale Vipera effettivamente formulata e rifiutata dalle tre sorelle, ritirata da Azmerys senza sanzione promessa; nessun esito identitario imposto, nessun rito o promozione. Avviso guarnigione completato, quattro scomparse riunite per confronto, domanda nominativa ricevuta da Sabrina e deferita a Connie: prossima risposta concreta, senza rinvii. Conservare autonomia delle fazioni, distinguere conoscenze effettive e sospetti. Nessuna variazione SV/ranghi.
