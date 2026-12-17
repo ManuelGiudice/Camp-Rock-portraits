@@ -49,13 +49,13 @@ Indice operativo unico della IV. 105 nuovi asset + 31 riutilizzabili; percorsi r
 | Personaggio | Rango corrente IV | Serva I | Media II–III | Alta IV–V |
 |---|---|---|---|---|
 | Lola | IV | `s4_lola_serva.webp` | `s4_lola_media.webp` | `s4_lola_alta.webp` |
-| Dana | I | `s4_dana_serva.webp` | `s4_dana_media.webp` | `s4_dana_alta.webp` |
+| Dana | II | `s4_dana_serva.webp` | `s4_dana_media.webp` | `s4_dana_alta.webp` |
 | Arya | II | `s4_arya_serva.webp` | `s4_arya_media.webp` | `s4_arya_alta.webp` |
 | Brienne | II | `s4_brienne_serva.webp` | `s4_brienne_media.webp` | `s4_brienne_alta.webp` |
 | Obara | II | `s4_obara_serva.webp` | `s4_obara_media.webp` | `s4_obara_alta.webp` |
 | Nymeria | I | `s4_nymeria_serva.webp` | `s4_nymeria_media.webp` | `s4_nymeria_alta.webp` |
 | Irri | I | `s4_irri_serva.webp` | `s4_irri_media.webp` | `s4_irri_alta.webp` |
-| Tyene | I | `s4_tyene_serva.webp` | `s4_tyene_media.webp` | `s4_tyene_alta.webp` |
+| Tyene | II | `s4_tyene_serva.webp` | `s4_tyene_media.webp` | `s4_tyene_alta.webp` |
 
 ### Eccezione Morticia
 

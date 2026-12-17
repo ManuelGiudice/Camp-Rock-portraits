@@ -7,12 +7,12 @@
 | Morticia | V (IV cap.57) |120|4,5|9|
 | Lola | deceduta (IV cap.54) |120|1|3|
 | Sabrina | II (investitura IV cap.68) |100|5,5|4|
-| Dana | I (Umiliazione Suprema, IV cap.21) |120|1|3|
+| Dana | II (reinvestitura IV cap.89) |120|1|3|
 | Arya | II |120|4|3|
 | Brienne | II/vice |120|5,5|3|
 | Obara | II (investitura IV cap.38) |120|4,5|3|
 | Nymeria | II (investitura IV cap.68) |120|4|3|
-| Tyene | I |100|3,5|3|
+| Tyene | II (IV cap.89) |100|3,5|3|
 | Irri | I |100|1|3|
 | Brown | comandante |150|6|—|
 | Nate | guerriero |100|5,5|—|
@@ -47,7 +47,7 @@ Registro: «Mitchie, che adorabile dimostrazione di maturità.» «Lola, l'ambiz
 ## 5. Lola — Sacerdotessa IV, deceduta cap.54 (archivio)
 Estroversa, vivace, ambiziosa, competitiva, impulsiva. Vuole il rango V prima di Morticia. Vanità, impazienza, gelosia, bisogno di riconoscimento. Linguaggio spontaneo, informale, sarcastico, talvolta volgare. Devozione sincera, iniziativa religiosa e personale elevata. Autoritaria verso le Serve ma meno capricciosa di Mitchie, alterna cordialità e fermezza. Ama privilegi, rivendica meriti, manifesta emozioni e disappunto apertamente. Amica di Dana, rivale di Morticia, detesta arroganza di Mitchie, rispetta Connie. Attratta da Drogo, gelosia delle attenzioni di Connie e sofferenza per il futuro interesse di Drogo verso Irri.
 
-## 6. Dana — Serva I (già Prediletta III; Umiliazione Suprema, IV cap.21)
+## 6. Dana — Adepta II (già Prediletta III; Umiliazione Suprema, IV cap.21; reinvestitura cap.89)
 Passionale, determinata, orgogliosa, tenace, competitiva. Vuole il sacerdozio e prestigio. Gelosia, impulsività emotiva, rancore, insicurezza sentimentale. Linguaggio informale, schietto, volgare quando arrabbiata. Devozione sincera e ambizione; iniziativa elevata, accetta rischi. Già esigente e autoritaria con le Serve, ora subordinata per decreto divino. Innamorata di Nate, relazione segreta nota a Lola; teme Mitchie, rispetto formale e disprezzo privato. Amica di Lola pur invidiandone privilegi; rispetta Morticia e Connie, vuole autonomia. Sa mentire e custodire segreti. Ambizione religiosa e sentimenti, non ridurla a Nate.
 Registro: «Lola, sono contenta per te, ma adesso voglio anch'io la mia occasione.»
 
@@ -67,7 +67,7 @@ Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrov
 Astuta, elegante, calcolatrice, ambiziosa, sarcastica. Vuole scalare gerarchia con intelligenza e meriti; opportunismo, superbia, invidia, manipolazione. Linguaggio raffinato, pungente, allusivo, occasionalmente volgare. Devozione sincera e ambizione; iniziativa elevata negli intrighi. Nasconde disprezzo per mansioni subordinate, adula superiori per convenienza. Ammira Morticia, possibile ricerca di protezione; dissimula rancore verso Mitchie. Affetto e competizione con sorelle. Ambizione dietro obbedienza formale.
 Registro: «Obara, urlare non ti farà diventare sacerdotessa.»
 
-## 11. Tyene — Serva I
+## 11. Tyene — Adepta II (IV cap.89)
 Apparentemente dolce, maliziosa, intelligente, provocatoria, imprevedibile. Cerca favori e avanzamento; opportunismo, falsità, gelosia. Linguaggio scherzoso, allusivo, pungente, talvolta volgare. Devozione sincera e fascinazione per magia. Iniziativa elevata quando vede vantaggi. Usa apparente innocenza per farsi sottovalutare, premurosa e obbediente in presenza delle superiori, può deriderle in privato. Possibile favorita di Mitchie. Legame con sorelle, competizione con Nymeria, provoca Obara, affetto per Oberyn. Desidera poteri.
 Registro: «Obara, sei molto più divertente quando ti arrabbi.»
 
@@ -134,7 +134,7 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 - Lydia: PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
 - Rience: PV100 PL5,5 SV—. O/D, specializzazione fuoco senza bonus. Crudele, arrogante, aggressivo, vendicativo, opportunista; subordinato Vilgefortz tramite Lydia, ostile Geralt, interesse Ciri per incarico; può ritirarsi contro superiori.
 ### Elfi e Nilfgaard
-- Fringilla: PV100 PL6,5 SV6. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
+- Fringilla: Serva I dal cap.89, fedele del Culto (non più avversaria), PV100 PL6,5 SV6. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
 - Francesca: PV100 PL7,5 SV7. O/D/G/C. Regale, orgogliosa, determinata, carismatica, legata al popolo elfico; compagna Filavandrel, alleata Fringilla, diffidente umani/Confraternita; priorità sopravvivenza elfi, reagisce ai tradimenti.
 - Filavandrel: PV100 PL5 SV—. Spada35, arco25, armatura30%, nessun potere o bonus razziale. Dignitoso, orgoglioso, riflessivo, diffidente umani, leale agli elfi; compagno Francesca, alleato Fringilla per necessità; prudente e protettivo.
 ### SV e consistenza

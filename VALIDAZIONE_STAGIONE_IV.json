@@ -62,6 +62,33 @@
       "sv": 1,
       "outcome": "Morticia sgozzò Ragna, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_nymeria_media.webp"
+    },
+    {
+      "chapter": 89,
+      "person": "Elyne",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_elyne_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia compì il sacrificio di Elyne ad Azmerys. Elyne morì.",
+      "rankPortrait": "s4_tyene_media.webp"
+    },
+    {
+      "chapter": 89,
+      "person": "Veyra",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_veyra_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia compì il sacrificio di Veyra ad Azmerys. Veyra morì.",
+      "rankPortrait": "s4_dana_media.webp"
+    },
+    {
+      "chapter": 89,
+      "person": "Lethiel",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_lethiel_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia compì il sacrificio di Lethiel ad Azmerys. Lethiel morì.",
+      "rankPortrait": "s4_fringilla_serva.png"
     }
   ]
 }
