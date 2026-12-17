@@ -95,3 +95,6 @@ Recuperati Rience e Lydia, sviluppate conseguenze delle tre scomparse con conosc
 
 ## Verifica progressione cap.100–102
 Azmerys avvia direttamente competizione III attraverso prove individuali sostanziali: Obara supera prova e investitura autorizzata, Nymeria ancora attiva; non anticipare promozione prima rito. Conservare diversità delle prove, nessun numero fisso di posti III introdotto. L'eredità della Vipera sviluppata con rapporto padre/figlie e competizione, non anticipare morte o contratto. Dare seguito all'investitura autorizzata e ai pendenti esterni senza comprimere scene; Nate entro giorno40.
+
+## Verifica cap.103–105
+Investitura Obara completata, rango III e alloggio privato, senza grazia automatica. Arco Vipera: padre vivo e legame sorelle in evoluzione. Resoconto Filavandrel concluso. Priorità prova Nate entro giorno40 e Nymeria, alternare fazioni e conseguenze delle scomparse, mantenere registro pendenti. Nessuna nuova prova introdotta.

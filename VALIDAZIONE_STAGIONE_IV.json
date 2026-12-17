@@ -89,6 +89,15 @@
       "sv": 1,
       "outcome": "Morticia sgozzò Lethiel, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_fringilla_serva.png"
+    },
+    {
+      "chapter": 104,
+      "person": "Avelda",
+      "officiant": "Obara",
+      "portrait": "s4_civile_avelda_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Obara sacrificò Avelda ad Azmerys. Avelda morì.",
+      "rankPortrait": "s4_obara_media.webp"
     }
   ]
 }
