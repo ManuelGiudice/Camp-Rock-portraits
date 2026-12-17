@@ -1,3 +1,21 @@
+// Controlli di regressione editoriale: non sostituiscono la lettura della bozza.
+function validateEditorial(by,manifest){
+ const errors=[];
+ for(const [ch,section] of by){
+  if(ch<163)continue;
+  const prose=section.replace(/<[^>]*>/g," ").replace(/\s+/g," ");
+  const forbidden=/(?:\bnarrativamente\b|\bfuori scena\b|\bcondizioni canoniche\b|\brequisiti canonici\b|\bbonus di combattimento\b|\bnon occorreva alcun sorteggio\b|\bnarrati qui\b|\bsenza inventare\b|\bcheckpoint\b|\bvalidatore\b|\bD100\b|\b(?:PV|PL|SV)\s*\d)/giu;
+  for(const m of prose.matchAll(forbidden))errors.push("Cap. "+ch+": metanarrazione: "+m[0]);
+ }
+ for(const e of manifest.events){
+  if(e.chapter<163)continue;
+  // Controllo dell'esito fittizio, non grafico, già registrato.
+  const expected=e.officiant+" sgozzò "+e.person+", sacrificandola ad Azmerys.";
+  if(e.outcome!==expected)errors.push("Cap. "+e.chapter+": dicitura esito non conforme");
+ }
+ return errors;
+}
+
 // Ingressi ordinari: la tentazione soprannaturale non equivale a conferimento del rango.
 function validateAdmissions(by,manifest){
  const errors=[];
@@ -147,6 +165,7 @@ function validate(html,checkpoint,index,files,manifest){
  errors.push(...validateRites(by,manifest));
  errors.push(...validateArcs(by,checkpoint,manifest));
  errors.push(...validateAdmissions(by,manifest));
+ errors.push(...validateEditorial(by,manifest));
  const sv=checkpoint.match(/\bSV(\d+(?:[,.]\d+)?)\/200/);
  const total=manifest.baseSV+manifest.events.reduce((sum,e)=>sum+e.sv,0);
  if(!sv||Math.abs(Number(sv[1].replace(",","."))-total)>1e-8)fail("SV checkpoint non coincide col registro: atteso "+total);
