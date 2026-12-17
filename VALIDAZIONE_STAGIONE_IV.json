@@ -150,6 +150,15 @@
       "portrait": "s4_sabrina_cerimoniale.png",
       "sv": 4,
       "outcome": "Morticia sgozzò Sabrina, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 174,
+      "person": "Milda",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_milda_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia sacrificò Milda ad Azmerys.",
+      "rankPortrait": "s4_fringilla_media.png"
     }
   ],
   "homageStartChapter": 163,
@@ -163,6 +172,16 @@
       "rank": "III",
       "opened": 159,
       "due": 174,
+      "status": "resolved",
+      "closed": 174,
+      "evidence": "Connie conferì a Fringilla il rango III di Prediletta."
+    },
+    {
+      "id": "philippa-visita-173",
+      "kind": "manifestazione",
+      "person": "Philippa",
+      "opened": 173,
+      "due": 179,
       "status": "open"
     }
   ]
