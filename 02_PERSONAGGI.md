@@ -191,3 +191,7 @@ Aggiornamento cap.141: Nymeria IV ottiene Marchio delle Tenebre, attacco magico3
 Sabrina, Adepta II, morta definitivamente nel Sacrificio Riparatore del giorno54 dopo il fallimento della prova Tissaia. Fuori roster operativo, nessuna resurrezione. Tissaia libera e non iniziata. Sede IV vacante.
 
 Aggiornamento correttivo cap.167: Ilyss deceduta definitivamente, Lydia iniziata al rango I, capacità invariate.
+
+
+## Preferenze di Azmerys — direttiva dal capitolo 175
+Azmerys predilige le maghe adulte ambiziose che aspirano a potere, prestigio e conoscenze proibite: vede nelle loro capacità e ambizioni un vantaggio per il Culto e dedica loro più attenzione, prove individuali, opportunità di avanzamento e possibili grazie. Priorità attuali: Fringilla e Lydia per la crescita interna, Yennefer per l'espansione. Morticia conserva il rilievo derivante dal suo rango e dalle sue capacità; Arya mantiene la priorità di sviluppo già approvata come guerriera e fedele, pur non essendo una maga. Dana e Irri passano in secondo piano rispetto alle priorità di Azmerys: conservano ranghi, capacità, relazioni, autonomia narrativa e responsabilità, senza retrocessioni o punizioni automatiche. La preferenza non garantisce successi, promozioni o immunità e non modifica i requisiti canonici, le scadenze o gli esiti delle prove. Mostrare questa disparità attraverso scelte, dialoghi e conseguenze concrete, evitando ripetizioni o esiti predeterminati. Nessun evento futuro considerato già avvenuto.
