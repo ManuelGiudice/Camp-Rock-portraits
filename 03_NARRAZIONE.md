@@ -128,15 +128,3 @@ Registro amministratore presentato, contestazione avviata con esito concreto e a
 
 ## Verifica cap.130–132
 Investitura Tyene conclusa, tre sorelle III. Ritorno Geralt compiuto, Lydia e Rience aggiornati, nessuna conoscenza trasferita indebitamente. Azmerys convoca sorelle e prepara fase decisiva Vipera senza imporre esito o anticipare contratto; prossimo sviluppo deve essere sostanziale, non altra allusione ripetitiva. Nessuna investitura arretrata o prova attiva. Recuperare conseguenze scomparse e avviso guarnigione.
-
-## Verifica cap.133–135
-Proposta eccezionale Vipera formulata, risposta non conclusiva e giudizio divino: candidature IV sospese e rappresentanza religiosa limitata. Nessun patto, rito o promozione. Arco aperto. Avviso guarnigione completato, quattro scomparse riunite per confronto, domanda nominativa ricevuta da Sabrina e deferita a Connie: prossima risposta concreta, senza rinvii. Conservare autonomia delle fazioni, distinguere conoscenze effettive e sospetti. Nessuna variazione SV/ranghi.
-
-## Verifica cap.136–138
-Prima domanda nominativa risolta con ammissione responsabilità, conseguenze effettive: sospensione scambio, famiglie informate, rapporto elfi-Culto deteriorato. Seconda domanda più specifica ricevuta: rispondere concretamente nel prossimo blocco, senza ulteriore rinvio. Lydia mantiene rifiuto; Rience nuovo incarico relativo alla minaccia esistente, non arco indipendente. Arya unica prova attiva, verifica giudizio autonomo alla prima occasione reale. Sabrina incarico conseguente alla scelta precedente, non nuova prova. Nessuna modifica SV, ranghi o poteri.
-
-## Revisione canonica 133–138
-Azmerys non tratta i propri decreti come suggerimenti: contestazioni e mancato adempimento hanno conseguenze narrative proporzionate. La condizione volontaria del patto eccezionale resta distinta da un ordine; nessun assenso inventato. Le tre sorelle mantengono III ma candidature sacerdotali sospese e rappresentanza religiosa subordinata a Connie, fino a nuovo decreto. La corruzione permanente e la devozione restano attive. Conservati cap.134,136–138 e tutte le conseguenze esterne. Prima di pubblicare ulteriori episodi verificare coerenza di autorità, condizioni e conseguenze.
-
-## Verifica cap.139–141
-Vipera conclusa con decisione definitiva e sanzione effettiva: tutte e tre II, escluse dalla successione IV corrente, patto estinto. Nessuna morte o promozione. Decisione narrativa: esito punitivo alternativo al patto mortale. Risposta Triss e lettera Fringilla consegnate, conseguenze formali esterne. Prova Arya conclusa, investitura III da celebrare prioritariamente. Nessun nuovo arco indipendente.
