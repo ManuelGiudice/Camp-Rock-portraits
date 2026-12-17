@@ -97,3 +97,5 @@ Giorno61 cap.172–174: riposo notte60–61 concluso, PV invariati. Omaggio Coro
 <!-- ARCHI:FINE -->
 
 Correzione approvata cap.167–168: Lydia iniziata regolarmente, Ilyss deceduta; Francesca e Filavandrel non conoscono ancora il destino di Ilyss. Totale corrente 138,5/200 SV. Tutti gli altri esiti confermati.
+
+Direttiva approvata dopo cap.174 (non evento): ranghi I–V illimitati, nessuna sede IV/V vacante in senso restrittivo; priorità prove Lydia, Fringilla, Arya entro blocco175–177 e sviluppo Yennefer; Philippa scadenza179 confermata. SV138,5/200, 16 fedeli vivi, prossimo175 invariato.

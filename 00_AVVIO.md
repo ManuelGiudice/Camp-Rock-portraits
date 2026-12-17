@@ -44,3 +44,6 @@ Conservare il sistema di navigazione della pagina Stagione IV: un collegamento #
 
 ## Collegamenti di lettura autonoma — correzione mobile
 Per ogni nuovo blocco pubblicare atomicamente anche `s4-lettura-N.html` (N = primo capitolo del blocco): documento HTML autonomo con gli stessi stili e soltanto le sezioni originali del nuovo blocco, senza capitoli precedenti e senza script o ancore necessarie per aprire il primo capitolo. Conservare percorsi relativi dei ritratti, indice e link alla pagina integrale. Verificare che il primo capitolo nella pagina autonoma coincida con N e che le sezioni coincidano esattamente con l'HTML validato. Fornire come link principale la pagina autonoma con parametro anti-cache, senza hash. La pagina integrale resta l'archivio canonico. In caso di correzioni retroattive aggiornare anche le pagine autonome interessate.
+
+
+Applicare la direttiva vigente dal capitolo 175 in 01_CANONE.md e 03_NARRAZIONE.md: ranghi I–V illimitati, prove Lydia/Fringilla/Arya e priorità Yennefer.
