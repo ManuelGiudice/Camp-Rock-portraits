@@ -119,3 +119,6 @@ Investitura Fringilla completata e registrata. Ricognizione recinto attuata, sco
 
 ## Verifica cap.121–123
 Rientro, comunicazione morte e onori funebri Oberyn completati; lutto sviluppato con reazioni distinte delle figlie, Connie e guerrieri. Nessun contratto Vipera anticipato. Prova Tyene rimane aperta, mansioni sospese durante lutto; Azmerys non concede grazia. Rapporti delle spedizioni consegnati, diario Irri acquisito. Alternare nei prossimi capitoli le conseguenze del lutto con Lydia/Rience, Elara e scomparse, senza nuove trame indipendenti né ripetizione del funerale.
+
+## Verifica cap.124–126
+Elara esercita autonomia e ottiene impegno concreto su registro, Rience avanza senza identificare Ciri. Cena sorelle conclusa, ripresa graduale mansioni; Azmerys conferma prova Tyene e richiede valutazione religiosa a Connie, non crea altra prova individuale né anticipa contratto Vipera. Fringilla/Sabrina alloggio assegnato e confronto produttivo. Prossime priorità: registro amministratore, valutazione Connie, prova Tyene alla prima occasione pertinente, conseguenze esterne delle scomparse e Lydia. Nessun rinvio artificiale o nuova indagine fine a se stessa.
