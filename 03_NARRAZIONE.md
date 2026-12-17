@@ -186,3 +186,7 @@ Connie, Regina del Culto, è l'autorità competente ad approvare, respingere o m
 
 ## Autorità sull'Offerta sacrificale alla Dea
 Qualunque membro può presentare la proposta; Connie, Regina del Culto, ha l'autorità di approvarla, respingerla o modificarne la decisione. Una revisione esplicita di Connie è distinta da un rinvio narrativo artificioso. La celebrazione definitivamente programmata resta vincolante per la sera stabilita. Restano invariati i protocolli e la discrezionalità divina sulle grazie. Nessuna modifica al checkpoint.
+
+
+## Precisazione permanente — omaggi di deferenza religiosa
+Nell'Omaggio alla Corona, all'alba, le fedeli a turno si inginocchiano e baciano i piedi dell'officiante. Nella Contesa della Vanità, dopo il verdetto di Azmerys e prima dell'inno conclusivo, la perdente si inginocchia e bacia i piedi della vincitrice. Entrambi sono gesti di deferenza gerarchica e religiosa non sessuale, da rappresentare sobriamente, senza erotizzazione. Non sostituire il gesto con la sola formula generica «omaggio simbolico». Applicazione prospettica, senza modifiche retroattive ai capitoli o al checkpoint.
