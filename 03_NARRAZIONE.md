@@ -83,3 +83,6 @@ Prima di ogni blocco verificare gli eventi maturi pendenti in ordine di anzianit
 
 ## Direttiva prevalente sul ritmo — dopo il cap.90
 Recuperare e completare le trame lasciate a metà, senza confondere questo obiettivo con accelerazione o compressione narrativa. Nessuna scadenza artificiale o numero fisso di capitoli per concludere archi o stagione. Ogni scena merita sviluppo completo, dialoghi diretti, caratterizzazione, conseguenze e protocolli rispettati. La percentuale di sviluppo misura qualità e avanzamento sostanziale delle trame affrontate, non velocità di chiusura. Una trama può restare aperta con valutazione elevata se procede coerentemente. Le direttive precedenti di accelerazione incompatibili sono superate.
+
+## Verifica di progressione cap.91–93
+Recuperati Elara (proprietà e autonomia), Drogo/Irri (chiarimento e incarico effettivo), fratture (testimonianza materiale anteriore alle manifestazioni). Non confondere gli archi aperti con obblighi immediatamente risolvibili; cena concordata, lettera Elara da consegnare e conseguenze Lethiel da mantenere in ordine di priorità. Nessuna anticipazione di esiti.
