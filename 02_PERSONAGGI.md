@@ -18,7 +18,7 @@
 | Nate | guerriero |100|5,5|—|
 | Sandor | guerriero |100|5,5|—|
 | Drogo | guerriero |100|6|—|
-| Oberyn | guerriero |100|5,5|—|
+| Oberyn | deceduto in battaglia IV cap.120 |0|5,5|—|
 | Jaime | guerriero |100|5,5|—|
 Valori iniziali approvati; 17 fedeli iniziali, 17 vivi dal cap.56 (11 donne e 6 uomini), Brienne contata una volta. Rango V Morticia dal cap.57; entrambi IV vacanti. Aumenti PL sono rivalutazioni delle capacità esistenti, non nuove grazie.
 ## Grazie e poteri
@@ -134,7 +134,7 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 - Lydia: PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
 - Rience: PV100 PL5,5 SV—. O/D, specializzazione fuoco senza bonus. Crudele, arrogante, aggressivo, vendicativo, opportunista; subordinato Vilgefortz tramite Lydia, ostile Geralt, interesse Ciri per incarico; può ritirarsi contro superiori.
 ### Elfi e Nilfgaard
-- Fringilla: Serva I dal cap.89, fedele del Culto (non più avversaria), PV100 PL6,5 SV6. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
+- Fringilla: Adepta II dal cap.118, fedele del Culto (non più avversaria), PV100 PL6,5 SV6. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
 - Francesca: PV100 PL7,5 SV7. O/D/G/C. Regale, orgogliosa, determinata, carismatica, legata al popolo elfico; compagna Filavandrel, alleata Fringilla, diffidente umani/Confraternita; priorità sopravvivenza elfi, reagisce ai tradimenti.
 - Filavandrel: PV100 PL5 SV—. Spada35, arco25, armatura30%, nessun potere o bonus razziale. Dignitoso, orgoglioso, riflessivo, diffidente umani, leale agli elfi; compagno Francesca, alleato Fringilla per necessità; prudente e protettivo.
 ### SV e consistenza
@@ -179,3 +179,5 @@ Kikimora PV150 PL5 SV non applicabile, forza/resistenza; Strige PV150 PL6, Elara
 
 ## Aggiornamento cap.68–69
 Sabrina e Nymeria Adepta II, alloggio condiviso, studio delle anomalie sotto Morticia; poteri e PV massimi invariati. Dana incaricata della ricostruzione delle testimonianze. Nessuna nuova grazia.
+
+Aggiornamento IV cap.118–120: Fringilla Adepta II, capacità preesistenti invariate. Oberyn deceduto definitivamente in battaglia cap.120, fuori roster operativo; nessuna resurrezione. Riferimenti alle sue relazioni nelle schede storiche sono conservati come passato.

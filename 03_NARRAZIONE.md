@@ -113,3 +113,6 @@ Investitura Nymeria completata; conseguenze Brena presso comunità artigiana da 
 
 ## Verifica cap.115–117
 Recuperate Lydia e Rience, tentazione attraverso fenomeno ambiguo senza accordo o guarigione; prova Fringilla conclusa e investitura autorizzata, da celebrare prioritariamente secondo canone. Comunicazione recinto conclusa, ricognizioni distinte autorizzate; preparato sviluppo Vipera senza predeterminare esito della prossima spedizione. Tyene prova ancora aperta; non aggiungere altre prove prima di svilupparla. Nessuna variazione SV o rango anticipata.
+
+## Verifica cap.118–120
+Investitura Fringilla completata e registrata. Ricognizione recinto attuata, scontro significativo e morte di Oberyn secondo arco Vipera approvato. Priorità al rientro, comunicazione ai familiari e lutto credibile, senza anticipare proposta divina o identità delle sorelle coinvolte. Nessun nuovo arco indipendente. Prova Tyene rimane aperta; non dimenticare fazioni esterne e conseguenze scomparse.

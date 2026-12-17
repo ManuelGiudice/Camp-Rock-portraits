@@ -107,6 +107,15 @@
       "sv": 1,
       "outcome": "Nymeria sgozzò Brena, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_nymeria_media.webp"
+    },
+    {
+      "chapter": 118,
+      "person": "Zahira",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_zahira_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Zahira, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_fringilla_media.png"
     }
   ]
 }
