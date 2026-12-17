@@ -1,3 +1,20 @@
+// Ingressi ordinari: la tentazione soprannaturale non equivale a conferimento del rango.
+function validateAdmissions(by,manifest){
+ const errors=[];
+ if(manifest.admissionStartChapter!==167||!Array.isArray(manifest.admissions))return ["Registro ingressi mancante"];
+ const seen=new Set();
+ for(const a of manifest.admissions){
+  const sec=by.get(a.chapter)||"";
+  if(!a.person||seen.has(a.person)){errors.push("Ingresso duplicato o senza nome");continue;}seen.add(a.person);
+  const event=manifest.events.find(e=>e.chapter===a.chapter&&e.person===a.offering&&e.rankPortrait===a.rankPortrait);
+  const scene=[...sec.matchAll(/<!--\s*rito:iniziazione:inizio\s*-->([\s\S]*?)<!--\s*rito:iniziazione:fine\s*-->/g)].find(m=>m[1].includes(a.evidence||""));
+  if(a.method!=="iniziazione"||!event||!scene||!a.evidence||!a.evidence.includes(a.person)||!/(?:iniziò|iniziata|iniziato)/iu.test(a.evidence)||!a.evidence.includes("rango I")||scene[1].indexOf(a.evidence)<=scene[1].indexOf(event.outcome)||scene[1].indexOf('src="'+a.rankPortrait+'"')<=scene[1].indexOf(a.evidence))errors.push("Ingresso "+a.person+": esito rituale o registro non valido");
+ }
+ if(!manifest.admissions.some(a=>a.person==="Lydia"&&a.chapter===167&&a.method==="iniziazione"))errors.push("Ingresso Lydia non registrato");
+ for(const [ch,sec] of by){if(ch<manifest.admissionStartChapter)continue;const prose=sec.replace(/<[^>]*>/g," ");if(/(?:accolse|entrò|ingress[oa]|divenne)[^.!?]{0,100}(?:Serva|rango I)[^.!?]{0,100}assoggettamento divino/iu.test(prose))errors.push("Cap. "+ch+": ingresso diretto al rango I da verificare");}
+ return errors;
+}
+
 // Gate prospettico degli impegni narrativi.
 const ARC_LIMITS={investitura:3,preparazione:3,iniziazione:3,manifestazione:6};
 function validateArcs(by,checkpoint,manifest){
@@ -129,6 +146,7 @@ function validate(html,checkpoint,index,files,manifest){
  errors.push(...validateHomage(by,manifest));
  errors.push(...validateRites(by,manifest));
  errors.push(...validateArcs(by,checkpoint,manifest));
+ errors.push(...validateAdmissions(by,manifest));
  const sv=checkpoint.match(/\bSV(\d+(?:[,.]\d+)?)\/200/);
  const total=manifest.baseSV+manifest.events.reduce((sum,e)=>sum+e.sv,0);
  if(!sv||Math.abs(Number(sv[1].replace(",","."))-total)>1e-8)fail("SV checkpoint non coincide col registro: atteso "+total);

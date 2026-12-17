@@ -131,7 +131,7 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 - Stregobor: PV100 PL6,5 SV—. O/D/C, illusioni narrative. Arrogante, conservatore, manipolatore, opportunista, diffidente verso elfi; rivalità Yennefer, conflitti Geralt, divergenze Tissaia; possibili accordi opportunistici.
 ### Vilgefortz
 - Vilgefortz: PV150 PL9 SV—. Bastone35, O/D/C. Ambizioso, spietato, manipolatore, carismatico, intelligente; legame Tissaia, Lydia/Rience subordinati, interesse strategico Ciri; persegue potere, possibili tradimenti. Più potente individualmente, nessuna immunità.
-- Lydia: Serva I del Culto dal cap.167 per assoggettamento divino diretto, PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
+- Lydia: Serva I del Culto dal cap.167 per iniziazione regolare, PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
 - Rience: PV100 PL5,5 SV—. O/D, specializzazione fuoco senza bonus. Crudele, arrogante, aggressivo, vendicativo, opportunista; subordinato Vilgefortz tramite Lydia, ostile Geralt, interesse Ciri per incarico; può ritirarsi contro superiori.
 ### Elfi e Nilfgaard
 - Fringilla: Prediletta III dal cap.174 (Adepta II dal cap.118), fedele del Culto (non più avversaria), PV100 PL6,5 SV6. Grazia personale Senso del Velo dal cap.168: percezione narrativa di fratture dimensionali attive nelle immediate vicinanze, nessun bonus combattimento. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
@@ -189,3 +189,5 @@ Aggiornamento cap.141: Nymeria IV ottiene Marchio delle Tenebre, attacco magico3
 
 ## Aggiornamento cap.153
 Sabrina, Adepta II, morta definitivamente nel Sacrificio Riparatore del giorno54 dopo il fallimento della prova Tissaia. Fuori roster operativo, nessuna resurrezione. Tissaia libera e non iniziata. Sede IV vacante.
+
+Aggiornamento correttivo cap.167: Ilyss deceduta definitivamente, Lydia iniziata al rango I, capacità invariate.

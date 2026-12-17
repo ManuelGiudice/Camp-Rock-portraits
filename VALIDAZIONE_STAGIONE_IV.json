@@ -152,6 +152,15 @@
       "outcome": "Morticia sgozzò Sabrina, sacrificandola ad Azmerys."
     },
     {
+      "chapter": 167,
+      "person": "Ilyss",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_ilyss_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia sacrificò Ilyss ad Azmerys.",
+      "rankPortrait": "s4_lydia_serva.png"
+    },
+    {
       "chapter": 174,
       "person": "Milda",
       "officiant": "Morticia",
@@ -183,6 +192,17 @@
       "opened": 173,
       "due": 179,
       "status": "open"
+    }
+  ],
+  "admissionStartChapter": 167,
+  "admissions": [
+    {
+      "chapter": 167,
+      "person": "Lydia",
+      "method": "iniziazione",
+      "offering": "Ilyss",
+      "rankPortrait": "s4_lydia_serva.png",
+      "evidence": "Morticia iniziò Lydia alla fede e Connie la accolse nel rango I di Serva."
     }
   ]
 }
