@@ -502,7 +502,34 @@
       "person": "Yennefer",
       "opened": 206,
       "due": 212,
+      "status": "resolved",
+      "closed": 212,
+      "evidence": "Yennefer vide la costellazione trasformarsi in una proiezione di Geralt davanti ad Azmerys; la manifestazione cessò senza che lei potesse riprodurla."
+    },
+    {
+      "id": "francesca-promessa-213",
+      "kind": "manifestazione",
+      "person": "Francesca",
+      "opened": 213,
+      "due": 219,
       "status": "open"
+    },
+    {
+      "id": "yennefer-geralt-212",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 212,
+      "due": 218,
+      "status": "open"
+    },
+    {
+      "id": "connie-ricognizione-213",
+      "kind": "prova",
+      "person": "Connie",
+      "opened": 213,
+      "due": 219,
+      "status": "open",
+      "condition": "Rapporto concreto sulla ricognizione entro tramonto82"
     }
   ],
   "admissionStartChapter": 167,
