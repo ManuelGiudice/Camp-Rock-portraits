@@ -6,7 +6,7 @@
 | Mitchie | VI |120|6|10|
 | Morticia | V (IV cap.57) |120|4,5|9|
 | Lola | deceduta (IV cap.54) |120|1|3|
-| Sabrina | II (investitura IV cap.68) |100|5,5|4|
+| Sabrina | deceduta definitivamente cap.153 |0|5,5|4|
 | Dana | I (seconda Umiliazione Suprema cap.200) |120|1|3|
 | Arya | III |120|4|3|
 | Brienne | II/vice |120|5,5|3|
@@ -211,3 +211,5 @@ Aggiornamento cap.194: Nymeria I, Marchio delle Tenebre e resistenza personale40
 Aggiornamento cap.196–198: Fringilla V, capacità e PV invariati, Jaime guardia, ricerca Velo; Mirena deceduta. Tyene I per rifiuto di offrire Nymeria, viva; privilegi revocati, nessuna grazia personale precedente, PV100 PL3,5 SV3 invariati. Nymeria I viva. Yennefer fenomeno demoniaco persistente, ricerche Aretuza, nessuna adesione.
 
 Aggiornamento cap.199–201: Dana I, servizio personale Mitchie, odio segreto verso Mitchie e gelosia Nate, grazia collettiva Corte conservata; Nymeria I servizio personale Morticia; Tyene e Irri I ordinarie. Dana vede bacio consensuale Mitchie/Nate dopo congedo, nessuna osservazione sessuale, coppia ignara. Yennefer verifica legame cristallo, nessun potere nuovo.
+
+Aggiornamento cap.202–204: Brienne PV88,5/120, Lydia PV80/100 dopo scontri, riposo notte75–76 da applicare; Rience illeso e libero, informato appartenenza Lydia non base. Cristallo Yennefer distrutto, ombra agisce autonomamente, nessuna capacità controllabile. Lydia prova IV assegnata, ancora III.

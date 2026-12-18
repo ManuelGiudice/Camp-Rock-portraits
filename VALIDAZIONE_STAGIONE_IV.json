@@ -450,7 +450,27 @@
       "person": "Yennefer",
       "opened": 201,
       "due": 207,
+      "status": "resolved",
+      "closed": 203,
+      "evidence": "Yennefer constatò che la manifestazione demoniaca aveva agito indipendentemente dal suo controllo, neutralizzando la creatura e lasciando il cristallo distrutto."
+    },
+    {
+      "id": "yennefer-incontro-203",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 203,
+      "due": 209,
       "status": "open"
+    },
+    {
+      "id": "lydia-prova-204",
+      "kind": "prova",
+      "person": "Lydia",
+      "opened": 204,
+      "due": 210,
+      "status": "open",
+      "condition": "Distinguere proiezione dimensionale autentica da illusione, cristalli recuperati, davanti a Morticia e Fringilla, entro tramonto77",
+      "reward": "Autorizzazione IV"
     }
   ],
   "admissionStartChapter": 167,
