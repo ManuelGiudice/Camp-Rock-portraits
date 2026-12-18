@@ -222,6 +222,14 @@
       "sv": 1,
       "outcome": "Fringilla sgozzò Ressa, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_lydia_alta.png"
+    },
+    {
+      "chapter": 215,
+      "person": "Liora",
+      "officiant": "Lydia",
+      "portrait": "file_00000000f5908243ae07273c717a1ca1.png",
+      "sv": 1,
+      "outcome": "Lydia sgozzò Liora, sacrificandola ad Azmerys."
     }
   ],
   "homageStartChapter": 163,
@@ -512,7 +520,9 @@
       "person": "Francesca",
       "opened": 213,
       "due": 219,
-      "status": "open"
+      "status": "resolved",
+      "closed": 215,
+      "evidence": "Francesca vide la frattura delle sorgenti richiudersi spontaneamente, ma nessuna garanzia di protezione permanente fu concessa."
     },
     {
       "id": "yennefer-geralt-212",
@@ -520,7 +530,9 @@
       "person": "Yennefer",
       "opened": 212,
       "due": 218,
-      "status": "open"
+      "status": "resolved",
+      "closed": 216,
+      "evidence": "Yennefer rifiutò davanti a Geralt la proposta di Azmerys di renderlo suo fedele, senza rinunciare alle ricerche sulla magia dimensionale."
     },
     {
       "id": "connie-ricognizione-213",
@@ -528,8 +540,18 @@
       "person": "Connie",
       "opened": 213,
       "due": 219,
-      "status": "open",
-      "condition": "Rapporto concreto sulla ricognizione entro tramonto82"
+      "status": "resolved",
+      "condition": "Rapporto concreto sulla ricognizione entro tramonto82",
+      "closed": 215,
+      "evidence": "Azmerys giudicò superata la prova di Connie: il rapporto sulla ricognizione era stato consegnato entro il termine."
+    },
+    {
+      "id": "francesca-udienza-215",
+      "kind": "manifestazione",
+      "person": "Francesca",
+      "opened": 215,
+      "due": 221,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
