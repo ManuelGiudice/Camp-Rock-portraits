@@ -201,3 +201,5 @@ Aggiornamento cap.180: Neris deceduta definitivamente; Fringilla IV, capacità i
 Aggiornamento cap.181–182: Lydia II, Arya III, poteri e PV invariati; Tilda e Orla decedute definitivamente.
 
 Aggiornamento cap.186: Lydia II ottiene Occhio dell'Inganno (percezione presenza illusioni magiche vicine, nessuna dissipazione automatica o lettura pensieri, nessun bonus combattimento); Jaime guardia personale Fringilla sotto comando Brown, rapporto Brienne invariato.
+
+Aggiornamento cap.187–189: Yennefer presenta ombra violetta soprannaturale persistente quando evoca Caos, primo segno di contaminazione demoniaca, nessuna adesione o capacità nuova, PV/PL invariati; origine ignota alla maga. Lydia autorizzata III, ancora II.

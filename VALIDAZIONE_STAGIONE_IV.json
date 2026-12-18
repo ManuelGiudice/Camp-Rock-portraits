@@ -311,7 +311,9 @@
       "person": "Yennefer",
       "opened": 185,
       "due": 191,
-      "status": "open"
+      "status": "resolved",
+      "closed": 187,
+      "evidence": "Yennefer aveva visitato il santuario e riportato con sé una manifestazione soprannaturale persistente, senza aderire alla fede."
     },
     {
       "id": "lydia-prova-186",
@@ -319,6 +321,25 @@
       "person": "Lydia",
       "opened": 186,
       "due": 189,
+      "status": "resolved",
+      "closed": 188,
+      "evidence": "Azmerys giudicò superata la prova di Lydia."
+    },
+    {
+      "id": "lydia-III-188",
+      "kind": "investitura",
+      "person": "Lydia",
+      "rank": "III",
+      "opened": 188,
+      "due": 191,
+      "status": "open"
+    },
+    {
+      "id": "yennefer-ombra-187",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 187,
+      "due": 193,
       "status": "open"
     }
   ],
