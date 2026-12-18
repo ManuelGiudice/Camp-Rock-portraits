@@ -429,6 +429,27 @@
       "person": "Yennefer",
       "opened": 198,
       "due": 204,
+      "status": "resolved",
+      "closed": 201,
+      "evidence": "Yennefer individuò nel cristallo un legame persistente con la dimensione di Azmerys, verificato davanti a Tissaia, senza riuscire a controllarlo."
+    },
+    {
+      "id": "dana-contesa-199",
+      "kind": "celebrazione",
+      "person": "Dana",
+      "rite": "vanita",
+      "opened": 199,
+      "due": 200,
+      "status": "resolved",
+      "closed": 200,
+      "evidence": "Azmerys pronunciò il verdetto a favore di Mitchie, proclamandola vincitrice. Dana si inginocchiò e baciò i piedi di Mitchie in segno di deferenza religiosa."
+    },
+    {
+      "id": "yennefer-cristallo-201",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 201,
+      "due": 207,
       "status": "open"
     }
   ],

@@ -234,3 +234,7 @@ Il favore crescente di Azmerys verso Fringilla e Lydia e il futuro arco Yennefer
 
 ## Direttiva dal capitolo 196 — ascesa Fringilla e dilemma Tyene
 Fringilla supera la prova e raggiunge V secondo autorizzazione e cerimonia, cap.196–197. Azmerys impone a Tyene il dilemma soprannaturale fra offerta di Nymeria e Umiliazione Suprema; Tyene rifiuta, Nymeria resta viva, Tyene retrocessa I cap.198. Conseguenze emotive e gerarchiche permanenti, rivalità fra Morticia e Fringilla, nessuna revoca di capacità naturali o corruzione religiosa; nessun automatismo per altre fedeli. Prosegue l'arco Yennefer.
+
+
+## Direttiva dal capitolo 199 — rivalità e servizio personale
+Dana perde la Contesa contro Mitchie e subisce seconda Umiliazione Suprema al cap.200, rango I e servizio personale ordinario di Mitchie, conservando Grazia della Corte e capacità naturali. Odio segreto verso Mitchie, fede religiosa conservata; conflitto con Nate senza automatismi. Nymeria I assegnata al servizio personale di Morticia, disciplina distinta dall'arroganza di Mitchie. Tyene e Irri I ordinarie. Rappresentare omaggi religiosi esclusivamente sobri e non sessualizzati, senza trasformarli in umiliazioni intime. Incontri adulti consensuali privati; Dana congedata scopre un bacio fra Mitchie e Nate, non assiste a rapporti intimi. Nessuna coercizione sessuale, osservazione voyeuristica o descrizione esplicita. Prosegue Yennefer.

@@ -7,7 +7,7 @@
 | Morticia | V (IV cap.57) |120|4,5|9|
 | Lola | deceduta (IV cap.54) |120|1|3|
 | Sabrina | II (investitura IV cap.68) |100|5,5|4|
-| Dana | II (reinvestitura IV cap.89) |120|1|3|
+| Dana | I (seconda Umiliazione Suprema cap.200) |120|1|3|
 | Arya | III |120|4|3|
 | Brienne | II/vice |120|5,5|3|
 | Obara | deceduta IV cap.135 |0|4,5|—|
@@ -47,7 +47,7 @@ Registro: «Mitchie, che adorabile dimostrazione di maturità.» «Lola, l'ambiz
 ## 5. Lola — Sacerdotessa IV, deceduta cap.54 (archivio)
 Estroversa, vivace, ambiziosa, competitiva, impulsiva. Vuole il rango V prima di Morticia. Vanità, impazienza, gelosia, bisogno di riconoscimento. Linguaggio spontaneo, informale, sarcastico, talvolta volgare. Devozione sincera, iniziativa religiosa e personale elevata. Autoritaria verso le Serve ma meno capricciosa di Mitchie, alterna cordialità e fermezza. Ama privilegi, rivendica meriti, manifesta emozioni e disappunto apertamente. Amica di Dana, rivale di Morticia, detesta arroganza di Mitchie, rispetta Connie. Attratta da Drogo, gelosia delle attenzioni di Connie e sofferenza per il futuro interesse di Drogo verso Irri.
 
-## 6. Dana — Adepta II (già Prediletta III; Umiliazione Suprema, IV cap.21; reinvestitura cap.89)
+## 6. Dana — Serva I dal cap.200 (seconda Umiliazione Suprema)
 Passionale, determinata, orgogliosa, tenace, competitiva. Vuole il sacerdozio e prestigio. Gelosia, impulsività emotiva, rancore, insicurezza sentimentale. Linguaggio informale, schietto, volgare quando arrabbiata. Devozione sincera e ambizione; iniziativa elevata, accetta rischi. Già esigente e autoritaria con le Serve, ora subordinata per decreto divino. Innamorata di Nate, relazione segreta nota a Lola; teme Mitchie, rispetto formale e disprezzo privato. Amica di Lola pur invidiandone privilegi; rispetta Morticia e Connie, vuole autonomia. Sa mentire e custodire segreti. Ambizione religiosa e sentimenti, non ridurla a Nate.
 Registro: «Lola, sono contenta per te, ma adesso voglio anch'io la mia occasione.»
 
@@ -209,3 +209,5 @@ Aggiornamento cap.190–192: Asha deceduta definitivamente; Lydia III, capacità
 Aggiornamento cap.194: Nymeria I, Marchio delle Tenebre e resistenza personale40% revocati, Grazia Corte collettiva25% conservata, PV120 PL4 SV4 invariati, dormitorio, privilegi IV revocati. Oberyn e Obara deceduti, nessun ruolo operativo. Tyene III, Dana II, Irri I invariati.
 
 Aggiornamento cap.196–198: Fringilla V, capacità e PV invariati, Jaime guardia, ricerca Velo; Mirena deceduta. Tyene I per rifiuto di offrire Nymeria, viva; privilegi revocati, nessuna grazia personale precedente, PV100 PL3,5 SV3 invariati. Nymeria I viva. Yennefer fenomeno demoniaco persistente, ricerche Aretuza, nessuna adesione.
+
+Aggiornamento cap.199–201: Dana I, servizio personale Mitchie, odio segreto verso Mitchie e gelosia Nate, grazia collettiva Corte conservata; Nymeria I servizio personale Morticia; Tyene e Irri I ordinarie. Dana vede bacio consensuale Mitchie/Nate dopo congedo, nessuna osservazione sessuale, coppia ignara. Yennefer verifica legame cristallo, nessun potere nuovo.
