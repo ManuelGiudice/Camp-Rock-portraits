@@ -239,6 +239,15 @@
       "sv": 1,
       "outcome": "Fringilla sgozzò Nellaia, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_francesca_serva.png"
+    },
+    {
+      "chapter": 224,
+      "person": "Aelirwen",
+      "officiant": "Francesca",
+      "portrait": "s4_civile_aelirwen_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Francesca sgozzò Aelirwen, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_francesca_media.png"
     }
   ],
   "homageStartChapter": 163,
@@ -591,8 +600,43 @@
       "person": "Fringilla",
       "opened": 222,
       "due": 228,
-      "status": "open",
-      "condition": "Proposta concreta sulla relazione religiosa con gli elfi entro tramonto86"
+      "status": "resolved",
+      "condition": "Proposta concreta sulla relazione religiosa con gli elfi entro tramonto86",
+      "closed": 225,
+      "evidence": "Azmerys giudicò superata la prova di Fringilla."
+    },
+    {
+      "id": "francesca-prova-223",
+      "kind": "prova",
+      "person": "Francesca",
+      "opened": 223,
+      "due": 224,
+      "status": "resolved",
+      "closed": 224,
+      "evidence": "Azmerys giudicò superata la prova di Francesca.",
+      "condition": "Condurre personalmente Aelirwen al tempio e compiere l'offerta richiesta entro la sera84",
+      "reward": "Accesso alle terre fertili e rango II, servizio Fringilla confermato"
+    },
+    {
+      "id": "francesca-II-223",
+      "kind": "investitura",
+      "person": "Francesca",
+      "rank": "II",
+      "opened": 223,
+      "due": 225,
+      "status": "resolved",
+      "closed": 224,
+      "evidence": "Connie conferì a Francesca il rango II di Adepta."
+    },
+    {
+      "id": "francesca-terre-223",
+      "kind": "manifestazione",
+      "person": "Francesca",
+      "opened": 223,
+      "due": 225,
+      "status": "resolved",
+      "closed": 225,
+      "evidence": "Francesca aveva raggiunto l'accampamento con Fringilla. Guidati dagli esploratori, attraversarono le colline fino a una vallata di terra scura, acqua corrente e vecchi terrazzamenti."
     }
   ],
   "admissionStartChapter": 167,

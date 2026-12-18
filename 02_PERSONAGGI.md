@@ -241,3 +241,7 @@ Aggiornamento cap.214–216: tutti fedeli PV massimi; Liora deceduta; Lydia IV p
 Aggiornamento cap.217–219: Francesca esterna PV100/100 dopo cura, Filavandrel illeso; Dana conosce scelta sentimentale Nate; tutti fedeli PV massimi, nessuna variazione rango o guardie.
 
 Aggiornamento cap.220–222: Francesca fedele I dal221, PV100 PL7,5 SV7, O/D/G/C, Serva personale Fringilla, ritratto s4_francesca_serva.png; nessuna grazia. Filavandrel libero e guida temporanea elfi, nessuna conversione collettiva. Nellaia deceduta definitivamente. 17 fedeli vivi.
+
+
+## Aggiornamento cap.223–225
+Francesca Adepta II dal224, PV100 PL7,5 SV7 e O/D/G/C invariati; nessuna grazia. Continua al servizio personale di Fringilla per disposizione divina esplicita, anche dopo l'avanzamento, con alloggio condiviso del rango II. Aelirwen, erborista elfica adulta di 36 anni, profuga, curava le famiglie e custodiva semi per una nuova dimora; conosceva Francesca da anni. Nuova identità, non Lethiel; deceduta definitivamente al224. Filavandrel libero, guida civile elfi, avvia trasferimento verso valle fertile; nessuna conversione collettiva. 17 fedeli vivi.

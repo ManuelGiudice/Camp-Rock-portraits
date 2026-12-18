@@ -157,3 +157,7 @@ Totale 136 percorsi distinti. Presenza verificata nell'albero del repository; as
 
 ### Aggiornamento visivo — 17 dicembre 2026
 Aggiornate le quattro varianti di Sabrina (I, II–III, IV–V, cerimoniale) e tre di Morticia (I, V, cerimoniale), mantenendo i percorsi ufficiali. Sabrina standard e Morticia II–IV conservano temporaneamente le versioni precedenti. Nessuna modifica narrativa o di rango.
+
+
+### Alias visivo approvato per Aelirwen
+`s4_civile_aelirwen_cerimoniale.webp` — ritratto cerimoniale elfico esistente riutilizzato per nuova identità Aelirwen su richiesta dell'utente; stesso blob di Lethiel, nuovo percorso, nessuna resurrezione o sostituzione di immagini precedenti. 137 percorsi indicizzati, 136 immagini originarie distinte; un alias, nessuna nuova generazione.
