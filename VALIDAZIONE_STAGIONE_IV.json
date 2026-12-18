@@ -213,6 +213,15 @@
       "sv": 1,
       "outcome": "Morticia sgozzò Mirena, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_fringilla_alta.png"
+    },
+    {
+      "chapter": 209,
+      "person": "Ressa",
+      "officiant": "Fringilla",
+      "portrait": "file_00000000d5a881f4bbec5e287cb9b8e3.png",
+      "sv": 1,
+      "outcome": "Fringilla sgozzò Ressa, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_lydia_alta.png"
     }
   ],
   "homageStartChapter": 163,
@@ -483,7 +492,9 @@
       "rank": "IV",
       "opened": 207,
       "due": 210,
-      "status": "open"
+      "status": "resolved",
+      "closed": 209,
+      "evidence": "Connie conferì a Lydia il rango IV di Sacerdotessa."
     },
     {
       "id": "yennefer-stelle-206",
