@@ -195,6 +195,15 @@
       "sv": 1,
       "outcome": "Morticia sgozzò Orla, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_arya_media.webp"
+    },
+    {
+      "chapter": 191,
+      "person": "Asha",
+      "officiant": "Fringilla",
+      "portrait": "file_000000001f5481f4869835d67c2b12dc.png",
+      "sv": 1,
+      "outcome": "Fringilla sgozzò Asha, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_lydia_media.png"
     }
   ],
   "homageStartChapter": 163,
@@ -332,7 +341,9 @@
       "rank": "III",
       "opened": 188,
       "due": 191,
-      "status": "open"
+      "status": "resolved",
+      "closed": 191,
+      "evidence": "Connie conferì a Lydia il rango III di Prediletta."
     },
     {
       "id": "yennefer-ombra-187",
@@ -340,6 +351,26 @@
       "person": "Yennefer",
       "opened": 187,
       "due": 193,
+      "status": "resolved",
+      "closed": 192,
+      "evidence": "Yennefer riconobbe nell'ombra una manifestazione della dimensione di Azmerys e rifiutò di attribuirla al Caos ordinario."
+    },
+    {
+      "id": "fringilla-prova-192",
+      "kind": "prova",
+      "person": "Fringilla",
+      "opened": 192,
+      "due": 198,
+      "status": "open",
+      "condition": "Dimostrare davanti a Morticia una proprietà distinta dei due frammenti entro sera giorno71",
+      "reward": "Autorizzazione candidatura V"
+    },
+    {
+      "id": "yennefer-visione-192",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 192,
+      "due": 198,
       "status": "open"
     }
   ],
