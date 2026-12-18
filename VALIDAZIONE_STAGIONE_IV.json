@@ -230,6 +230,15 @@
       "portrait": "file_00000000f5908243ae07273c717a1ca1.png",
       "sv": 1,
       "outcome": "Lydia sgozzò Liora, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 221,
+      "person": "Nellaia",
+      "officiant": "Fringilla",
+      "portrait": "file_000000001a74821083cc54c9615b1d36.png",
+      "sv": 1,
+      "outcome": "Fringilla sgozzò Nellaia, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_francesca_serva.png"
     }
   ],
   "homageStartChapter": 163,
@@ -561,7 +570,29 @@
       "person": "Francesca",
       "opened": 219,
       "due": 225,
-      "status": "open"
+      "status": "resolved",
+      "closed": 220,
+      "evidence": "Francesca accettò la proposta di Azmerys e dichiarò di voler aderire alla sua fede per ottenere la promessa rinascita elfica."
+    },
+    {
+      "id": "francesca-I-220",
+      "kind": "iniziazione",
+      "person": "Francesca",
+      "rank": "I",
+      "opened": 220,
+      "due": 223,
+      "status": "resolved",
+      "closed": 221,
+      "evidence": "Fringilla iniziò Francesca alla fede e Connie la accolse nel rango I di Serva."
+    },
+    {
+      "id": "fringilla-elfi-222",
+      "kind": "prova",
+      "person": "Fringilla",
+      "opened": 222,
+      "due": 228,
+      "status": "open",
+      "condition": "Proposta concreta sulla relazione religiosa con gli elfi entro tramonto86"
     }
   ],
   "admissionStartChapter": 167,
@@ -573,6 +604,14 @@
       "offering": "Ilyss",
       "rankPortrait": "s4_lydia_serva.png",
       "evidence": "Morticia iniziò Lydia alla fede e Connie la accolse nel rango I di Serva."
+    },
+    {
+      "chapter": 221,
+      "person": "Francesca",
+      "method": "iniziazione",
+      "offering": "Nellaia",
+      "rankPortrait": "s4_francesca_serva.png",
+      "evidence": "Fringilla iniziò Francesca alla fede e Connie la accolse nel rango I di Serva."
     }
   ]
 }

@@ -239,3 +239,5 @@ Mitchie ostenta Nate e Dana; Dana furiosa per il legame sentimentale di Nate con
 Aggiornamento cap.214–216: tutti fedeli PV massimi; Liora deceduta; Lydia IV prima celebrazione officiata, nessuna grazia. Francesca e Yennefer esterne; Geralt libero e illeso. Nessuna modifica alle assegnazioni.
 
 Aggiornamento cap.217–219: Francesca esterna PV100/100 dopo cura, Filavandrel illeso; Dana conosce scelta sentimentale Nate; tutti fedeli PV massimi, nessuna variazione rango o guardie.
+
+Aggiornamento cap.220–222: Francesca fedele I dal221, PV100 PL7,5 SV7, O/D/G/C, Serva personale Fringilla, ritratto s4_francesca_serva.png; nessuna grazia. Filavandrel libero e guida temporanea elfi, nessuna conversione collettiva. Nellaia deceduta definitivamente. 17 fedeli vivi.
