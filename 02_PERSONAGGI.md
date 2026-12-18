@@ -47,7 +47,7 @@ Registro: «Mitchie, che adorabile dimostrazione di maturità.» «Lola, l'ambiz
 ## 5. Lola — Sacerdotessa IV, deceduta cap.54 (archivio)
 Estroversa, vivace, ambiziosa, competitiva, impulsiva. Vuole il rango V prima di Morticia. Vanità, impazienza, gelosia, bisogno di riconoscimento. Linguaggio spontaneo, informale, sarcastico, talvolta volgare. Devozione sincera, iniziativa religiosa e personale elevata. Autoritaria verso le Serve ma meno capricciosa di Mitchie, alterna cordialità e fermezza. Ama privilegi, rivendica meriti, manifesta emozioni e disappunto apertamente. Amica di Dana, rivale di Morticia, detesta arroganza di Mitchie, rispetta Connie. Attratta da Drogo, gelosia delle attenzioni di Connie e sofferenza per il futuro interesse di Drogo verso Irri.
 
-## 6. Dana — Serva I dal cap.200 (seconda Umiliazione Suprema)
+## 6. Dana — deceduta definitivamente al cap.229 (scheda storica, già Serva I dal cap.200)
 Passionale, determinata, orgogliosa, tenace, competitiva. Vuole il sacerdozio e prestigio. Gelosia, impulsività emotiva, rancore, insicurezza sentimentale. Linguaggio informale, schietto, volgare quando arrabbiata. Devozione sincera e ambizione; iniziativa elevata, accetta rischi. Già esigente e autoritaria con le Serve, ora subordinata per decreto divino. Innamorata di Nate, relazione segreta nota a Lola; teme Mitchie, rispetto formale e disprezzo privato. Amica di Lola pur invidiandone privilegi; rispetta Morticia e Connie, vuole autonomia. Sa mentire e custodire segreti. Ambizione religiosa e sentimenti, non ridurla a Nate.
 Registro: «Lola, sono contenta per te, ma adesso voglio anch'io la mia occasione.»
 
@@ -245,3 +245,7 @@ Aggiornamento cap.220–222: Francesca fedele I dal221, PV100 PL7,5 SV7, O/D/G/C
 
 ## Aggiornamento cap.223–225
 Francesca Adepta II dal224, PV100 PL7,5 SV7 e O/D/G/C invariati; nessuna grazia. Continua al servizio personale di Fringilla per disposizione divina esplicita, anche dopo l'avanzamento, con alloggio condiviso del rango II. Aelirwen, erborista elfica adulta di 36 anni, profuga, curava le famiglie e custodiva semi per una nuova dimora; conosceva Francesca da anni. Nuova identità, non Lethiel; deceduta definitivamente al224. Filavandrel libero, guida civile elfi, avvia trasferimento verso valle fertile; nessuna conversione collettiva. 17 fedeli vivi.
+
+
+## Aggiornamento cap.227–229
+Dana deceduta definitivamente al229 (+3 SV), nessun ruolo operativo o sostituzione automatica; servizio personale Mitchie vacante. Mitchie VI riceve Grazia del Dominio delle Sfere permanente esclusiva, PV120 PL6 invariati, limiti in 01; portale verso biblioteca aperto e chiuso al229. Connie, Morticia, Fringilla rinunciano, Tyene, Nymeria, Francesca vive con ranghi e incarichi invariati. Nate in lutto, rapporto Mitchie teso ma non dichiarato concluso; nessun ritorno sentimentale con Dana. Irri, Tyene, Nymeria in lutto. Lydia IV vince Contesa sera85 senza potere o rango nuovo. Tutti superstiti PV massimi, 16 fedeli vivi. Tissaia informata della risonanza di Ciri, Triss non conosce il legame con Ciri; nessuna nuova adesione o capacità. Giorno86 notte.

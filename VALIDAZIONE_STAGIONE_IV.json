@@ -248,6 +248,14 @@
       "sv": 1,
       "outcome": "Francesca sgozzò Aelirwen, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_francesca_media.png"
+    },
+    {
+      "chapter": 229,
+      "person": "Dana",
+      "officiant": "Mitchie",
+      "portrait": "portraits/stagione-iii/cerimoniali/dana.png",
+      "sv": 3,
+      "outcome": "Mitchie sgozzò Dana, sacrificandola ad Azmerys."
     }
   ],
   "homageStartChapter": 163,
@@ -644,8 +652,43 @@
       "person": "Azmerys",
       "opened": 226,
       "due": 228,
-      "status": "open",
-      "condition": "Udienza pomeriggio giorno86: risposte definitive di Connie, Mitchie, Morticia e Fringilla; Azmerys decide l'unica eventuale beneficiaria. Prima della decisione nessuna offerta autorizzata, nessun patto accettato. Suppliche e confronti privati nel frattempo."
+      "status": "resolved",
+      "condition": "Udienza pomeriggio giorno86: risposte definitive di Connie, Mitchie, Morticia e Fringilla; Azmerys decide l'unica eventuale beneficiaria. Prima della decisione nessuna offerta autorizzata, nessun patto accettato. Suppliche e confronti privati nel frattempo.",
+      "closed": 228,
+      "evidence": "Azmerys scelse Mitchie come unica destinataria del patto del Dominio delle Sfere."
+    },
+    {
+      "id": "mitchie-dominio-prova-228",
+      "kind": "prova",
+      "person": "Mitchie",
+      "opened": 228,
+      "due": 229,
+      "status": "resolved",
+      "closed": 229,
+      "evidence": "Azmerys giudicò superata la prova di Mitchie.",
+      "condition": "Offerta personale di Dana sera86",
+      "reward": "Dominio delle Sfere secondo limiti approvati"
+    },
+    {
+      "id": "mitchie-dominio-celebrazione-228",
+      "kind": "celebrazione",
+      "person": "Dana",
+      "rite": "offerta",
+      "opened": 228,
+      "due": 229,
+      "status": "resolved",
+      "closed": 229,
+      "evidence": "Mitchie sgozzò Dana, sacrificandola ad Azmerys."
+    },
+    {
+      "id": "mitchie-dominio-grazia-228",
+      "kind": "manifestazione",
+      "person": "Mitchie",
+      "opened": 228,
+      "due": 229,
+      "status": "resolved",
+      "closed": 229,
+      "evidence": "Azmerys conferì a Mitchie la Grazia del Dominio delle Sfere."
     }
   ],
   "admissionStartChapter": 167,
