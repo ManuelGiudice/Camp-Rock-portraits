@@ -460,7 +460,9 @@
       "person": "Yennefer",
       "opened": 203,
       "due": 209,
-      "status": "open"
+      "status": "resolved",
+      "closed": 206,
+      "evidence": "Yennefer incontrò nuovamente Azmerys e ottenne una manifestazione osservabile davanti a Tissaia, senza accettare alcun patto né aderire alla fede."
     },
     {
       "id": "lydia-prova-204",
@@ -468,9 +470,28 @@
       "person": "Lydia",
       "opened": 204,
       "due": 210,
-      "status": "open",
+      "status": "resolved",
       "condition": "Distinguere proiezione dimensionale autentica da illusione, cristalli recuperati, davanti a Morticia e Fringilla, entro tramonto77",
-      "reward": "Autorizzazione IV"
+      "reward": "Autorizzazione IV",
+      "closed": 207,
+      "evidence": "Azmerys giudicò superata la prova di Lydia e autorizzò il suo avanzamento al rango IV."
+    },
+    {
+      "id": "lydia-IV-207",
+      "kind": "investitura",
+      "person": "Lydia",
+      "rank": "IV",
+      "opened": 207,
+      "due": 210,
+      "status": "open"
+    },
+    {
+      "id": "yennefer-stelle-206",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 206,
+      "due": 212,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
