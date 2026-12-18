@@ -372,6 +372,19 @@
       "opened": 192,
       "due": 198,
       "status": "open"
+    },
+    {
+      "id": "nymeria-prova-193",
+      "kind": "prova",
+      "person": "Nymeria",
+      "opened": 193,
+      "due": 194,
+      "status": "resolved",
+      "closed": 194,
+      "evidence": "Azmerys giudicò fallita la prova di Nymeria.",
+      "condition": "Spegnere sole nero divino con Marchio delle Tenebre entro tramonto70; prova deliberatamente impossibile",
+      "reward": "Grazia a discrezione divina",
+      "consequence": "Umiliazione Suprema, eseguita cap.194"
     }
   ],
   "admissionStartChapter": 167,

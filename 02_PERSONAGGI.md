@@ -11,7 +11,7 @@
 | Arya | III |120|4|3|
 | Brienne | II/vice |120|5,5|3|
 | Obara | deceduta IV cap.135 |0|4,5|—|
-| Nymeria | IV (investitura IV cap.135) |120|4|4|
+| Nymeria | I (Umiliazione Suprema cap.194) |120|4|4|
 | Tyene | III (investitura IV cap.130) |100|3,5|3|
 | Irri | I |100|1|3|
 | Brown | comandante |150|6|—|
@@ -63,7 +63,7 @@ Registro: «Non mi interessa essere riverita. Mi interessa essere rispettata.»
 Aggressiva, orgogliosa, combattiva, irascibile; vuole avanzare ulteriormente nella gerarchia. Impulsività, impazienza, disprezzo difficile da nascondere. Linguaggio brusco, provocatorio, frequentemente volgare. Devozione sincera, insofferenza gerarchica. Iniziativa elevata nelle prove di coraggio e forza. Detesta mansioni domestiche e arroganza di Mitchie; dal cap.38 Adepta, dal cap.39 incaricata dell'addestramento delle fedeli interessate alla difesa. Legame con Nymeria e Tyene, competizione per promozione; rispetta Oberyn e capacità di Arya e Brienne. Orgoglio ferito e volontà di riscatto.
 Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrovo a lavare pavimenti.»
 
-## 10. Nymeria — Sacerdotessa IV dal cap.135
+## 10. Nymeria — Serva I dal cap.194 (già Sacerdotessa IV dal cap.135)
 Astuta, elegante, calcolatrice, ambiziosa, sarcastica. Vuole scalare gerarchia con intelligenza e meriti; opportunismo, superbia, invidia, manipolazione. Linguaggio raffinato, pungente, allusivo, occasionalmente volgare. Devozione sincera e ambizione; iniziativa elevata negli intrighi. Nasconde disprezzo per mansioni subordinate, adula superiori per convenienza. Ammira Morticia, possibile ricerca di protezione; dissimula rancore verso Mitchie. Affetto e competizione con sorelle. Ambizione dietro obbedienza formale.
 Registro: «Obara, urlare non ti farà diventare sacerdotessa.»
 
@@ -91,7 +91,7 @@ Registro: «Un'altra riunione? Preferirei farmi prendere a calci da un cavallo.�
 Dominante, orgoglioso, passionale, impetuoso, coraggioso. Vuole essere guerriero più temibile; possessività, impulsività, gelosia, insofferenza alla sconfitta. Linguaggio diretto, rude, essenziale, autoritario; niente dialoghi in dothraki. Devozione assoluta tramite forza e imprese, iniziativa molto elevata in battaglia. Conserva lutto Daenerys. Attratto da Lola, svilupperà interesse per Irri (Lola ne soffrirà), possibile reciprocità delle attenzioni di Connie. Indipendenza nonostante incarico di guardia; rispetta Brown, rivali militari, apprezza coraggio Brienne e irriverenza Sandor.
 Registro: «Lola, sono la tua guardia. Non sono un tuo possedimento.»
 
-## 17. Oberyn Martell — Guerriero
+## 17. Oberyn Martell — deceduto definitivamente cap.120 (scheda storica)
 Carismatico, passionale, provocatorio, intelligente, audace. Vuole distinguersi combattendo e godere dei privilegi; superbia, edonismo, imprudenza, provocazioni. Linguaggio elegante, ironico, malizioso, talvolta volgare. Devozione sincera e fascinazione per Azmerys. Iniziativa militare e personale elevata. Ricorda Ellaria, affetto paterno per Obara, Nymeria, Tyene; le incoraggia a migliorare posizione. Consapevole del fascino, possibile relazione con Connie. Ama vino, lusso, corteggiamento, piaceri; provoca Sandor e Drogo. Rispetta Brown ma indipendente.
 Registro: «Obara, la rabbia è utile. Ma soltanto quando sai dove indirizzarla.»
 
@@ -205,3 +205,5 @@ Aggiornamento cap.186: Lydia II ottiene Occhio dell'Inganno (percezione presenza
 Aggiornamento cap.187–189: Yennefer presenta ombra violetta soprannaturale persistente quando evoca Caos, primo segno di contaminazione demoniaca, nessuna adesione o capacità nuova, PV/PL invariati; origine ignota alla maga. Lydia autorizzata III, ancora II.
 
 Aggiornamento cap.190–192: Asha deceduta definitivamente; Lydia III, capacità invariate; Yennefer riconosce origine dimensionale ombra, nessuna adesione; Fringilla prova V assegnata.
+
+Aggiornamento cap.194: Nymeria I, Marchio delle Tenebre e resistenza personale40% revocati, Grazia Corte collettiva25% conservata, PV120 PL4 SV4 invariati, dormitorio, privilegi IV revocati. Oberyn e Obara deceduti, nessun ruolo operativo. Tyene III, Dana II, Irri I invariati.
