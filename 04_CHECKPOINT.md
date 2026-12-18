@@ -177,7 +177,7 @@ Giorni83–84 cap.220–222: Azmerys promette Francesca regno, sicurezza Filavan
 
 Giorni84–85 cap.223–225: Francesca chiede terre fertili, Azmerys impone prova personale, accettata; Connie approva investitura sera84, Fringilla officia e Connie presiede/conferisce, eccezione autorizzata dall'utente per atto personale di Francesca. Aelirwen, erborista elfica adulta 36 anni, condotta personalmente al tempio da Francesca, sacrificata cap224, +1 SV, morta definitivamente; nuova identità, ritratto elfico storico riutilizzato con alias separato. Francesca II dal224, PV100 PL7,5 SV7, O/D/G/C, nessuna nuova grazia; rimane al servizio personale di Fringilla per condizione divina, alloggio condiviso previsto dal II. Azmerys concede accesso effettivo alla vallata fertile, fratture locali chiuse; Filavandrel guida gli elfi liberi, inizia trasferimento, nessuna adesione collettiva. Ignora il destino preciso di Aelirwen, sospetta omissione di Francesca. Fringilla prova cap222 risolta cap225, proposta autonomia civile elfica sotto sovranità di Azmerys, adesione individuale, consiglio ancora da deliberare; nessuna grazia. Morticia, Lydia e Fringilla collegano reperti e fratture; Azmerys conferma che la sua presenza riattiva cicatrici preesistenti della Congiunzione, creature provengono da altre sfere, reperti tracce e strumenti diagnostici, nessuna apertura automatica o dominio universale. Ciri manifesta risonanza davanti a Yennefer/Geralt senza nuovo potere, nessun patto o adesione; Tissaia da informare, Triss continua indagine scomparse; Vilgefortz informato da Rience della cessazione anomalie presso sorgenti, torna a studi Sangue Antico, ignora riscontri privati di Ciri. Gloria sera84 investitura Francesca, giorno85 mattina. 17 fedeli vivi, tutti PV massimi, nessun prigioniero, SV147,5/200, nessun costo SM/ST.
 
-Giorno85 cap.226 pomeriggio: udienza divina straordinaria, presenti Connie/Tyene, Mitchie/Dana, Morticia/Nymeria, Fringilla/Francesca II. Azmerys propone Grazia del Dominio delle Sfere esclusiva personale permanente: portali per sé e piccoli gruppi verso luoghi già visitati nel Continente, evocazione e controllo di una creatura dimensionale di potenza media alla volta, chiusura fratture minori; nessun viaggio fra universi, esercito di mostri, dominio creature superiori, neutralizzazione Sangue Antico, immunità o aumento automatico PV/PL. Prezzo una propria assistente personale. Dopo confronto pubblico con tutte le interessate, Fringilla, Morticia e Connie rinunciano; Mitchie accetta e Azmerys sceglie lei. Connie autorizza Gloria sera85 Offerta sacrificale alla Dea, scadenza cap227; patto personale attivo, nessuna offerta ancora compiuta, nessuna grazia conferita. Dana viva, teme per la propria vita, contesta motivazione sentimentale, Nate non ancora informato. Tyene/Nymeria vive e sollevate, Francesca ringrazia Fringilla e resta assegnata. Tutti PV invariati; SV147,5/200, 17 fedeli vivi, nessun prigioniero. Giorno85 sera da narrare. Nessun costo SM/ST.
+Giorno85 cap.226 pomeriggio (revisione autorizzata): udienza divina straordinaria, presenti Connie/Tyene, Mitchie/Dana, Morticia/Nymeria, Fringilla/Francesca II. Azmerys propone Grazia del Dominio delle Sfere esclusiva personale permanente: portali per sé e piccoli gruppi verso luoghi già visitati nel Continente, evocazione e controllo di una creatura dimensionale di potenza media alla volta, chiusura fratture minori; nessun viaggio fra universi, esercito di mostri, dominio creature superiori, neutralizzazione Sangue Antico, immunità o aumento automatico PV/PL. Prezzo una propria assistente personale. Tutte discutono, Mitchie manifesta interesse, Fringilla chiede tempo; nessuna decisione definitiva, nessuna candidata scelta, nessuna grazia, nessun patto accettato, nessuna celebrazione autorizzata per questa proposta. Azmerys impone risposta individuale di tutte e quattro all'udienza del pomeriggio del giorno86, entro cap228, poi decide unica eventuale beneficiaria. Durante resto giorno85 e mattina86, suppliche religiose delle assistenti per conservare la vita, confronti privati e rivalità; distinguere questi sviluppi dalle altre trame, nessun esito prestabilito. Dana teme rivalità sentimentale e intende pregare; Nate non informato. Tyene, Nymeria e Francesca ancora incerte, tutte vive e con assegnazioni invariate. Gloria sera85 da scegliere fra varianti canoniche compatibili, diversa dall'investitura sera84; non celebrare l'offerta del patto prima della decisione giorno86 e dell'eventuale autorizzazione. Tutti PV invariati; SV147,5/200, 17 fedeli vivi, nessun prigioniero. Giorno85 pomeriggio. Nessun costo SM/ST.
 
 <!-- ARCHI:INIZIO -->
 [
@@ -362,14 +362,9 @@ Giorno85 cap.226 pomeriggio: udienza divina straordinaria, presenti Connie/Tyene
     "due": 225
   },
   {
-    "id": "mitchie-dominio-prova-226",
+    "id": "azmerys-dominio-udienza-226",
     "status": "open",
-    "due": 227
-  },
-  {
-    "id": "mitchie-dominio-celebrazione-226",
-    "status": "open",
-    "due": 227
+    "due": 228
   }
 ]
 <!-- ARCHI:FINE -->
