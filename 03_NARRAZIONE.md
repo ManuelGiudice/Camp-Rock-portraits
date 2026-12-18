@@ -230,3 +230,7 @@ Azmerys predilige le maghe adulte ambiziose che aspirano a potere, prestigio e c
 
 ## Direttiva dal capitolo 193 — frattura interna e caduta di Nymeria
 Il favore crescente di Azmerys verso Fringilla e Lydia e il futuro arco Yennefer alimentano dissidi con Dana, Tyene e Irri, senza cancellarne personalità o fedeltà. Nymeria, già IV, riceve da Azmerys una prova soprannaturale deliberatamente impossibile e subisce Umiliazione Suprema secondo canone, eseguita cap.194: rango I, revoca delle grazie personali, privilegi e alloggio, conservazione grazia collettiva, capacità naturali, memoria e corruzione. La divinità alimenta rivalità; Morticia, Connie e Mitchie reagiscono secondo carattere. Nessuna resurrezione di Oberyn (morto cap.120) o Obara (morta cap.135). Sviluppare conseguenze concrete senza predeterminare altre cadute o promozioni; mantenere gli archi Fringilla e Yennefer e le scadenze. Rappresentazione non sessualizzata e non grafica.
+
+
+## Direttiva dal capitolo 196 — ascesa Fringilla e dilemma Tyene
+Fringilla supera la prova e raggiunge V secondo autorizzazione e cerimonia, cap.196–197. Azmerys impone a Tyene il dilemma soprannaturale fra offerta di Nymeria e Umiliazione Suprema; Tyene rifiuta, Nymeria resta viva, Tyene retrocessa I cap.198. Conseguenze emotive e gerarchiche permanenti, rivalità fra Morticia e Fringilla, nessuna revoca di capacità naturali o corruzione religiosa; nessun automatismo per altre fedeli. Prosegue l'arco Yennefer.

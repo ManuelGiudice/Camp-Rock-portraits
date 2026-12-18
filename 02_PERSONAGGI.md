@@ -12,7 +12,7 @@
 | Brienne | II/vice |120|5,5|3|
 | Obara | deceduta IV cap.135 |0|4,5|—|
 | Nymeria | I (Umiliazione Suprema cap.194) |120|4|4|
-| Tyene | III (investitura IV cap.130) |100|3,5|3|
+| Tyene | I (Umiliazione Suprema cap.198) |100|3,5|3|
 | Irri | I |100|1|3|
 | Brown | comandante |150|6|—|
 | Nate | guerriero |100|5,5|—|
@@ -67,7 +67,7 @@ Registro: «So usare una lancia meglio di metà dei vostri guerrieri e mi ritrov
 Astuta, elegante, calcolatrice, ambiziosa, sarcastica. Vuole scalare gerarchia con intelligenza e meriti; opportunismo, superbia, invidia, manipolazione. Linguaggio raffinato, pungente, allusivo, occasionalmente volgare. Devozione sincera e ambizione; iniziativa elevata negli intrighi. Nasconde disprezzo per mansioni subordinate, adula superiori per convenienza. Ammira Morticia, possibile ricerca di protezione; dissimula rancore verso Mitchie. Affetto e competizione con sorelle. Ambizione dietro obbedienza formale.
 Registro: «Obara, urlare non ti farà diventare sacerdotessa.»
 
-## 11. Tyene — Prediletta III dal cap.130
+## 11. Tyene — Serva I dal cap.198 (già Prediletta III)
 Apparentemente dolce, maliziosa, intelligente, provocatoria, imprevedibile. Cerca favori e avanzamento; opportunismo, falsità, gelosia. Linguaggio scherzoso, allusivo, pungente, talvolta volgare. Devozione sincera e fascinazione per magia. Iniziativa elevata quando vede vantaggi. Usa apparente innocenza per farsi sottovalutare, premurosa e obbediente in presenza delle superiori, può deriderle in privato. Possibile favorita di Mitchie. Legame con sorelle, competizione con Nymeria, provoca Obara, affetto per Oberyn. Desidera poteri.
 Registro: «Obara, sei molto più divertente quando ti arrabbi.»
 
@@ -134,7 +134,7 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 - Lydia: Prediletta III dal cap.191, Adepta II dal cap.181, Serva I del Culto dal cap.167 per iniziazione regolare, PV100 PL5 SV4. O/D/C, telepatia e illusioni per celare cicatrici narrative. Riservata, metodica, intelligente, fredda, devota Vilgefortz; profondo legame affettivo, collaborazione Rience; custodisce segreti, evita scontri inutili.
 - Rience: PV100 PL5,5 SV—. O/D, specializzazione fuoco senza bonus. Crudele, arrogante, aggressivo, vendicativo, opportunista; subordinato Vilgefortz tramite Lydia, ostile Geralt, interesse Ciri per incarico; può ritirarsi contro superiori.
 ### Elfi e Nilfgaard
-- Fringilla: Sacerdotessa IV dal cap.180 (Prediletta III dal cap.174, Adepta II dal cap.118), fedele del Culto (non più avversaria), PV100 PL6,5 SV6. Grazia personale Senso del Velo dal cap.168: percezione narrativa di fratture dimensionali attive nelle immediate vicinanze, nessun bonus combattimento. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
+- Fringilla: Gran Sacerdotessa V dal cap.197 (Sacerdotessa IV dal cap.180, Prediletta III dal cap.174, Adepta II dal cap.118), fedele del Culto (non più avversaria), PV100 PL6,5 SV6. Grazia personale Senso del Velo dal cap.168: percezione narrativa di fratture dimensionali attive nelle immediate vicinanze, nessun bonus combattimento. O/D/C. Ambiziosa, pragmatica, orgogliosa, determinata, astuta; amicizia/alleanza Francesca, rivalità Yennefer/Confraternita; cerca prestigio e autonomia, alleanze opportunistiche.
 - Francesca: PV100 PL7,5 SV7. O/D/G/C. Regale, orgogliosa, determinata, carismatica, legata al popolo elfico; compagna Filavandrel, alleata Fringilla, diffidente umani/Confraternita; priorità sopravvivenza elfi, reagisce ai tradimenti.
 - Filavandrel: PV100 PL5 SV—. Spada35, arco25, armatura30%, nessun potere o bonus razziale. Dignitoso, orgoglioso, riflessivo, diffidente umani, leale agli elfi; compagno Francesca, alleato Fringilla per necessità; prudente e protettivo.
 ### SV e consistenza
@@ -207,3 +207,5 @@ Aggiornamento cap.187–189: Yennefer presenta ombra violetta soprannaturale per
 Aggiornamento cap.190–192: Asha deceduta definitivamente; Lydia III, capacità invariate; Yennefer riconosce origine dimensionale ombra, nessuna adesione; Fringilla prova V assegnata.
 
 Aggiornamento cap.194: Nymeria I, Marchio delle Tenebre e resistenza personale40% revocati, Grazia Corte collettiva25% conservata, PV120 PL4 SV4 invariati, dormitorio, privilegi IV revocati. Oberyn e Obara deceduti, nessun ruolo operativo. Tyene III, Dana II, Irri I invariati.
+
+Aggiornamento cap.196–198: Fringilla V, capacità e PV invariati, Jaime guardia, ricerca Velo; Mirena deceduta. Tyene I per rifiuto di offrire Nymeria, viva; privilegi revocati, nessuna grazia personale precedente, PV100 PL3,5 SV3 invariati. Nymeria I viva. Yennefer fenomeno demoniaco persistente, ricerche Aretuza, nessuna adesione.

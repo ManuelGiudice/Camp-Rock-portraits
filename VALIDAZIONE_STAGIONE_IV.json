@@ -204,6 +204,15 @@
       "sv": 1,
       "outcome": "Fringilla sgozzò Asha, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_lydia_media.png"
+    },
+    {
+      "chapter": 197,
+      "person": "Mirena",
+      "officiant": "Morticia",
+      "portrait": "file_00000000f9a881f498a2eb4b4abd2323.png",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Mirena, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_fringilla_alta.png"
     }
   ],
   "homageStartChapter": 163,
@@ -361,9 +370,11 @@
       "person": "Fringilla",
       "opened": 192,
       "due": 198,
-      "status": "open",
+      "status": "resolved",
       "condition": "Dimostrare davanti a Morticia una proprietà distinta dei due frammenti entro sera giorno71",
-      "reward": "Autorizzazione candidatura V"
+      "reward": "Autorizzazione candidatura V",
+      "closed": 196,
+      "evidence": "Azmerys giudicò superata la prova di Fringilla e autorizzò il suo avanzamento al rango V."
     },
     {
       "id": "yennefer-visione-192",
@@ -371,7 +382,9 @@
       "person": "Yennefer",
       "opened": 192,
       "due": 198,
-      "status": "open"
+      "status": "resolved",
+      "closed": 198,
+      "evidence": "Yennefer riconobbe che il riflesso di Azmerys stava alterando le sue manifestazioni magiche, ma non le permetteva ancora di controllare la nuova energia."
     },
     {
       "id": "nymeria-prova-193",
@@ -385,6 +398,38 @@
       "condition": "Spegnere sole nero divino con Marchio delle Tenebre entro tramonto70; prova deliberatamente impossibile",
       "reward": "Grazia a discrezione divina",
       "consequence": "Umiliazione Suprema, eseguita cap.194"
+    },
+    {
+      "id": "fringilla-V-196",
+      "kind": "investitura",
+      "person": "Fringilla",
+      "rank": "V",
+      "opened": 196,
+      "due": 199,
+      "status": "resolved",
+      "closed": 197,
+      "evidence": "Connie conferì a Fringilla il rango V di Gran Sacerdotessa."
+    },
+    {
+      "id": "tyene-prova-196",
+      "kind": "prova",
+      "person": "Tyene",
+      "opened": 196,
+      "due": 198,
+      "status": "resolved",
+      "closed": 198,
+      "evidence": "Azmerys giudicò fallita la prova di Tyene.",
+      "condition": "Offrire Nymeria entro tramonto72 o subire Umiliazione Suprema",
+      "reward": "Autorizzazione IV",
+      "consequence": "Rifiuto; Umiliazione Suprema, Nymeria viva"
+    },
+    {
+      "id": "yennefer-aretuza-198",
+      "kind": "manifestazione",
+      "person": "Yennefer",
+      "opened": 198,
+      "due": 204,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
