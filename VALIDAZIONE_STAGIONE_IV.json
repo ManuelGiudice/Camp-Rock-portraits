@@ -637,6 +637,25 @@
       "status": "resolved",
       "closed": 225,
       "evidence": "Francesca vide che Azmerys aveva mantenuto la promessa: la vallata fertile era aperta al suo popolo."
+    },
+    {
+      "id": "mitchie-dominio-prova-226",
+      "kind": "prova",
+      "person": "Mitchie",
+      "opened": 226,
+      "due": 227,
+      "status": "open",
+      "condition": "Offerta personale di Dana entro tramonto giorno85, approvata da Connie; nessun esito ancora",
+      "reward": "Grazia del Dominio delle Sfere personale esclusiva permanente secondo limiti approvati"
+    },
+    {
+      "id": "mitchie-dominio-celebrazione-226",
+      "kind": "celebrazione",
+      "person": "Mitchie",
+      "rite": "offerta",
+      "opened": 226,
+      "due": 227,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
