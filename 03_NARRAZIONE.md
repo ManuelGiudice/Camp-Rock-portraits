@@ -258,3 +258,7 @@ Mitchie ostenta Nate e Dana; Dana furiosa per il legame sentimentale di Nate con
 
 ## Direttiva editoriale dal capitolo 214 — qualità e liturgia
 Identificare sempre la variante specifica della Gloria serale quando si narra o sintetizza la celebrazione; evitare formule generiche prive di contenuto. Alternare le cinque forme secondo autorizzazioni, condizioni e continuità; non inventare retroattivamente la variante delle sere precedenti non specificate. Riti significativi con fasi complete, personaggi, motivazioni ed esiti. Evitare scene riempitive, diplomazia ripetitiva, dialoghi meccanici; dare conseguenze concrete all'iniziativa divina e agli scontri, senza forzare adesioni. Prima di ogni commit distinguere verifica tecnica (validatore) da revisione qualitativa manuale. Dopo ogni blocco di tre capitoli, autovalutazione numerica e autocritica breve senza spoiler, con difetti effettivi e correzioni successive. Nessuna modifica retroattiva.
+
+
+## Revisione cumulativa dal capitolo 217
+Prima della pubblicazione applicare concretamente i rilievi dell'autocritica precedente: evitare promesse ripetute senza nuovi fatti, dare agli scontri più passaggi e conseguenze, far avanzare le relazioni con decisioni esplicite, alternare le celebrazioni identificate e rispettare le fasi. Valutazione qualitativa separata dalla validazione tecnica, senza attribuire voti alti per il solo superamento del controllo automatico. Le correzioni rimangono valide per i blocchi successivi; nessuna modifica retroattiva automatica.

@@ -551,6 +551,16 @@
       "person": "Francesca",
       "opened": 215,
       "due": 221,
+      "status": "resolved",
+      "closed": 217,
+      "evidence": "Francesca ottenne da Azmerys una visione della salvezza degli elfi e una proposta di ingresso, senza accettarla ancora."
+    },
+    {
+      "id": "francesca-condizioni-219",
+      "kind": "manifestazione",
+      "person": "Francesca",
+      "opened": 219,
+      "due": 225,
       "status": "open"
     }
   ],
