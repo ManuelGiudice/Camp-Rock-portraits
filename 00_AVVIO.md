@@ -91,3 +91,6 @@ La permanenza nel Culto approfondisce gradualmente la corruzione soprannaturale 
 
 ## Proporzionalità del prestigio liturgico — dal capitolo 251
 Non confondere autorità superiore con partecipazione obbligatoria alle celebrazioni ordinarie. Applicare la direttiva omonima in 03_NARRAZIONE.md, mantenendo le attribuzioni personali e le eccezioni già canoniche.
+
+## Obbligatorietà dei contratti divini e autonomia dei Witcher — dal capitolo 252
+Un contratto assegnato direttamente da Azmerys a una fedele è vincolante in virtù della sua autorità imperiale; la fedele può proporre patti, ma non rifiutare un contratto assegnato. Gli estranei al Culto conservano la facoltà di rifiutare. Consultare 01 e 03. Restituire iniziativa indipendente a Geralt e agli altri Witcher: caccia ai mostri, indagini, contratti professionali e conseguenze per le comunità, anche senza intervento del Culto. Non imporre presenze a ogni blocco.
