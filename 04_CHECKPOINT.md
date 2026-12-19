@@ -12,8 +12,16 @@ Ultimo capitolo: 232. Prossimo: 233. Giorno 87, pomeriggio. SV150,5/200; Azmerys
 - Azmerys ha confermato il legame tra propria presenza, cicatrici della Congiunzione, fratture e creature di altre sfere; reperti sono tracce e strumenti diagnostici. Nessun dominio universale.
 - Registro archi: nessun arco formalmente aperto al cap.232. Le trame non registrate come impegni a scadenza restano da sviluppare secondo canone, conoscenze e storico.
 
+## Asimmetrie informative rilevanti al cap.232 — direttiva dal 233
+- Bruna e Greta hanno vissuto il soccorso del gruppo del Culto presso il mulino, il trasferimento tramite portale e il ritorno in libertà. Non conoscono il patto di Dana né le capacità complete di Mitchie.
+- Triss ha ricevuto da Philippa una deposizione precedente e da Bruna il racconto del salvataggio, del portale e del nome Azmerys. Non ha assistito direttamente agli eventi del mulino, non conosce il prezzo della grazia, l'identità precisa della Principessa, tutti i limiti del suo potere, né una responsabilità del Culto nelle sparizioni. Tenere separata l'indagine sulle sparizioni dal soccorso; nessuna ostilità automatica. Philippa non ha ancora ricevuto il nuovo racconto di Bruna a Triss.
+- Yennefer e Geralt hanno osservato la risonanza di Ciri; Tissaia ne è stata informata da Yennefer. Triss non conosce il legame con Ciri. Nessuna comunicazione del nuovo evento del mulino a Yennefer, Tissaia o Geralt risulta avvenuta al 232.
+- Un informatore associato a Rience ha ascoltato il racconto al mercato; Rience e Vilgefortz non sono ancora destinatari effettivi della notizia. Non attribuire loro i poteri o il prezzo della grazia di Mitchie come fatti noti.
+- Filavandrel conosce la proposta religiosa e il beneficio delle terre, ma ignora il destino preciso di Aelirwen; Francesca non ha ancora ricevuto il verdetto del consiglio elfico. Nessun trasferimento automatico di notizie fra corte, elfi e maghe.
+- Le conoscenze ulteriori già attestate nello storico rimangono valide; questa sezione non le revoca. Non inferire nuove conoscenze o reazioni retroattive.
+
 ## Consultazione dello storico
-Il checkpoint integrale precedente è conservato senza alterazioni in [archivio/checkpoint-s4-fino-229.md](archivio/checkpoint-s4-fino-229.md). Consultarlo per rapporti, conoscenze, eventi e direttive storiche non riportate qui. Nessuna informazione rimossa dall'archivio e nessuna modifica alle direttive: le fonti operative 01, 02 e 03 e le direttive più recenti prevalgono sugli stati storici superati. Il riepilogo sopra fotografa il cap.229, non sostituisce le fonti normative.
+Il checkpoint integrale precedente è conservato senza alterazioni in [archivio/checkpoint-s4-fino-229.md](archivio/checkpoint-s4-fino-229.md). Consultarlo per rapporti, conoscenze, eventi e direttive storiche non riportate qui. Nessuna informazione rimossa dall'archivio e nessuna modifica alle direttive: le fonti operative 01, 02 e 03 e le direttive più recenti prevalgono sugli stati storici superati. Il riepilogo sopra fotografa il cap.232, non sostituisce le fonti normative.
 
 ## Continuità recente — estratto originale cap.193–232
 

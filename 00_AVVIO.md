@@ -61,3 +61,6 @@ Mappa delle sezioni (titoli testuali, non copie delle regole):
 - INDICE_RITRATTI.md: consultare le sole righe dei personaggi in scena e le regole d'uso.
 - VALIDAZIONE_STAGIONE_IV.json e scripts/valida-stagione-iv.cjs: conservare il gate completo, inclusi registro archi ed eventi, senza semplificarlo.
 La mappa non sostituisce alcuna regola o obbligo di lettura già vigente; in caso di dubbio recuperare le sezioni originali. Nessuna direttiva modificata.
+
+## Controllo permanente delle conoscenze individuali — dal capitolo 233
+Consultare obbligatoriamente la sezione omonima di 03_NARRAZIONE.md prima di ogni blocco. Nella revisione di continuità verificare fonte, momento e destinatari effettivi delle informazioni, distinguendo osservazione, notizia ricevuta, deduzione, sospetto e ignoranza; valutare le reazioni secondo le conoscenze e la personalità individuali, senza ostilità predefinite. Mantenere nel checkpoint sintetico solo le asimmetrie informative rilevanti. Nessun nuovo documento, automatismo o controllo tecnico sostitutivo.
