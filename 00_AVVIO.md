@@ -76,3 +76,6 @@ Non attribuire sistematicamente le celebrazioni a Morticia. Rispettare la superi
 
 ## Attribuzione delle officianti — precisazione dal capitolo 251
 Per le celebrazioni ordinarie considerare anche l'importanza narrativa e religiosa dell'evento, la motivazione e le preferenze espresse dalle officianti abilitate. Nell'investitura l'officiante è la candidata stessa; Connie conferisce il rango, Azmerys autorizza. Non confondere investitura e iniziazione. Applicare le precisazioni in 01_CANONE.md e 03_NARRAZIONE.md senza riscrivere gli eventi precedenti.
+
+## Contratti divini e attribuzione narrativa — dal capitolo 251
+Riprendere l'iniziativa autonoma di Azmerys mediante proposte di contratti significativi, secondo limiti e condizioni in 01_CANONE.md. Distinguere il contratto dalla prova e dalla celebrazione ordinaria; per la responsabilità narrativa dell'adempimento e le condanne riparatrici consultare la precisazione omonima in 01 e 03.
