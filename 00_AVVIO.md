@@ -103,3 +103,6 @@ Applicare la direttiva omonima in 03_NARRAZIONE.md. Creature di The Witcher come
 
 ## Bestiario consolidato — dal capitolo 257
 Consultare `07_BESTIARIO.md` solo quando una creatura, un'evocazione, un contratto di caccia o un incontro pertinente entra nel blocco. È la fonte specialistica per 21 specie, SV, habitat, abilità e regole di Mitchie; prevale sulle precedenti limitazioni incompatibili del bestiario, non sui fatti storici. Controllare i percorsi in INDICE_RITRATTI.md. Non introdurre nuovi sistemi gestionali. Ripresa selettiva invariata.
+
+## Avvento — soglia aggiornata dal capitolo 257
+Obiettivo di lungo periodo: 1.000 SV cumulativi; Avvento escluso per tutta la Stagione IV, anche qualora fosse raggiunta la soglia. Conservare SV già maturati, capacità e limiti pre-Avvento, nessuna accelerazione artificiale. Applicare 01_CANONE.md; le soglie storiche di 200 SV nei resoconti precedenti non sono operative.

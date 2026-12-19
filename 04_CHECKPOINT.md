@@ -1,5 +1,5 @@
 # Checkpoint corrente — IV Il Regno del Caos
-Ultimo capitolo: 256. Prossimo: 257. Giorno 93, tardo pomeriggio prima del tramonto e della Gloria. SV151,5/200; Azmerys non incarnata. 16 fedeli vivi (11 donne e 5 uomini), nessun prigioniero. Tutti fedeli ai massimi PV dopo riposo notte92–93; Geralt PV127,5/150 dopo scontro meridiana.
+Ultimo capitolo: 256. Prossimo: 257. Giorno 93, tardo pomeriggio prima del tramonto e della Gloria. SV151,5/1000; Azmerys non incarnata. Avvento escluso per tutta la IV; nuova soglia prospettica dal257. I denominatori /200 nei resoconti storici sottostanti documentano la precedente regola, non la soglia corrente. 16 fedeli vivi (11 donne e 5 uomini), nessun prigioniero. Tutti fedeli ai massimi PV dopo riposo notte92–93; Geralt PV127,5/150 dopo scontro meridiana.
 
 ## Stato operativo sintetico (riferimento al cap.256)
 - Connie VII, Mitchie VI, Morticia e Fringilla V, Lydia e Arya IV, Brienne e Francesca II, Nymeria/Tyene/Irri I; Brown, Nate, Sandor, Drogo e Jaime guerrieri. Brown comandante, Brienne vice. Guardie personali: Drogo/Connie, Nate/Mitchie, Brown/Morticia, Jaime/Fringilla, Sandor/Lydia.

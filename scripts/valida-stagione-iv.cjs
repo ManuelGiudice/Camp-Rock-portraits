@@ -170,9 +170,9 @@ function validate(html,checkpoint,index,files,manifest){
  errors.push(...validateArcs(by,checkpoint,manifest));
  errors.push(...validateAdmissions(by,manifest));
  errors.push(...validateEditorial(by,manifest));
- const sv=checkpoint.match(/\bSV(\d+(?:[,.]\d+)?)\/200/);
+ const sv=checkpoint.split(/\r?\n/).slice(0,3).join("\n").match(/\bSV(\d+(?:[,.]\d+)?)\/1000\b/);
  const total=manifest.baseSV+manifest.events.reduce((sum,e)=>sum+e.sv,0);
- if(!sv||Math.abs(Number(sv[1].replace(",","."))-total)>1e-8)fail("SV checkpoint non coincide col registro: atteso "+total);
+ if(!sv||Math.abs(Number(sv[1].replace(",","."))-total)>1e-8)fail("SV checkpoint non coincide col registro o con la soglia corrente: atteso "+total+"/1000");
  return errors;
 }
 
