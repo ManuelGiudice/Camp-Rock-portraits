@@ -170,3 +170,29 @@ Aggiornate le quattro varianti di Sabrina (I, II–III, IV–V, cerimoniale) e t
 
 ### Aggiornamento visivo — 19 dicembre 2026
 Aggiornate le varianti alta e cerimoniale di Brienne nei percorsi esistenti, e aggiunti i cinque ritratti civili di Lucrezia, Greta, Elarya, Mavi e Bruna. Solo variante cerimoniale per i nuovi civili; nessun esito narrativo prestabilito. Caricamento verificato nel commit `30c80387d6134885f3dbf22b5d9b4c533194dc3c`. Nessuna modifica di rango o ai capitoli.
+
+## Bestiario ampliato — 26 nuovi file verificati, dal capitolo 257
+| Specie / variante | Percorsi ufficiali |
+|---|---|
+| Nekker | `s4_nekker_standard.png` |
+| Drowner | `s4_drowner_standard.png` |
+| Ghoul | `s4_ghoul_standard.png` |
+| Foglet | `s4_foglet_standard.png` |
+| Megera delle acque | `s4_water_hag_standard.png` |
+| Arachas comune | `s4_arachas_comune.png` |
+| Arpia | `s4_harpy_standard.png` · `s4_harpy_cerimoniale.png` |
+| Grifone | `s4_grifone_standard.png` |
+| Viverna | `s4_wyvern_standard.png` |
+| Troll | `s4_troll_standard.png` |
+| Licantropo | `s4_werewolf_standard.png` |
+| Fiend | `s4_fiend_standard.png` |
+| Noonwraith | `s4_noonwraith_standard.png` |
+| Hym | `s4_hym_standard.png` |
+| Leshen | `s4_leshen_standard.png` |
+| Katakan | `s4_katakan_standard.png` |
+| Succube 1 | `s4_succube_standard.png` · `s4_succube_cerimoniale.png` |
+| Succube 2 | `s4_succube_2_standard.png` · `s4_succube_2_cerimoniale.png` |
+| Succube 3 | `s4_succube_3_standard.png` · `s4_succube_3_cerimoniale.png` |
+| Sirena | `s4_sirena_ammaliante.png` · `s4_sirena_mostruosa.png` · `s4_sirena_cerimoniale.png` |
+
+Le varianti di Succube sono tre individui distinti ancora da nominare. Elara e Vereena restano ritratti storici esclusivi. Consultare 07_BESTIARIO.md per regole e varianti. Nessuna nuova ambientazione pubblicata.

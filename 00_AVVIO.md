@@ -1,5 +1,5 @@
 # Il Culto di Azmerys — v6.1 leggera
-Stagione IV «Il Regno del Caos». Romanzo dark fantasy adulto in italiano. Le regole sostanziali v6 restano in vigore: 01_CANONE.md, 02_PERSONAGGI.md, 03_NARRAZIONE.md e INDICE_RITRATTI.md. Questa procedura sostituisce ogni precedente obbligo di rilettura integrale.
+Stagione IV «Il Regno del Caos». Romanzo dark fantasy adulto in italiano. Le regole sostanziali v6 restano in vigore: 01_CANONE.md, 02_PERSONAGGI.md, 03_NARRAZIONE.md e INDICE_RITRATTI.md, oltre a 07_BESTIARIO.md per le creature. Questa procedura sostituisce ogni precedente obbligo di rilettura integrale.
 
 ## Ripresa rapida
 1. Leggere questo file e 04_CHECKPOINT.md: prossimo capitolo, stato corrente, priorità aperte.
@@ -100,3 +100,6 @@ Applicare la direttiva omonima in 03_NARRAZIONE.md. Geralt, Ciri e Vilgefortz so
 
 ## Bestiario condiviso ed ecosistema vivo — briefing dopo il capitolo 256
 Applicare la direttiva omonima in 03_NARRAZIONE.md. Creature di The Witcher come fauna locale ripetibile, individui rari, minacce legate a luoghi e maledizioni, entità intelligenti e anomalie dimensionali distinte. Interazioni autonome fra popolazione, mostri, Witcher, Culto e altre fazioni, inclusi incontri imprevisti e missioni concorrenti. Nuovi ritratti solo dopo approvazione e verifica nell'indice. Nessun mostro, missione, statistica o evento nuovo si considera già introdotto per effetto del briefing.
+
+## Bestiario consolidato — dal capitolo 257
+Consultare `07_BESTIARIO.md` solo quando una creatura, un'evocazione, un contratto di caccia o un incontro pertinente entra nel blocco. È la fonte specialistica per 21 specie, SV, habitat, abilità e regole di Mitchie; prevale sulle precedenti limitazioni incompatibili del bestiario, non sui fatti storici. Controllare i percorsi in INDICE_RITRATTI.md. Non introdurre nuovi sistemi gestionali. Ripresa selettiva invariata.
