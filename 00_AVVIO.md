@@ -73,3 +73,6 @@ Per la variante unitaria della Lussuria consultare la sezione omonima in 01_CANO
 
 ## Distribuzione dell'iniziativa religiosa — dal capitolo 251
 Non attribuire sistematicamente le celebrazioni a Morticia. Rispettare la superiore autorità di Connie VII e Mitchie VI e dare spazio alle altre sacerdotesse secondo carattere, rango, competenze e vicende. Consultare la direttiva omonima in 03_NARRAZIONE.md. Nessuna riscrittura retroattiva.
+
+## Attribuzione delle officianti — precisazione dal capitolo 251
+Per le celebrazioni ordinarie considerare anche l'importanza narrativa e religiosa dell'evento, la motivazione e le preferenze espresse dalle officianti abilitate. Nell'investitura l'officiante è la candidata stessa; Connie conferisce il rango, Azmerys autorizza. Non confondere investitura e iniziazione. Applicare le precisazioni in 01_CANONE.md e 03_NARRAZIONE.md senza riscrivere gli eventi precedenti.
