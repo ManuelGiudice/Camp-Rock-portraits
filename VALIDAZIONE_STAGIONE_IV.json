@@ -696,6 +696,17 @@
       "person": "Arya",
       "opened": 244,
       "due": 247,
+      "status": "resolved",
+      "closed": 247,
+      "evidence": "Azmerys giudicò superata la prova di Arya e autorizzò il suo futuro conferimento del rango IV."
+    },
+    {
+      "id": "arya-IV-247",
+      "kind": "investitura",
+      "person": "Arya",
+      "rank": "IV",
+      "opened": 247,
+      "due": 250,
       "status": "open"
     }
   ],
