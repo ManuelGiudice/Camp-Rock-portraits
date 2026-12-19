@@ -50,3 +50,14 @@ Applicare la direttiva vigente dal capitolo 175 in 01_CANONE.md e 03_NARRAZIONE.
 
 ## Briefing liturgico dal capitolo 230
 Per le celebrazioni pertinenti consultare anche la sezione «Direttiva narrativa dal capitolo 230 — briefing liturgico del 19 dicembre 2026» in 03_NARRAZIONE.md: preparazione e vestizione come resa letteraria, atmosfera e punto di vista, invocazione ed esito sintetico, giudizio divino, conclusione e caratterizzazione. Integra la checklist vigente e la revisione qualitativa manuale, senza nuovi automatismi, modifiche del checkpoint o ripetizioni metanarrative. Conservare il gate automatico esistente.
+
+## Consultazione mirata — ottimizzazione dal cap.230
+Il checkpoint operativo contiene lo stato sintetico, la continuità recente e il registro ARCHI integro; il checkpoint integrale fino al 229 è conservato in archivio/checkpoint-s4-fino-229.md. Consultare lo storico solo per lacune concrete, senza ignorare informazioni e direttive ancora pertinenti. Aggiornare lo stato sintetico con gli sviluppi effettivi nei futuri blocchi; non ricostruire la cronologia in testa.
+
+Mappa delle sezioni (titoli testuali, non copie delle regole):
+- 01_CANONE.md: Lore permanente; Combattimento, guarigione e dotazioni; Appartenenza e stati; Cerimonie e Sangue Versato; Gerarchia, privilegi e liturgia; Patti, prove e grazie; Avvento; direttive dal 175 in poi e Grazia del Dominio delle Sfere.
+- 02_PERSONAGGI.md: caratterizzazioni individuali; roster avversario; civili; aggiornamenti specifici più recenti. Consultare solo i personaggi presenti e gli aggiornamenti pertinenti; non usare un rango iniziale come stato corrente.
+- 03_NARRAZIONE.md: per ogni blocco, sezioni iniziali Priorità, Personaggi e dialoghi, Registro adulto e immersione, Continuità e pubblicazione; Correzione di ritmo e qualità; Revisione qualitativa vincolante; Standard qualitativo vincolante; Direttiva editoriale dal 214 e Revisione cumulativa dal 217. Per la vita religiosa leggere anche le sezioni Gloria dell'Imperatrice, Priorità delle celebrazioni serali, Vita religiosa quotidiana e le precisazioni pertinenti. Per le scene liturgiche leggere integralmente le sezioni pertinenti di 01 e 03, inclusi Checklist liturgica vincolante, Regola visiva prioritaria, Dicitura vincolante e Briefing dal capitolo 230. Il protocollo visivo e l'indice restano le fonti delle immagini.
+- INDICE_RITRATTI.md: consultare le sole righe dei personaggi in scena e le regole d'uso.
+- VALIDAZIONE_STAGIONE_IV.json e scripts/valida-stagione-iv.cjs: conservare il gate completo, inclusi registro archi ed eventi, senza semplificarlo.
+La mappa non sostituisce alcuna regola o obbligo di lettura già vigente; in caso di dubbio recuperare le sezioni originali. Nessuna direttiva modificata.
