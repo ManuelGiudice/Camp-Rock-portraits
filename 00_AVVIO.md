@@ -70,3 +70,6 @@ Consultare la sezione omonima in 03_NARRAZIONE.md. Le priorità del briefing gui
 
 ## Celebrazione della Lussuria — briefing approvato dal capitolo 236
 Per la variante unitaria della Lussuria consultare la sezione omonima in 01_CANONE.md e 03_NARRAZIONE.md: apertura e celebrazione dei guerrieri adulti, poi tributo conclusivo del Calice d'Oro; fedeli presenti e incarichi liturgici; giudizio e inno. Applicare la verifica prospettica dell'ordine dal 236, conservando integralmente i controlli storici e tutti gli altri gate. Nessuna revisione retroattiva o evento già avvenuto.
+
+## Distribuzione dell'iniziativa religiosa — dal capitolo 251
+Non attribuire sistematicamente le celebrazioni a Morticia. Rispettare la superiore autorità di Connie VII e Mitchie VI e dare spazio alle altre sacerdotesse secondo carattere, rango, competenze e vicende. Consultare la direttiva omonima in 03_NARRAZIONE.md. Nessuna riscrittura retroattiva.
