@@ -689,6 +689,14 @@
       "status": "resolved",
       "closed": 229,
       "evidence": "Azmerys conferì a Mitchie la Grazia del Dominio delle Sfere."
+    },
+    {
+      "id": "arya-prova-244",
+      "kind": "prova",
+      "person": "Arya",
+      "opened": 244,
+      "due": 247,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
