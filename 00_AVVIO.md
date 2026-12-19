@@ -106,3 +106,6 @@ Consultare `07_BESTIARIO.md` solo quando una creatura, un'evocazione, un contrat
 
 ## Avvento — soglia aggiornata dal capitolo 257
 Obiettivo di lungo periodo: 1.000 SV cumulativi; Avvento escluso per tutta la Stagione IV, anche qualora fosse raggiunta la soglia. Conservare SV già maturati, capacità e limiti pre-Avvento, nessuna accelerazione artificiale. Applicare 01_CANONE.md; le soglie storiche di 200 SV nei resoconti precedenti non sono operative.
+
+## Identità dark fantasy del Continente — dal capitolo 257
+Applicare la direttiva «Continente crudo, conflittuale e non idealizzato» in 03_NARRAZIONE.md e le caratterizzazioni in 02_PERSONAGGI.md. Diffidenza, opportunismo, stigma dei Witcher, tensioni fra popoli, guerre, povertà, mostri e conseguenze credibili; niente cordialità o moralismo uniformi. Conservare empatia, codice morale e autonomia dei singoli quando coerenti. Nessuna riscrittura retroattiva.
