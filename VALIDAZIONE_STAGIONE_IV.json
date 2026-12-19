@@ -719,6 +719,14 @@
       "status": "resolved",
       "closed": 249,
       "evidence": "Connie conferì ad Arya il rango IV di Sacerdotessa."
+    },
+    {
+      "id": "lydia-contratto-volto-252",
+      "kind": "manifestazione",
+      "person": "Lydia",
+      "opened": 252,
+      "due": 258,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
