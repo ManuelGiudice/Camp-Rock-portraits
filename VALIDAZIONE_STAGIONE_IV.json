@@ -726,7 +726,9 @@
       "person": "Lydia",
       "opened": 252,
       "due": 258,
-      "status": "open"
+      "status": "resolved",
+      "closed": 256,
+      "evidence": "Azmerys cancellò definitivamente le cicatrici del volto di Lydia, adempiendo il contratto."
     }
   ],
   "admissionStartChapter": 167,
