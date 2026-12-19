@@ -97,3 +97,6 @@ Un contratto assegnato direttamente da Azmerys a una fedele è vincolante in vir
 
 ## Recupero della centralità dei protagonisti e controllo cumulativo — briefing dal capitolo 254
 Applicare la direttiva omonima in 03_NARRAZIONE.md. Geralt, Ciri e Vilgefortz sono priorità assolute di recupero narrativo; il Continente e le fazioni conservano vita autonoma. Consultare checkpoint e apparizioni effettive prima di scrivere. Ogni tre blocchi (nove capitoli, prima verifica al 262) riesaminare peso, iniziativa, assenze e sviluppi concreti dei protagonisti, senza imporre quote o riempitivi. Autocritica editoriale severa e cumulativa distinta dal gate tecnico. Nessuna riscrittura retroattiva, modifica statistica o evento già avvenuto.
+
+## Bestiario condiviso ed ecosistema vivo — briefing dopo il capitolo 256
+Applicare la direttiva omonima in 03_NARRAZIONE.md. Creature di The Witcher come fauna locale ripetibile, individui rari, minacce legate a luoghi e maledizioni, entità intelligenti e anomalie dimensionali distinte. Interazioni autonome fra popolazione, mostri, Witcher, Culto e altre fazioni, inclusi incontri imprevisti e missioni concorrenti. Nuovi ritratti solo dopo approvazione e verifica nell'indice. Nessun mostro, missione, statistica o evento nuovo si considera già introdotto per effetto del briefing.
