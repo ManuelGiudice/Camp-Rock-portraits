@@ -67,3 +67,6 @@ Consultare obbligatoriamente la sezione omonima di 03_NARRAZIONE.md prima di ogn
 
 ## Priorità flessibili e maturazione degli archi — dal capitolo 233
 Consultare la sezione omonima in 03_NARRAZIONE.md. Le priorità del briefing guidano la fase narrativa senza imporre tutti gli sviluppi al prossimo blocco. Distinguere proposte e impegni effettivi; conservare scadenze, gate e sorpresa narrativa. Nessun nuovo automatismo.
+
+## Celebrazione della Lussuria — briefing approvato dal capitolo 236
+Per la variante unitaria della Lussuria consultare la sezione omonima in 01_CANONE.md e 03_NARRAZIONE.md: apertura e celebrazione dei guerrieri adulti, poi tributo conclusivo del Calice d'Oro; fedeli presenti e incarichi liturgici; giudizio e inno. Applicare la verifica prospettica dell'ordine dal 236, conservando integralmente i controlli storici e tutti gli altri gate. Nessuna revisione retroattiva o evento già avvenuto.

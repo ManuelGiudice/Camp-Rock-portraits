@@ -104,11 +104,15 @@ function validateRites(sections,manifest){
    const key=m[1],rule=RITES[key];
    if(!rule){errors.push("Cap. "+chapter+": rito sconosciuto "+key);continue;}
    const body=plain(m[2]);
-   for(const re of rule[1])if(!re.test(body))errors.push("Cap. "+chapter+": "+rule[0]+" — elemento narrativo da verificare: "+re.source);
+   const checks=chapter>=236&&key==="gruppo"?[/convoc|riun/i,/invoc|consacr/i,/volontar|consens|liberamente|scelt|accett/i,/guerrier/i,/fedel|congregaz/i,/sala/i,/statu/i,/music|cant|coro|inno/i,/flaut/i,/tambur/i,/vino/i,/gruppo|collettiv|insieme|partecipanti/i]:chapter>=236&&key==="calice"?[/calice/i,/offerta|tribut/i,/present|mostr|sollev/i,/consacr|invoc/i,/altare/i,/Azmerys/i,/giudic|giudizi|verdetto|approv|rispos|dichiar|proclam|disse|silenz/i,/depos|ripose|posò/i,/inno conclusiv|canto conclusiv/i]:rule[1];
+   for(const re of checks)if(!re.test(body))errors.push("Cap. "+chapter+": "+rule[0]+" — elemento narrativo da verificare: "+re.source);
    if(["offerta","riparazione"].includes(key)&&!manifest.events.some(e=>e.chapter===chapter)&&!/interrott|fallit/i.test(body))errors.push("Cap. "+chapter+": evento concluso senza registro");
   }
   if(tagKeys.has("calice")!==tagKeys.has("gruppo"))errors.push("Cap. "+chapter+": celebrazione della Lussuria incompleta");
-  if(tagKeys.has("calice")&&tagKeys.has("gruppo")&&tags.findIndex(m=>m[1]==="calice")>tags.findIndex(m=>m[1]==="gruppo"))errors.push("Cap. "+chapter+": ordine Lussuria invertito");
+  if(tagKeys.has("calice")&&tagKeys.has("gruppo")){
+   const c=tags.findIndex(m=>m[1]==="calice"),g=tags.findIndex(m=>m[1]==="gruppo");
+   if(chapter<236?c>g:g>c)errors.push("Cap. "+chapter+": ordine Lussuria invertito");
+  }
  }
  return errors;
 }
