@@ -58,3 +58,6 @@ Applicare la direttiva vigente dal capitolo 175 in 01_CANONE.md e 03_NARRAZIONE.
 
 ## Versione precedente
 La versione completa di 00 prima della riorganizzazione resta consultabile nella [revisione Git 8b88825](https://github.com/ManuelGiudice/Camp-Rock-portraits/blob/8b888257cdbf75f02e4bc297cba427b7770fb3a1/00_AVVIO.md). I documenti normativi mantengono le direttive integrali. Non creare nuovi documenti di controllo per ogni correzione: aggiornare la fonte competente e, solo se serve, il promemoria. Nessuna perdita di informazioni storiche.
+
+## Immersione — precisazione dal capitolo 254
+Applicare «Immersione e informazioni implicite» in 03_NARRAZIONE.md: non ripetere nel romanzo età già stabilite, condizioni tecniche o spiegazioni editoriali; mostrare le scelte e le reazioni dei personaggi in scena. Restano invariati cast adulto, autonomia del consenso intimo e protocolli canonici.
