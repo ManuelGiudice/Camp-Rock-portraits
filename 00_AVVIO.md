@@ -47,3 +47,6 @@ Per ogni nuovo blocco pubblicare atomicamente anche `s4-lettura-N.html` (N = pri
 
 
 Applicare la direttiva vigente dal capitolo 175 in 01_CANONE.md e 03_NARRAZIONE.md: ranghi I–V illimitati, prove Lydia/Fringilla/Arya e priorità Yennefer.
+
+## Briefing liturgico dal capitolo 230
+Per le celebrazioni pertinenti consultare anche la sezione «Direttiva narrativa dal capitolo 230 — briefing liturgico del 19 dicembre 2026» in 03_NARRAZIONE.md: preparazione e vestizione come resa letteraria, atmosfera e punto di vista, invocazione ed esito sintetico, giudizio divino, conclusione e caratterizzazione. Integra la checklist vigente e la revisione qualitativa manuale, senza nuovi automatismi, modifiche del checkpoint o ripetizioni metanarrative. Conservare il gate automatico esistente.
