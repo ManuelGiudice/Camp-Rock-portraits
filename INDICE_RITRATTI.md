@@ -1,6 +1,6 @@
 # Indice ritratti — Stagione IV: Il Regno del Caos
 
-Indice operativo unico della IV. 105 nuovi asset + 31 riutilizzabili; percorsi relativi alla radice.
+Indice operativo unico della IV. 110 nuovi asset + 31 riutilizzabili + 1 alias; percorsi relativi alla radice.
 
 ## Regole di utilizzo
 
@@ -88,7 +88,7 @@ Versione a figura intera scelta dall'utente e caricata nel commit b58216bc41c660
 Sala dell'altare ufficiale: `s4_altare.png`. Versione approvata dall'utente: statua dorata di Azmerys, marmo nero, lungo tappeto bordeaux e oro, bracieri laterali, composizioni floreali di ispirazione babilonese ai lati e superficie centrale dell'altare completamente libera. Caricamento: 1f01983adb44cfb6abd6158273eddacdb81c663d.
 
 ## Inventario operativo
-92 asset originali S4, 13 nuovi ritratti civili e 31 riferimenti storici: 136 file distinti, inclusi altare e divinità. Nomi e identità in 02_PERSONAGGI.md.
+92 asset originali S4, 18 nuovi ritratti civili e 31 riferimenti storici: 141 immagini distinte, inclusi altare e divinità, più un alias (142 percorsi). Nomi e identità in 02_PERSONAGGI.md.
 
 ## Riferimenti storici riutilizzabili — 31 file verificati
 
@@ -123,8 +123,8 @@ Usare i percorsi originali, senza copiarli o rinominarli; le nuove varianti S4 h
 | Irri | `portraits/stagione-iii/cerimoniali/irri.png` |
 | Tyene | `portraits/stagione-iii/cerimoniali/tyene.png` |
 
-### Civili — 25 riferimenti
-Le 13 nuove immagini sono soltanto varianti cerimoniali. Le 12 recuperate corrispondono a nuove identità; le prime due sono documentate come cerimoniali, per le altre non si certificano coppie distinte standard/cerimoniale. Usare solo nel contesto appropriato e non dedurre varianti mancanti. Nessuna immagine di violenza. I civili possono comparire senza ritratto, e le immagini non anticipano alcun esito.
+### Civili — 30 riferimenti (più alias Aelirwen)
+Le 18 nuove immagini sono soltanto varianti cerimoniali. Le 12 recuperate corrispondono a nuove identità; le prime due sono documentate come cerimoniali, per le altre non si certificano coppie distinte standard/cerimoniale. Usare solo nel contesto appropriato e non dedurre varianti mancanti. Nessuna immagine di violenza. I civili possono comparire senza ritratto, e le immagini non anticipano alcun esito.
 | Nome | Percorso | Variante |
 |---|---|---|
 | Brena | `s4_civile_brena_cerimoniale.webp` | Cerimoniale |
@@ -140,6 +140,11 @@ Le 13 nuove immagini sono soltanto varianti cerimoniali. Le 12 recuperate corris
 | Hedda | `s4_civile_hedda_cerimoniale.webp` | Cerimoniale |
 | Veyra | `s4_civile_veyra_cerimoniale.webp` | Cerimoniale |
 | Neris | `s4_civile_neris_cerimoniale.webp` | Cerimoniale |
+| Lucrezia | `s4_civile_lucrezia_cerimoniale.webp` | Cerimoniale |
+| Greta | `s4_civile_greta_cerimoniale.webp` | Cerimoniale |
+| Elarya | `s4_civile_elarya_cerimoniale.webp` | Cerimoniale |
+| Mavi | `s4_civile_mavi_cerimoniale.webp` | Cerimoniale |
+| Bruna | `s4_civile_bruna_cerimoniale.webp` | Cerimoniale |
 | Alwen | `file_00000000a460821094006f7fe239abec.png` | Cerimoniale |
 | Fenna | `file_00000000a08481f4990569c097799adc.png` | Cerimoniale |
 | Liora | `file_00000000f5908243ae07273c717a1ca1.png` | Storica, contesto appropriato |
@@ -153,7 +158,7 @@ Le 13 nuove immagini sono soltanto varianti cerimoniali. Le 12 recuperate corris
 | Berta | `file_0000000058b081f4b8c2200c23efce5d.png` | Storica, contesto appropriato |
 | Sella | `file_0000000000e081f4aa8bc1b943aab934.png` | Storica, contesto appropriato |
 
-Totale 136 percorsi distinti. Presenza verificata nell'albero del repository; associazioni dai riferimenti approvati. Nessuna nuova ispezione pixel per pixel.
+Totale 141 percorsi distinti senza alias; 142 con alias Aelirwen. Presenza dei nuovi file verificata nell'albero del repository; associazioni secondo i nomi approvati. Nessuna nuova ispezione pixel per pixel.
 
 ### Aggiornamento visivo — 17 dicembre 2026
 Aggiornate le quattro varianti di Sabrina (I, II–III, IV–V, cerimoniale) e tre di Morticia (I, V, cerimoniale), mantenendo i percorsi ufficiali. Sabrina standard e Morticia II–IV conservano temporaneamente le versioni precedenti. Nessuna modifica narrativa o di rango.
@@ -161,3 +166,7 @@ Aggiornate le quattro varianti di Sabrina (I, II–III, IV–V, cerimoniale) e t
 
 ### Alias visivo approvato per Aelirwen
 `s4_civile_aelirwen_cerimoniale.webp` — ritratto cerimoniale elfico esistente riutilizzato per nuova identità Aelirwen su richiesta dell'utente; stesso blob di Lethiel, nuovo percorso, nessuna resurrezione o sostituzione di immagini precedenti. 137 percorsi indicizzati, 136 immagini originarie distinte; un alias, nessuna nuova generazione.
+
+
+### Aggiornamento visivo — 19 dicembre 2026
+Aggiornate le varianti alta e cerimoniale di Brienne nei percorsi esistenti, e aggiunti i cinque ritratti civili di Lucrezia, Greta, Elarya, Mavi e Bruna. Solo variante cerimoniale per i nuovi civili; nessun esito narrativo prestabilito. Caricamento verificato nel commit `30c80387d6134885f3dbf22b5d9b4c533194dc3c`. Nessuna modifica di rango o ai capitoli.

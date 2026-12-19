@@ -139,9 +139,9 @@ Roster chiuso di 18 figure adulte. Tutti adulti nella continuità alternativa Ne
 - Filavandrel: PV100 PL5 SV—. Spada35, arco25, armatura30%, nessun potere o bonus razziale. Dignitoso, orgoglioso, riflessivo, diffidente umani, leale agli elfi; compagno Francesca, alleato Fringilla per necessità; prudente e protettivo.
 ### SV e consistenza
 Scala indicativa: civile1, secondario2–3, importante4–5, grande rilevanza6–7, eccezionale8; Ciri10 eccezione. Elara5, Vereena8 invariati. PL indipendente da SV. Totale 18 avversari (8+4+3+3), 17 fedeli, 3 mostri, Azmerys: 39 esclusi civili. Elara/Strige e Vereena nelle due forme contano ciascuna una volta.
-## Civili — 25 identità adulte originali
+## Civili — 30 identità adulte originali
 PL1, PV100, SV1, nessun potere aggiuntivo automatico; Elyne apprendista non ha statistiche magiche ulteriori definite. Pool illustrato per la vita del mondo e le scene religiose immaginarie previste dal canone, non roster di nemici né esiti predeterminati. Nessun numero massimo di civili nel mondo. Registrare nel checkpoint soltanto chi è effettivamente coinvolto e gli stati narrati. Identità e lore sono contesto iniziale, non nuovi eventi; percorsi solo in INDICE_RITRATTI.md.
-### Nuove figure (13)
+### Nuove figure (18)
 | Nome | Professione | Età indicativa | Ambiente | Personalità e lore |
 |---|---|---:|---|---|
 | Brena | Nana artigiana | 58 | Quartiere artigiano di Gors Velen | Lavora metalli e ripara serrature. Orgogliosa della bottega, vuole tramandare il mestiere alla nipote adulta. Amica di Ragna. |
@@ -157,6 +157,11 @@ PL1, PV100, SV1, nessun potere aggiuntivo automatico; Elyne apprendista non ha s
 | Hedda | Birraia | 50 | Gors Velen | Piccolo birrificio, rifornisce taverne. Schietta, generosa con amici e inflessibile sui debiti; conosce il quartiere attraverso la clientela. |
 | Veyra | Bibliotecaria di Aretuza | 55 | Aretuza | Custodisce e cataloga manoscritti, ama ordine e storia della magia, detesta chi maltratta libri. Nessun potere aggiuntivo stabilito. |
 | Neris | Cantastorie della taverna | 38 | Locande | Raccoglie leggende e compone ballate; umorismo pungente, ama il pubblico, sogna di viaggiare oltre Temeria. Possibile collega o rivale artistica di Jaskier. |
+| Lucrezia | Strega | Adulta | Da definire | Identità originale; ritratto cerimoniale approvato. Ulteriori dettagli non ancora stabiliti. |
+| Greta | Contadina | Adulta | Da definire | Identità originale; ritratto cerimoniale approvato. Ulteriori dettagli non ancora stabiliti. |
+| Elarya | Sarta | Adulta | Da definire | Identità originale; ritratto cerimoniale approvato. Ulteriori dettagli non ancora stabiliti. |
+| Mavi | Contessa | Adulta | Da definire | Identità originale; ritratto cerimoniale approvato. Ulteriori dettagli non ancora stabiliti. |
+| Bruna | Mercante | Adulta | Da definire | Identità originale; ritratto cerimoniale approvato. Ulteriori dettagli non ancora stabiliti. |
 ### Figure da ritratti riutilizzati (12)
 Nuove identità, non personaggi risorti. Età adulte non ulteriormente fissate.
 | Nome | Professione | Personalità e lore |
