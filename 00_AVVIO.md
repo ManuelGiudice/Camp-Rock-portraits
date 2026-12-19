@@ -79,3 +79,6 @@ Per le celebrazioni ordinarie considerare anche l'importanza narrativa e religio
 
 ## Contratti divini e attribuzione narrativa — dal capitolo 251
 Riprendere l'iniziativa autonoma di Azmerys mediante proposte di contratti significativi, secondo limiti e condizioni in 01_CANONE.md. Distinguere il contratto dalla prova e dalla celebrazione ordinaria; per la responsabilità narrativa dell'adempimento e le condanne riparatrici consultare la precisazione omonima in 01 e 03.
+
+## Priorità permanente: Azmerys antagonista — dal capitolo 251
+Rafforzare crudeltà, superbia, inganno e manipolazione di Azmerys attraverso sviluppi effettivi della trama, non solo registro imperioso. Consultare la direttiva omonima in 03_NARRAZIONE.md; conservare limiti, condizioni dei patti, conoscenze individuali e autonomia narrativa.
