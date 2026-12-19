@@ -265,6 +265,14 @@
       "sv": 1,
       "outcome": "Arya sgozzò Greta, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_arya_alta.webp"
+    },
+    {
+      "chapter": 258,
+      "person": "Rauk",
+      "officiant": "Lydia",
+      "portrait": "s4_harpy_cerimoniale.png",
+      "sv": 1.5,
+      "outcome": "Lydia sgozzò Rauk, sacrificandola ad Azmerys."
     }
   ],
   "homageStartChapter": 163,
@@ -729,6 +737,17 @@
       "status": "resolved",
       "closed": 256,
       "evidence": "Azmerys cancellò definitivamente le cicatrici del volto di Lydia, adempiendo il contratto."
+    },
+    {
+      "id": "lydia-offerta-257",
+      "kind": "celebrazione",
+      "person": "Lydia",
+      "opened": 257,
+      "due": 258,
+      "status": "resolved",
+      "rite": "offerta",
+      "closed": 258,
+      "evidence": "Lydia sgozzò Rauk, sacrificandola ad Azmerys."
     }
   ],
   "admissionStartChapter": 167,

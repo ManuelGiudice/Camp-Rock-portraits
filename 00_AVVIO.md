@@ -61,3 +61,6 @@ La versione completa di 00 prima della riorganizzazione resta consultabile nella
 
 ## Immersione — precisazione dal capitolo 254
 Applicare «Immersione e informazioni implicite» in 03_NARRAZIONE.md: non ripetere nel romanzo età già stabilite, condizioni tecniche o spiegazioni editoriali; mostrare le scelte e le reazioni dei personaggi in scena. Restano invariati cast adulto, autonomia del consenso intimo e protocolli canonici.
+
+## Ringraziamenti spontanei
+Applicare «Ringraziamento spontaneo» in 03_NARRAZIONE.md: iniziativa religiosa dopo benefici significativi, distinta da patti e promozioni; nessun automatismo.
