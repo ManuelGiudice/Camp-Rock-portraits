@@ -109,3 +109,6 @@ Obiettivo di lungo periodo: 1.000 SV cumulativi; Avvento escluso per tutta la St
 
 ## Identità dark fantasy del Continente — dal capitolo 257
 Applicare la direttiva «Continente crudo, conflittuale e non idealizzato» in 03_NARRAZIONE.md e le caratterizzazioni in 02_PERSONAGGI.md. Diffidenza, opportunismo, stigma dei Witcher, tensioni fra popoli, guerre, povertà, mostri e conseguenze credibili; niente cordialità o moralismo uniformi. Conservare empatia, codice morale e autonomia dei singoli quando coerenti. Nessuna riscrittura retroattiva.
+
+## Ambiguità morale e reazioni individuali — dal capitolo 257
+Applicare la precisazione omonima in 03_NARRAZIONE.md. Azmerys non è l'unica origine del male nel Continente; demoni, mostri, persone e fazioni hanno interessi indipendenti. Nessuna divisione automatica tra Culto malvagio e resto del mondo virtuoso; nessun rimorso, perdono, riconciliazione o lezione morale obbligatori. Reazioni coerenti con personalità, legami e circostanze. Conservare conseguenze permanenti, autonomia e conoscenze individuali.
