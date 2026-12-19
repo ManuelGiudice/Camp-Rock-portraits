@@ -256,6 +256,15 @@
       "portrait": "portraits/stagione-iii/cerimoniali/dana.png",
       "sv": 3,
       "outcome": "Mitchie sgozzò Dana, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 249,
+      "person": "Greta",
+      "officiant": "Morticia",
+      "portrait": "s4_civile_greta_cerimoniale.webp",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Greta, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_arya_alta.webp"
     }
   ],
   "homageStartChapter": 163,
@@ -707,7 +716,9 @@
       "rank": "IV",
       "opened": 247,
       "due": 250,
-      "status": "open"
+      "status": "resolved",
+      "closed": 249,
+      "evidence": "Connie conferì ad Arya il rango IV di Sacerdotessa."
     }
   ],
   "admissionStartChapter": 167,

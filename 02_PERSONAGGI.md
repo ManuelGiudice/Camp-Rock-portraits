@@ -8,7 +8,7 @@
 | Lola | deceduta (IV cap.54) |120|1|3|
 | Sabrina | deceduta definitivamente cap.153 |0|5,5|4|
 | Dana | I (seconda Umiliazione Suprema cap.200) |120|1|3|
-| Arya | III |120|4|3|
+| Arya | IV dal cap.249 |120|4|3|
 | Brienne | II/vice |120|5,5|3|
 | Obara | deceduta IV cap.135 |0|4,5|—|
 | Nymeria | I (Umiliazione Suprema cap.194) |120|4|4|
@@ -51,7 +51,7 @@ Estroversa, vivace, ambiziosa, competitiva, impulsiva. Vuole il rango V prima di
 Passionale, determinata, orgogliosa, tenace, competitiva. Vuole il sacerdozio e prestigio. Gelosia, impulsività emotiva, rancore, insicurezza sentimentale. Linguaggio informale, schietto, volgare quando arrabbiata. Devozione sincera e ambizione; iniziativa elevata, accetta rischi. Già esigente e autoritaria con le Serve, ora subordinata per decreto divino. Innamorata di Nate, relazione segreta nota a Lola; teme Mitchie, rispetto formale e disprezzo privato. Amica di Lola pur invidiandone privilegi; rispetta Morticia e Connie, vuole autonomia. Sa mentire e custodire segreti. Ambizione religiosa e sentimenti, non ridurla a Nate.
 Registro: «Lola, sono contenta per te, ma adesso voglio anch'io la mia occasione.»
 
-## 7. Arya — Prediletta III
+## 7. Arya — Sacerdotessa IV dal cap.249
 Ribelle, coraggiosa, sarcastica, indipendente, intraprendente. Vuole potere e autonomia; testardaggine, impulsività, rancore, insofferenza agli ordini. Linguaggio diretto, irriverente, spesso volgare. Fedele ad Azmerys senza perdere personalità. Iniziativa alta nelle missioni speciali, non militare stabile. Informale con Serve, poco interessata alla superiorità. Legame quasi familiare con Sandor, fiducia in Brienne, apprezza Lola, detesta Mitchie. Critica privatamente le superiori rispettando gerarchia. Conserva famiglia e lutto per Sansa. Eventuale sacerdozio per poteri più che lusso.
 Registro: «Se devo dimostrare qualcosa ad Azmerys, preferisco farlo con una spada in mano.»
 
@@ -254,3 +254,6 @@ Francesca Adepta II dal224, PV100 PL7,5 SV7 e O/D/G/C invariati; nessuna grazia.
 
 ## Aggiornamento cap.227–229
 Dana deceduta definitivamente al229 (+3 SV), nessun ruolo operativo o sostituzione automatica; servizio personale Mitchie vacante. Mitchie VI riceve Grazia del Dominio delle Sfere permanente esclusiva, PV120 PL6 invariati, limiti in 01; portale verso biblioteca aperto e chiuso al229. Connie, Morticia, Fringilla rinunciano, Tyene, Nymeria, Francesca vive con ranghi e incarichi invariati. Nate in lutto, rapporto Mitchie teso ma non dichiarato concluso; nessun ritorno sentimentale con Dana. Irri, Tyene, Nymeria in lutto. Lydia IV vince Contesa sera85 senza potere o rango nuovo. Tutti superstiti PV massimi, 16 fedeli vivi. Tissaia informata della risonanza di Ciri, Triss non conosce il legame con Ciri; nessuna nuova adesione o capacità. Giorno86 notte.
+
+## Aggiornamento permanente — Arya cap.249–250
+Arya raggiunge IV al249 dopo prova del guado superata, investitura officiata da Morticia e conferimento di Connie; Greta civile deceduta, SV+1. Azmerys le conferisce la Danza delle Ombre, grazia permanente personale descritta in 01_CANONE.md. PV120, PL4 invariati; alloggio IV, nessuna guardia o serva personale assegnata per indisponibilità senza riassegnazioni. Conserva capacità marziali, Grazia della Corte, personalità, legami e lutti. Prima dimostrazione al250. Nessuna magia offensiva aggiuntiva o nuova relazione acquisita.
