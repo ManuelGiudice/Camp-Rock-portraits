@@ -88,3 +88,6 @@ Rendere visibili nelle scelte e nei dialoghi delle fedeli i valori oscuri della 
 
 ## Progressione della corruzione demoniaca — dal capitolo 251
 La permanenza nel Culto approfondisce gradualmente la corruzione soprannaturale e l'affinità delle fedeli con i peccati e gli ideali di Azmerys. Applicare la direttiva omonima in 01_CANONE.md e 03_NARRAZIONE.md, senza contatori, scatti automatici o riscritture retroattive.
+
+## Proporzionalità del prestigio liturgico — dal capitolo 251
+Non confondere autorità superiore con partecipazione obbligatoria alle celebrazioni ordinarie. Applicare la direttiva omonima in 03_NARRAZIONE.md, mantenendo le attribuzioni personali e le eccezioni già canoniche.
