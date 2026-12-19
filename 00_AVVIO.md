@@ -94,3 +94,6 @@ Non confondere autorità superiore con partecipazione obbligatoria alle celebraz
 
 ## Obbligatorietà dei contratti divini e autonomia dei Witcher — dal capitolo 252
 Un contratto assegnato direttamente da Azmerys a una fedele è vincolante in virtù della sua autorità imperiale; la fedele può proporre patti, ma non rifiutare un contratto assegnato. Gli estranei al Culto conservano la facoltà di rifiutare. Consultare 01 e 03. Restituire iniziativa indipendente a Geralt e agli altri Witcher: caccia ai mostri, indagini, contratti professionali e conseguenze per le comunità, anche senza intervento del Culto. Non imporre presenze a ogni blocco.
+
+## Recupero della centralità dei protagonisti e controllo cumulativo — briefing dal capitolo 254
+Applicare la direttiva omonima in 03_NARRAZIONE.md. Geralt, Ciri e Vilgefortz sono priorità assolute di recupero narrativo; il Continente e le fazioni conservano vita autonoma. Consultare checkpoint e apparizioni effettive prima di scrivere. Ogni tre blocchi (nove capitoli, prima verifica al 262) riesaminare peso, iniziativa, assenze e sviluppi concreti dei protagonisti, senza imporre quote o riempitivi. Autocritica editoriale severa e cumulativa distinta dal gate tecnico. Nessuna riscrittura retroattiva, modifica statistica o evento già avvenuto.
