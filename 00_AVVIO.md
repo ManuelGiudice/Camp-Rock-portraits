@@ -64,3 +64,6 @@ La mappa non sostituisce alcuna regola o obbligo di lettura già vigente; in cas
 
 ## Controllo permanente delle conoscenze individuali — dal capitolo 233
 Consultare obbligatoriamente la sezione omonima di 03_NARRAZIONE.md prima di ogni blocco. Nella revisione di continuità verificare fonte, momento e destinatari effettivi delle informazioni, distinguendo osservazione, notizia ricevuta, deduzione, sospetto e ignoranza; valutare le reazioni secondo le conoscenze e la personalità individuali, senza ostilità predefinite. Mantenere nel checkpoint sintetico solo le asimmetrie informative rilevanti. Nessun nuovo documento, automatismo o controllo tecnico sostitutivo.
+
+## Priorità flessibili e maturazione degli archi — dal capitolo 233
+Consultare la sezione omonima in 03_NARRAZIONE.md. Le priorità del briefing guidano la fase narrativa senza imporre tutti gli sviluppi al prossimo blocco. Distinguere proposte e impegni effettivi; conservare scadenze, gate e sorpresa narrativa. Nessun nuovo automatismo.
