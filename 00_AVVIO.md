@@ -82,3 +82,6 @@ Riprendere l'iniziativa autonoma di Azmerys mediante proposte di contratti signi
 
 ## Priorità permanente: Azmerys antagonista — dal capitolo 251
 Rafforzare crudeltà, superbia, inganno e manipolazione di Azmerys attraverso sviluppi effettivi della trama, non solo registro imperioso. Consultare la direttiva omonima in 03_NARRAZIONE.md; conservare limiti, condizioni dei patti, conoscenze individuali e autonomia narrativa.
+
+## Corruzione demoniaca e caratterizzazione delle fedeli — dal capitolo 251
+Rendere visibili nelle scelte e nei dialoghi delle fedeli i valori oscuri della dottrina di Azmerys, secondo la corruzione permanente già canonica. Consultare la direttiva omonima in 03_NARRAZIONE.md; conservare personalità, legami, ricordi e conseguenze.
