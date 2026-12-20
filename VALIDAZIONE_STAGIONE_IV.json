@@ -775,6 +775,17 @@
       "person": "Lydia",
       "opened": 271,
       "due": 275,
+      "status": "resolved",
+      "closed": 274,
+      "evidence": "Azmerys giudicò superata la prova di Lydia e autorizzò il suo futuro avanzamento al rango V."
+    },
+    {
+      "id": "lydia-V-274",
+      "kind": "investitura",
+      "person": "Lydia",
+      "rank": "V",
+      "opened": 274,
+      "due": 277,
       "status": "open"
     }
   ],
