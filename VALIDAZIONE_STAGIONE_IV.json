@@ -758,6 +758,16 @@
       "status": "resolved",
       "closed": 265,
       "evidence": "Nadira disse a due viandanti che le guardie di Azmerys avevano recuperato il suo carico."
+    },
+    {
+      "id": "francesca-contratto-filavandrel-267",
+      "kind": "manifestazione",
+      "person": "Francesca",
+      "opened": 267,
+      "due": 267,
+      "status": "resolved",
+      "closed": 267,
+      "evidence": "Azmerys sciolse Francesca dall'obbligo del servizio personale a Fringilla, adempiendo il contratto."
     }
   ],
   "admissionStartChapter": 167,
