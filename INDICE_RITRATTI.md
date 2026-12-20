@@ -196,3 +196,60 @@ Aggiornate le varianti alta e cerimoniale di Brienne nei percorsi esistenti, e a
 | Sirena | `s4_sirena_ammaliante.png` · `s4_sirena_mostruosa.png` · `s4_sirena_cerimoniale.png` |
 
 Le varianti di Succube sono tre individui distinti ancora da nominare. Elara e Vereena restano ritratti storici esclusivi. Consultare 07_BESTIARIO.md per regole e varianti. Nessuna nuova ambientazione pubblicata.
+
+
+## Nuovi civili — 20 dicembre 2026
+41 file WEBP presenti nel caricamento verificato 8638ea56cb0ef3c3ef5e4683b3fa6e0c86a80b19, 25 identità adulte, 16 coppie e 9 sole standard. Conservare tutti i precedenti percorsi e l'identità storica di ciascun personaggio. Nessuna scena o esito implicito. Nomi e residenze in 02_PERSONAGGI.md.
+
+| Nome | Standard | Variante C |
+|---|---|---|
+| Odilia | `s4_odilia_standard.webp` | `s4_odilia_cerimoniale.webp` |
+| Marta | `s4_marta_standard.webp` | `s4_marta_cerimoniale.webp` |
+| Erwen | `s4_erwen_standard.webp` | `s4_erwen_cerimoniale.webp` |
+| Branka | `s4_branka_standard.webp` | `s4_branka_cerimoniale.webp` |
+| Nadira | `s4_nadira_standard.webp` | `s4_nadira_cerimoniale.webp` |
+| Helga | `s4_helga_standard.webp` | `s4_helga_cerimoniale.webp` |
+| Elspeth | `s4_elspeth_standard.webp` | `s4_elspeth_cerimoniale.webp` |
+| Rovena | `s4_rovena_standard.webp` | `s4_rovena_cerimoniale.webp` |
+| Iselda | `s4_iselda_standard.webp` | `s4_iselda_cerimoniale.webp` |
+| Zora | `s4_zora_standard.webp` | Non disponibile |
+| Agnete | `s4_agnete_standard.webp` | Non disponibile |
+| Lenka | `s4_lenka_standard.webp` | Non disponibile |
+| Vanda | `s4_vanda_standard.webp` | Non disponibile |
+| Frieda | `s4_frieda_standard.webp` | Non disponibile |
+| Nashira | `s4_nashira_standard.webp` | Non disponibile |
+| Elowen | `s4_elowen_standard.webp` | Non disponibile |
+| Zafira | `s4_zafira_standard.webp` | Non disponibile |
+| Rosalie | `s4_rosalie_standard.webp` | Non disponibile |
+| Elizabeth | `s4_elizabeth_standard.webp` | `s4_elizabeth_cerimoniale.webp` |
+| Savina | `s4_savina_standard.webp` | `s4_savina_cerimoniale.webp` |
+| Miriel | `s4_miriel_standard.webp` | `s4_miriel_cerimoniale.webp` |
+| Ujala | `s4_ujala_standard.webp` | `s4_ujala_cerimoniale.webp` |
+| Anna | `s4_anna_standard.webp` | `s4_anna_cerimoniale.webp` |
+| Tilde | `s4_tilde_standard.webp` | `s4_tilde_cerimoniale.webp` |
+| Milka | `s4_milka_standard.webp` | `s4_milka_cerimoniale.webp` |
+
+## Ambientazioni aggiuntive — 19 file verificati
+Questi file sono presenti nel repository; integrare con la sala dell'altare già indicizzata. Le collocazioni narrative sono in 02_PERSONAGGI.md; usare secondo il contesto, senza dedurre eventi dalle immagini.
+
+| Luogo | Percorso |
+|---|---|
+| Accampamento elfico | `s4_luogo_accampamento_elfico.png` |
+| Aretuza | `s4_luogo_aretusa.png` |
+| Castello abitato | `s4_luogo_castello_abitato.png` |
+| Castello diroccato di notte | `s4_luogo_castello_diroccato_notte.png` |
+| Catacombe | `s4_luogo_catacombe.png` |
+| Cimitero | `s4_luogo_cimitero.png` |
+| Costa rocciosa | `s4_luogo_costa_rocciosa.png` |
+| Foresta diurna | `s4_luogo_foresta_diurna.png` |
+| Foresta notturna | `s4_luogo_foresta_notturna.png` |
+| Grotta | `s4_luogo_grotta.png` |
+| Kaer Morhen | `s4_luogo_kaer_morhen.png` |
+| Mercato | `s4_luogo_mercato.png` |
+| Palude notturna | `s4_luogo_palude_notturna.png` |
+| Passaggio montano | `s4_luogo_passaggio_montano.png` |
+| Pianura coltivata | `s4_luogo_pianura_coltivata.png` |
+| Porto | `s4_luogo_porto.png` |
+| Taverna | `s4_luogo_taverna.png` |
+| Villaggio abbandonato | `s4_luogo_villaggio_abbandonato.png` |
+| Villaggio di Temeria | `s4_luogo_villaggio_temeria.png` |

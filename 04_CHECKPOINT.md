@@ -288,3 +288,7 @@ La continuità dettagliata cap.193–256 e le direttive storiche contenute nel c
   }
 ]
 <!-- ARCHI:FINE -->
+
+
+## Aggiornamento anagrafico e geografico prima del cap.263
+Caricamento verificato: 25 nuovi civili, 41 immagini, 16 coppie e 9 standard; sette identità storiche senza decesso registrato restano disponibili. Le 25 nuove identità non hanno ancora eventi narrativi registrati. Consultare le nuove sezioni in 02_PERSONAGGI.md e INDICE_RITRATTI.md. Le residenze sono contesto iniziale, non nuovi eventi. Geografia alternativa solo narrativa; giorno, PV, SV, ranghi, prigionieri, conoscenze e registro ARCHI restano invariati al cap.262.

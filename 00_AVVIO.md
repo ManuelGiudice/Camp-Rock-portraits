@@ -64,3 +64,7 @@ Applicare «Immersione e informazioni implicite» in 03_NARRAZIONE.md: non ripet
 
 ## Ringraziamenti spontanei
 Applicare «Ringraziamento spontaneo» in 03_NARRAZIONE.md: iniziativa religiosa dopo benefici significativi, distinta da patti e promozioni; nessun automatismo.
+
+
+## Aggiornamento archivio e geografia — dal cap.263
+Per i luoghi, consultare «Geografia narrativa alternativa» in 02_PERSONAGGI.md; per i civili, «Civili aggiunti il 20 dicembre 2026» e relativo stato storico. Consultare le righe pertinenti dell'indice aggiornato per percorsi e varianti. Nessuna meccanica geografica aggiuntiva. Nessun cambiamento a capitoli, eventi o registro archi.

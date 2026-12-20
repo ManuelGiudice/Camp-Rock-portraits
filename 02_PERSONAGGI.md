@@ -268,3 +268,53 @@ La popolazione non è una fazione uniforme. Un abitante può disprezzare un Witc
 
 ## Codici morali individuali — dal capitolo 257
 I Witcher non condividono necessariamente una morale comune: Geralt valuta azioni, circostanze e natura delle creature secondo il proprio codice pragmatico; Vesemir privilegia esperienza, prudenza e sopravvivenza; Lambert è provocatorio, impulsivo e può essere risentito verso chi disprezza i mutanti; Eskel conserva competitività, arroganza e irriverenza nella continuità adottata. Queste inclinazioni non predeterminano singole decisioni. Possono dissentire, collaborare per necessità, rifiutare incarichi e reagire diversamente alla violenza, anche quando coinvolge civili. La compassione di Triss e gli affetti autentici degli altri rimangono coerenti con le rispettive schede. Fedeli corrotte, cittadini, mercenari, nobili, maghe e altre entità conservano motivazioni individuali: non attribuire automaticamente rimorsi o assoluzioni sulla base della fazione. Nessun evento già avvenuto.
+
+
+## Geografia narrativa alternativa — dal cap.263
+Adattamento libero del Continente, non vincolato alla cartografia originale di The Witcher. Geografia solo narrativa: nessuna mappa obbligatoria, distanza numerica, calcolo dei viaggi o nuova meccanica. Conservare i fatti narrati, le conoscenze effettive e i limiti dei portali. Le regioni nuove sono disponibili per futuri sviluppi, non già visitate o conquistate.
+
+| Regione | Collocazione e luoghi |
+|---|---|
+| Temeria | Cuore centrale del mondo attivo: campagne, fiumi, borghi e foreste. Santuario isolato nell'entroterra boscoso, Gors Velen sulla costa occidentale. |
+| Gors Velen e Thanedd | Porto, mercato, quartieri artigiani, locande; isola di Thanedd di fronte alla città, Aretuza e Confraternita. Costa rocciosa a sud della città. |
+| Redania | A nord della Temeria: Novigrad, possedimenti nobiliari, castello abitato. |
+| Montagne nordorientali | Kaer Morhen e passi montani oltre le foreste; la dimora fortificata rurale già usata dai Witcher rimane un rifugio distinto. |
+| Mahakam | A sud-est della Temeria: montagne, comunità naniche, miniere e fucine. |
+| Toussaint | A sud: colline, vigneti, tenute e borghi agricoli. |
+| Skellige | Arcipelago occidentale raggiungibile per mare, insediamenti costieri e pascoli. |
+
+Il villaggio di Temeria è nelle campagne fra Gors Velen e il santuario; la taverna è nel villaggio, il cimitero poco fuori ai margini del bosco, il mulino lungo il fiume, la palude a sud e il villaggio abbandonato tra palude e foresta meridionale. Pianura coltivata nella Temeria meridionale. Tenuta di Vilgefortz nelle campagne settentrionali verso Redania; castello diroccato su altura isolata nel nord della Temeria, catacombe sotto antiche rovine, grotte ai piedi delle montagne orientali. Accampamento elfico nelle foreste orientali e valle fertile oltre la foresta ai piedi delle montagne. Foreste, mercati, taverne, grotte e rovine illustrati sono anche riferimenti generici per luoghi analoghi, senza implicare che siano sempre lo stesso luogo. I viaggi sono plausibili per via terrestre, marittima o tramite capacità già definite; nessun teletrasporto gratuito per tutti.
+
+## Civili aggiunti il 20 dicembre 2026 — 25 identità
+Tutti adulti, nuove identità autonome; le ultime sette recuperano ritratti storici con nuovi nomi e biografie, senza resurrezioni né modifiche retroattive. Leandra e la nuova Berta scartate, la Berta storica rimane distinta. Le residenze sono assegnazioni di base narrative, non eventi già avvenuti; gli abitanti possono spostarsi per motivi coerenti. I dettagli caratteriali non fissati potranno emergere nel racconto.
+
+| Nome | Professione | Residenza di base | Varianti | Nota |
+|---|---|---|---|---|
+| Odilia | Contessa | Redania, castello abitato | Standard + C | 50 anni; austera, tutela il prestigio della casata. |
+| Marta | Pescivendola | Gors Velen, porto | Standard + C | Pratica e schietta, conosce i pescatori e i prezzi del mercato. |
+| Erwen | Erborista elfica | Foreste orientali della Temeria, comunità elfica | Standard + C | Riservata, conosce le piante della foresta. |
+| Branka | Nana fabbra | Mahakam | Standard + C | Esperta di attrezzi e metalli, orgogliosa del mestiere. |
+| Nadira | Mercante di spezie | Novigrad | Standard + C | Intraprendente, mantiene rapporti con mercanti itineranti. |
+| Helga | Pastora | Skellige | Standard + C | Robusta e indipendente, conosce i pascoli costieri. |
+| Elspeth | Rilegatrice | Novigrad | Standard + C | Meticolosa, lavora nella propria bottega; già denominata Mirena durante la creazione. |
+| Rovena | Locandiera | Villaggio di Temeria | Standard + C | Espansiva, conosce le notizie dei viandanti. |
+| Iselda | Cartografa | Novigrad | Standard + C | Curiosa, raccoglie informazioni sulle strade e sui percorsi. |
+| Zora | Ceramista | Gors Velen | Standard | Artigiana di stoviglie e vasellame. |
+| Agnete | Lavandaia | Campagne della Temeria | Standard | Socievole, lavora presso il fiume. |
+| Lenka | Apicoltrice | Campagne della Temeria | Standard | Allevatrice di api, vende miele e cera. |
+| Vanda | Tintora | Novigrad | Standard | Esperta di pigmenti e tessuti. |
+| Frieda | Artigiana di meccanismi | Novigrad | Standard | Ripara piccoli ingranaggi e strumenti; già Tilda durante la creazione. |
+| Nashira | Vetraia | Novigrad | Standard | Originaria di Ofir, lavora vetri colorati; già Samira durante la creazione. |
+| Elowen | Orafa elfica | Novigrad | Standard | 24 anni; lavora gioielli e pietre. |
+| Zafira | Danzatrice | Carovana itinerante | Standard | 27 anni; originaria di Ofir, si esibisce nei mercati; già Zahira durante la creazione. |
+| Rosalie | Viticoltrice | Toussaint | Standard | 25 anni; lavora nei vigneti. |
+| Elizabeth | Lavandaia | Gors Velen, porto | Standard + C | Lavora presso i lavatoi. |
+| Savina | Erborista | Gors Velen | Standard + C | Vende erbe e preparati. |
+| Miriel | Mercante | Gors Velen, mercato | Standard + C | Commercia nel quartiere delle botteghe. |
+| Ujala | Cortigiana orientale | Gors Velen | Standard + C | Originaria di Ofir. |
+| Anna | Pastora | Campagne della Temeria | Standard + C | Si occupa del gregge. |
+| Tilde | Panettiera | Gors Velen | Standard + C | Lavora al forno. |
+| Milka | Moglie del capitano del veliero | Gors Velen, porto | Standard + C | Legata alla vita marittima e ai viaggi del marito. |
+
+### Stato dell'archivio precedente al cap.263
+Il registro eventi conferma 24 identità civili storiche decedute: Brena, Maren, Lethiel, Milda, Samira, Elyne, Ragna, Zahira, Avelda, Ilyss, Hedda, Veyra, Neris, Greta, Alwen, Fenna, Liora, Tilda, Ressa, Orla, Nellaia, Mirena, Asha, Aelirwen. Rimangono sette identità storiche senza decesso registrato: Lucrezia, Elarya, Mavi, Bruna, Dagna, Berta, Sella. Non assegnare alle nuove identità ricordi, rapporti o stati delle vecchie. Le varianti grafiche non determinano il destino di alcun personaggio. Le versioni standard servono alle interazioni ordinarie; le varianti C sono riservate ai contesti cerimoniali appropriati e non anticipano alcun esito. Le nove varianti C mancanti restano da realizzare; non inventare percorsi. Conservare l'intero storico.
