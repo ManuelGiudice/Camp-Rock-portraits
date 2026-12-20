@@ -1,6 +1,6 @@
 # Indice ritratti — Stagione IV: Il Regno del Caos
 
-Indice operativo unico della IV. 110 nuovi asset + 31 riutilizzabili + 1 alias; percorsi relativi alla radice.
+Indice operativo unico della IV. Percorsi relativi alla radice. I conteggi delle sezioni storiche si riferiscono ai rispettivi consolidamenti; gli aggiornamenti successivi sono cumulativi.
 
 ## Regole di utilizzo
 
@@ -253,3 +253,18 @@ Questi file sono presenti nel repository; integrare con la sala dell'altare già
 | Taverna | `s4_luogo_taverna.png` |
 | Villaggio abbandonato | `s4_luogo_villaggio_abbandonato.png` |
 | Villaggio di Temeria | `s4_luogo_villaggio_temeria.png` |
+
+## Bestiario — ampliamento dal cap.263 (17 nuovi percorsi verificati)
+Percorsi presenti nell'albero al commit 1e35900b579e5b844d4f57ac30c907362a68b29c. Associazioni nominali delle varianti; nessuna nuova verifica pixel per pixel. Le tre forme di ciascun individuo non sono tre individui. Per Aguara o ulteriori varianti senza percorso identificabile, non inventare associazioni; mantenere gli asset originali.
+
+| Specie / individuo | Varianti ufficiali verificate |
+|---|---|
+| Milena — Strige | `s4_nuova_strige_umana.png` · `s4_nuova_strige_mostruosa.png` · `s4_nuova_strige_cerimoniale.png` |
+| Valeska — Bruxa | `s4_valeska_umana.png` · `s4_valeska_bruxa.png` · `s4_valeska_cerimoniale.png` |
+| Mirelda — Alp | `s4_alp_umana.png` · `s4_alp_mostruosa.png` · `s4_alp_cerimoniale.png` |
+| Ekhidna | `s4_ekhidna_ammaliante.png` · `s4_ekhidna_mostruosa.png` · `s4_ekhidna_cerimoniale.png` |
+| Megera dei sepolcri | `s4_grave_hag_standard.png` |
+| Nightwraith (Spettro notturno) | `s4_nightwraith_standard.png` |
+| Pesta | `s4_pesta_standard.png` |
+| Silvano | `s4_silvano_standard.png` |
+| Gargoyle | `s4_gargoyle_standard.png` |

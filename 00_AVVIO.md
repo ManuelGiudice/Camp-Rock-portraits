@@ -14,7 +14,7 @@ Stagione IV «Il Regno del Caos». Romanzo dark fantasy adulto in italiano. Otti
 | 02_PERSONAGGI.md | Schede dei presenti, aggiornamenti duraturi, poteri e rapporti; non confondere rango iniziale con stato corrente. Civili e altri personaggi solo quando coinvolti. |
 | 03_NARRAZIONE.md | Ogni blocco: sezioni iniziali Priorità, Personaggi e dialoghi, Registro adulto e immersione, Continuità e pubblicazione; Correzione di ritmo e qualità, Revisione qualitativa vincolante, Standard qualitativo vincolante, Direttiva editoriale dal 214 e Revisione cumulativa dal 217; conoscenze individuali e priorità flessibili dal 233; direttive attive dal 251 al 257. I rimandi a sezioni omonime in 01 sostituiscono copie identiche, non regole. |
 | 03 e 01 — riti | Vita religiosa quotidiana, Gloria dell'Imperatrice, alternanza, autorità e priorità; checklist liturgica, Regola visiva prioritaria, Dicitura vincolante, briefing dal 230, precisazioni dal 251. Lussuria: sezioni dal 236 in 01 e 03, ordine vigente e controlli prospettici. |
-| 07_BESTIARIO.md | Solo per creature, evocazioni, cacce e incontri pertinenti. 21 specie, statistiche, abilità, SV, habitat, rapporti fra fazioni. |
+| 07_BESTIARIO.md | Solo per creature, evocazioni, cacce e incontri pertinenti. Specie e varianti consolidate, statistiche, abilità, SV, habitat, rapporti fra fazioni. |
 | INDICE_RITRATTI.md | Regole d'uso e sole righe dei personaggi/creature in scena, varianti autorizzate. |
 | 04_CHECKPOINT.md | Stato corrente e conoscenze individuali; registro ARCHI integro. Archivio dettagliato fino al 256: `archivio/checkpoint-s4-fino-256.md`; fino al229: `archivio/checkpoint-s4-fino-229.md`. |
 | VALIDAZIONE_STAGIONE_IV.json e scripts/valida-stagione-iv.cjs | Gate integrale, eventi, admissions e arcs; nessuna semplificazione del controllo. |
@@ -68,3 +68,6 @@ Applicare «Ringraziamento spontaneo» in 03_NARRAZIONE.md: iniziativa religiosa
 
 ## Aggiornamento archivio e geografia — dal cap.263
 Per i luoghi, consultare «Geografia narrativa alternativa» in 02_PERSONAGGI.md; per i civili, «Civili aggiunti il 20 dicembre 2026» e relativo stato storico. Consultare le righe pertinenti dell'indice aggiornato per percorsi e varianti. Nessuna meccanica geografica aggiuntiva. Nessun cambiamento a capitoli, eventi o registro archi.
+
+## Direttive prospettiche dal cap.263
+Civili terziari e autonomi, senza archi propri; creature e ulteriori comparse possono ricevere nomi individuali quando opportuno. Contratti e offerte nominative secondo 01/03. Valori SV prospettici delle specie idonee in 07, senza ricalcoli; Ekhidna distinta dalla Sirena. Per specie o varianti non ancora associate con certezza a un file, non inventare percorsi. Nessun nuovo sistema gestionale.
