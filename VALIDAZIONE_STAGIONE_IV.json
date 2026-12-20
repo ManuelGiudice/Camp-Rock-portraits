@@ -768,6 +768,14 @@
       "status": "resolved",
       "closed": 267,
       "evidence": "Azmerys sciolse Francesca dall'obbligo del servizio personale a Fringilla, adempiendo il contratto."
+    },
+    {
+      "id": "lydia-prova-V-271",
+      "kind": "prova",
+      "person": "Lydia",
+      "opened": 271,
+      "due": 275,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
