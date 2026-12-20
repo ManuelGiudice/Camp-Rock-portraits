@@ -748,6 +748,16 @@
       "rite": "offerta",
       "closed": 258,
       "evidence": "Lydia sgozzò Rauk, sacrificandola ad Azmerys."
+    },
+    {
+      "id": "azmerys-nadira-264",
+      "kind": "manifestazione",
+      "person": "Nadira",
+      "opened": 264,
+      "due": 267,
+      "status": "resolved",
+      "closed": 265,
+      "evidence": "Nadira disse a due viandanti che le guardie di Azmerys avevano recuperato il suo carico."
     }
   ],
   "admissionStartChapter": 167,

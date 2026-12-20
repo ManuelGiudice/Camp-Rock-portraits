@@ -71,3 +71,5 @@ Per i luoghi, consultare «Geografia narrativa alternativa» in 02_PERSONAGGI.md
 
 ## Direttive prospettiche dal cap.263
 Civili terziari e autonomi, senza archi propri; creature e ulteriori comparse possono ricevere nomi individuali quando opportuno. Contratti e offerte nominative secondo 01/03. Valori SV prospettici delle specie idonee in 07, senza ricalcoli; Ekhidna distinta dalla Sirena. Per specie o varianti non ancora associate con certezza a un file, non inventare percorsi. Nessun nuovo sistema gestionale.
+
+Dal264 applicare anche «Autocritica applicata e proporzionalità delle comparse» in 03_NARRAZIONE.md. Correggere effettivamente le criticità prima del commit; non trasformare ogni morte incidentale di una comparsa in una sottotrama.
