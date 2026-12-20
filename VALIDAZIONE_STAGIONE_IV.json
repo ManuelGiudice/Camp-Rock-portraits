@@ -295,7 +295,7 @@
       "chapter": 296,
       "person": "Erwen",
       "officiant": "Fringilla",
-      "portrait": "s4_erwen_standard.webp",
+      "portrait": "s4_erwen_cerimoniale.webp",
       "sv": 1,
       "outcome": "Fringilla sgozzò Erwen, sacrificandola ad Azmerys."
     },
@@ -303,7 +303,7 @@
       "chapter": 296,
       "person": "Naelith",
       "officiant": "Arya",
-      "portrait": "s4_naelith_standard.webp",
+      "portrait": "s4_naelith_cerimoniale.webp",
       "sv": 1,
       "outcome": "Arya sgozzò Naelith, sacrificandola ad Azmerys."
     }
