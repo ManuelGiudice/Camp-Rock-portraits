@@ -378,3 +378,6 @@ Mitchie prende iniziativa operativa al272–273, usa Ira e portale; Yennefer agi
 
 ## Correzione varietà delle offerte — dal cap.281
 Arpia 0,5 SV secondo 07, offerta di scarso prestigio. La ripetizione di Rauk e Vetra è una criticità editoriale, non un modello da replicare: utilizzare la varietà del cast, del mondo e delle creature idonee in modo coerente con rango e circostanze. Non sostituire automaticamente i personaggi con mostri, né far convergere ogni incontro verso un rito. Nessuna quota o rotazione obbligatoria. Esiti e valori storici immutati.
+
+## Preferenze di Azmerys — precisazione dal281
+Azmerys considera le arpie offerte di ripiego, di scarso prestigio (0,5 SV); preferisce le offerte narrative di maggiore rilievo, secondo l'idoneità e il contesto già stabiliti. Non confondere la disponibilità di una specie o il suo ritratto con il favore divino. Lydia ha già offerto Rauk al258 e Vetra al277: la ripetizione va ricordata nella caratterizzazione della dea, senza inventare retroattivamente una condanna, una penalità o una nuova prova. Nessuna quota, nuovo vincolo rituale o automatismo.

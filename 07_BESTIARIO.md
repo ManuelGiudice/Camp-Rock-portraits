@@ -88,3 +88,5 @@ Ekhidna: specie distinta dalla Sirena, più aggressiva e pericolosa, predatrice 
 
 ## Revisione SV Arpia — dal cap.281
 Arpia: 0,5 SV, offerta di valore minimo e inferiore a quella civile. Non è più una scelta ordinaria per investiture di rango elevato. Evitare che la disponibilità di arpie induca a ripetere la stessa specie nelle celebrazioni: privilegiare varietà, proporzionalità e motivazione narrativa, senza rotazione meccanica. Rauk e Vetra restano registrate a 1,5 SV ciascuna; nessun ricalcolo, totale 154,5/1000 al280 invariato. PV, PL, danni, resistenze, idoneità ed evocabilità invariati; altre specie invariate.
+
+Azmerys considera le arpie offerte di ripiego, di scarso prestigio (0,5 SV); preferisce le offerte narrative di maggiore rilievo, secondo l'idoneità e il contesto già stabiliti. Non confondere la disponibilità di una specie o il suo ritratto con il favore divino. Lydia ha già offerto Rauk al258 e Vetra al277: la ripetizione va ricordata nella caratterizzazione della dea, senza inventare retroattivamente una condanna, una penalità o una nuova prova. Nessuna quota, nuovo vincolo rituale o automatismo.

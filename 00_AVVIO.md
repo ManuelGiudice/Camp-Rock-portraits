@@ -75,3 +75,4 @@ Civili terziari e autonomi, senza archi propri; creature e ulteriori comparse po
 Dal264 applicare anche «Autocritica applicata e proporzionalità delle comparse» in 03_NARRAZIONE.md. Correggere effettivamente le criticità prima del commit; non trasformare ogni morte incidentale di una comparsa in una sottotrama.
 
 Dal281: Arpia 0,5 SV, offerta di scarso valore; applicare la revisione in 07 e la correzione di varietà in 03. Nessun ricalcolo retroattivo.
+Le arpie sono offerte di ripiego, non una scelta ricorrente per comodità narrativa; tenere conto delle due offerte precedenti di Lydia (Rauk e Vetra). Consultare la precisazione in 03 e 07.
