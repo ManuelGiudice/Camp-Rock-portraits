@@ -290,6 +290,22 @@
       "portrait": "s4_succube_2_cerimoniale.png",
       "sv": 5,
       "outcome": "Lydia sgozzò Seratha, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 296,
+      "person": "Erwen",
+      "officiant": "Fringilla",
+      "portrait": "s4_erwen_standard.webp",
+      "sv": 1,
+      "outcome": "Fringilla sgozzò Erwen, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 296,
+      "person": "Nivara",
+      "officiant": "Arya",
+      "portrait": "s4_nivara_standard.webp",
+      "sv": 1,
+      "outcome": "Arya sgozzò Nivara, sacrificandola ad Azmerys."
     }
   ],
   "homageStartChapter": 163,
@@ -825,7 +841,9 @@
       "rite": "offerta",
       "opened": 295,
       "due": 296,
-      "status": "open"
+      "status": "resolved",
+      "closed": 296,
+      "evidence": "Connie dichiarò conclusa la celebrazione congiunta."
     }
   ],
   "admissionStartChapter": 167,

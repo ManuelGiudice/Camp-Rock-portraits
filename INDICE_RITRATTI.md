@@ -268,3 +268,6 @@ Percorsi presenti nell'albero al commit 1e35900b579e5b844d4f57ac30c907362a68b29c
 | Pesta | `s4_pesta_standard.png` |
 | Silvano | `s4_silvano_standard.png` |
 | Gargoyle | `s4_gargoyle_standard.png` |
+
+## Alias neutro Nivara — cap.296
+`s4_nivara_standard.webp` — riuso del blob `s4_elowen_standard.webp` per Nivara (nuova identità narrativa, tessitrice elfica adulta), autorizzazione generale al riciclo dell'utente; Elowen resta viva e distinta. Nel cap.296 utilizzati ritratti neutri, non varianti cerimoniali delle prigioniere. Nessuna modifica delle immagini precedenti.
