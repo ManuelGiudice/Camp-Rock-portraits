@@ -817,6 +817,15 @@
       "status": "resolved",
       "closed": 286,
       "evidence": "Lydia sgozzò Seratha, sacrificandola ad Azmerys."
+    },
+    {
+      "id": "connie-valle-celebrazione-295",
+      "kind": "celebrazione",
+      "person": "Connie",
+      "rite": "offerta",
+      "opened": 295,
+      "due": 296,
+      "status": "open"
     }
   ],
   "admissionStartChapter": 167,
