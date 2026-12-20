@@ -282,6 +282,14 @@
       "sv": 1.5,
       "outcome": "Lydia sgozzò Vetra, sacrificandola ad Azmerys.",
       "rankPortrait": "s4_lydia_alta.png"
+    },
+    {
+      "chapter": 286,
+      "person": "Seratha",
+      "officiant": "Lydia",
+      "portrait": "s4_succube_2_cerimoniale.png",
+      "sv": 5,
+      "outcome": "Lydia sgozzò Seratha, sacrificandola ad Azmerys."
     }
   ],
   "homageStartChapter": 163,
@@ -798,6 +806,17 @@
       "status": "resolved",
       "closed": 277,
       "evidence": "Connie conferì a Lydia il rango V di Gran Sacerdotessa."
+    },
+    {
+      "id": "lydia-offerta-seratha-285",
+      "kind": "celebrazione",
+      "person": "Lydia",
+      "rite": "offerta",
+      "opened": 285,
+      "due": 286,
+      "status": "resolved",
+      "closed": 286,
+      "evidence": "Lydia sgozzò Seratha, sacrificandola ad Azmerys."
     }
   ],
   "admissionStartChapter": 167,
