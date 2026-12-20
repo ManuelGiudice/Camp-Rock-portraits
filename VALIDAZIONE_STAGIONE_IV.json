@@ -306,6 +306,14 @@
       "portrait": "s4_naelith_cerimoniale.webp",
       "sv": 1,
       "outcome": "Arya sgozzò Naelith, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 299,
+      "person": "Zora",
+      "officiant": "Morticia",
+      "portrait": "s4_zora_standard.webp",
+      "sv": 1,
+      "outcome": "Morticia sgozzò Zora, sacrificandola ad Azmerys."
     }
   ],
   "homageStartChapter": 163,
@@ -844,6 +852,17 @@
       "status": "resolved",
       "closed": 296,
       "evidence": "Connie dichiarò conclusa la celebrazione congiunta."
+    },
+    {
+      "id": "morticia-offerta-zora-299",
+      "kind": "celebrazione",
+      "person": "Morticia",
+      "rite": "offerta",
+      "opened": 299,
+      "due": 299,
+      "status": "resolved",
+      "closed": 299,
+      "evidence": "Morticia concluse la celebrazione della sera."
     }
   ],
   "admissionStartChapter": 167,
