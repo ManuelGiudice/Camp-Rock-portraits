@@ -273,6 +273,15 @@
       "portrait": "s4_harpy_cerimoniale.png",
       "sv": 1.5,
       "outcome": "Lydia sgozzò Rauk, sacrificandola ad Azmerys."
+    },
+    {
+      "chapter": 277,
+      "person": "Vetra",
+      "officiant": "Lydia",
+      "portrait": "s4_harpy_cerimoniale.png",
+      "sv": 1.5,
+      "outcome": "Lydia sgozzò Vetra, sacrificandola ad Azmerys.",
+      "rankPortrait": "s4_lydia_alta.png"
     }
   ],
   "homageStartChapter": 163,
@@ -786,7 +795,9 @@
       "rank": "V",
       "opened": 274,
       "due": 277,
-      "status": "open"
+      "status": "resolved",
+      "closed": 277,
+      "evidence": "Connie conferì a Lydia il rango V di Gran Sacerdotessa."
     }
   ],
   "admissionStartChapter": 167,
